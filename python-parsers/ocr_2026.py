@@ -21,7 +21,8 @@ import subprocess
 import sys
 import tempfile
 from collections import defaultdict
-from multiprocessing import Pool
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from concurrent.futures.process import BrokenProcessPool
 
 _DPI = 200
 
@@ -43,6 +44,9 @@ _OCR = None
 _TABLE_MODE = os.environ.get('TABLE_MODE', '1') == '1'
 
 
+_ABS_COLS = os.environ.get('ABS_COLS', '0') == '1'
+
+
 def _ocr_png(path):
     result = _OCR.predict(path)
     items = []
@@ -53,25 +57,64 @@ def _ocr_png(path):
             pts = box.tolist() if hasattr(box, "tolist") else [tuple(p) for p in box]
             xs = [p[0] for p in pts]
             ys = [p[1] for p in pts]
-            items.append([min(ys), max(ys), min(xs), max(xs), text])
+            items.append([float(min(ys)), float(max(ys)), float(min(xs)), float(max(xs)), text])
+    return items
+
+
+def assemble(items):
+    """Group OCR boxes [y0, y1, x0, x1, text] into layout-text lines."""
     if not items:
         return []
-    lines = _table_lines(items) if _TABLE_MODE else _text_lines(items)
+    if os.environ.get("DESKEW") == "1":
+        lines = _deskewed_lines(items)
+    else:
+        lines = _table_lines(items) if _TABLE_MODE else _text_lines(items)
     if lines is None:
         lines = _text_lines(items) or []
     page_lines = []
     for b in lines:
-        b.sort(key=lambda x: (x[0], x[2]))
+        b.sort(key=lambda x: x[2])  # left to right
         s = ""
         prev_end = None
         for y0, y1, x0, x1, text in b:
-            if prev_end is not None:
+            if _ABS_COLS:
+                col = round(x0 / 7)
+                s += " " * max(1 if s else 0, col - len(s))
+            elif prev_end is not None:
                 nsp = max(1, min(90, round((x0 - prev_end) / 7)))
                 s += " " * nsp
             s += text
             prev_end = x1
         page_lines.append(s)
     return page_lines
+
+
+def _deskewed_lines(items):
+    """Line grouping robust to scan skew: estimate the page slope from pairs of
+    boxes that are nearly level, then cluster boxes by slope-corrected
+    vertical center against each line's running mean."""
+    hs = sorted(b[1] - b[0] for b in items)
+    h = hs[len(hs) // 2] or 1
+    cen = [((b[0] + b[1]) / 2, (b[2] + b[3]) / 2) for b in items]
+    slopes = []
+    order = sorted(range(len(items)), key=lambda i: cen[i][0])
+    for a, i in enumerate(order):
+        for j in order[a + 1:a + 12]:
+            dy, dx = cen[j][0] - cen[i][0], cen[j][1] - cen[i][1]
+            if abs(dy) < 0.5 * h and abs(dx) > 200:
+                slopes.append(dy / dx)
+    slope = sorted(slopes)[len(slopes) // 2] if slopes else 0.0
+    corr = sorted(((cy - slope * cx, b) for (cy, cx), b in zip(cen, items)), key=lambda t: t[0])
+    lines = []  # [mean_y, n, boxes]
+    for y, b in corr:
+        if lines and abs(y - lines[-1][0]) <= 0.45 * h:
+            ln = lines[-1]
+            ln[0] = (ln[0] * ln[1] + y) / (ln[1] + 1)
+            ln[1] += 1
+            ln[2].append(b)
+        else:
+            lines.append([y, 1, [b]])
+    return [ln[2] for ln in lines]
 
 
 def _text_lines(items):
@@ -194,7 +237,7 @@ def _table_lines(items):
     return rows_out
 
 
-def ocr_pdf(pdf, out_prefix, dpi=200, lang="en", pages=None, workers=6):
+def ocr_pdf(pdf, out_prefix, dpi=200, lang="en", pages=None, workers=6, formfeed=False):
     global _DPI
     _DPI = dpi
     with tempfile.TemporaryDirectory() as tmp:
@@ -205,9 +248,30 @@ def ocr_pdf(pdf, out_prefix, dpi=200, lang="en", pages=None, workers=6):
         subprocess.run(cmd, check=True, capture_output=True)
         pngs = sorted(os.path.join(tmp, f) for f in os.listdir(tmp)
                       if f.endswith(".png"))
-        with Pool(workers, initializer=_init_worker, initargs=(lang,)) as pool:
-            blocks = pool.map(_ocr_png, pngs, chunksize=1)
-    text = "\n\n".join("\n".join(b) for b in blocks) + "\n"
+        page_items = [None] * len(pngs)
+        # multiprocessing.Pool hangs forever when a worker dies (a PaddleOCR crash or
+        # memory pressure); an executor raises BrokenProcessPool instead, so the
+        # pages not yet done are retried in a fresh pool.
+        for attempt in range(4):
+            todo = [i for i, it in enumerate(page_items) if it is None]
+            if not todo:
+                break
+            try:
+                with ProcessPoolExecutor(max(1, workers - attempt), initializer=_init_worker,
+                                         initargs=(lang,)) as ex:
+                    futs = {ex.submit(_ocr_png, pngs[i]): i for i in todo}
+                    for fut in as_completed(futs):
+                        page_items[futs[fut]] = fut.result()
+            except BrokenProcessPool:
+                left = sum(it is None for it in page_items)
+                print(f"worker died; retrying {left} pages", file=sys.stderr)
+        if any(it is None for it in page_items):
+            raise SystemExit(f"OCR failed for {sum(it is None for it in page_items)} pages of {pdf}")
+    import json
+    with open(out_prefix + ".items.json", "w") as fh:
+        json.dump(page_items, fh)
+    blocks = [assemble(it) for it in page_items]
+    text = ("\f" if formfeed else "\n\n").join("\n".join(b) for b in blocks) + "\n"
     with open(out_prefix + ".ocr.txt", "w") as fh:
         fh.write(text)
     return out_prefix + ".ocr.txt"
@@ -221,6 +285,9 @@ def main():
     ap.add_argument("--pages", default=None, help="e.g. 1:44")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--lang", default="en")
+    ap.add_argument("--formfeed", action="store_true", help="separate pages with \\f")
+    ap.add_argument("--reassemble", action="store_true",
+                    help="rebuild .ocr.txt from saved .items.json without re-running OCR")
     args = ap.parse_args()
     os.makedirs(args.outdir, exist_ok=True)
     pages = None
@@ -230,11 +297,20 @@ def main():
     for src in args.sources:
         base = os.path.splitext(os.path.basename(src))[0]
         out_prefix = os.path.join(args.outdir, base)
+        if args.reassemble and os.path.exists(out_prefix + ".items.json"):
+            import json
+            with open(out_prefix + ".items.json") as fh:
+                page_items = json.load(fh)
+            sep = "\f" if args.formfeed else "\n\n"
+            with open(out_prefix + ".ocr.txt", "w") as fh:
+                fh.write(sep.join("\n".join(assemble(it)) for it in page_items) + "\n")
+            print("reassembled", out_prefix + ".ocr.txt", file=sys.stderr)
+            continue
         if os.path.exists(out_prefix + ".ocr.txt"):
             print("skip (exists):", out_prefix + ".ocr.txt", file=sys.stderr)
             continue
         ocr_pdf(src, out_prefix, dpi=args.dpi, lang=args.lang, pages=pages,
-                workers=args.workers)
+                workers=args.workers, formfeed=args.formfeed)
         print("wrote", out_prefix + ".ocr.txt", file=sys.stderr)
 
 
