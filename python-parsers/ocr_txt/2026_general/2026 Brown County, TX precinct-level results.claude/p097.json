@@ -1,0 +1,223 @@
+{
+ "precinct": "308",
+ "ballots_cast": 647,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Commissioner of Agriculture",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "NATE SHEETS",
+     "party": "REP",
+     "votes": [
+      6,
+      229,
+      342,
+      577
+     ]
+    },
+    {
+     "name": "CLAYTON TUCKER",
+     "party": "DEM",
+     "votes": [
+      1,
+      24,
+      28,
+      53
+     ]
+    },
+    {
+     "name": "AUSTIN R. KELLY",
+     "party": "LIB",
+     "votes": [
+      0,
+      5,
+      6,
+      11
+     ]
+    }
+   ],
+   "cast_votes": [
+    7,
+    258,
+    376,
+    641
+   ],
+   "undervotes": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Railroad Commissioner",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BO FRENCH",
+     "party": "REP",
+     "votes": [
+      6,
+      228,
+      345,
+      579
+     ]
+    },
+    {
+     "name": "JON ROSENTHAL",
+     "party": "DEM",
+     "votes": [
+      1,
+      25,
+      25,
+      51
+     ]
+    },
+    {
+     "name": "ARTHUR DIBIANCA",
+     "party": "LIB",
+     "votes": [
+      0,
+      3,
+      6,
+      9
+     ]
+    }
+   ],
+   "cast_votes": [
+    7,
+    256,
+    376,
+    639
+   ],
+   "undervotes": [
+    0,
+    4,
+    4,
+    8
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Chief Justice, Supreme Court",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JIMMY BLACKLOCK",
+     "party": "REP",
+     "votes": [
+      6,
+      237,
+      350,
+      593
+     ]
+    },
+    {
+     "name": "MAGGIE ELLIS",
+     "party": "DEM",
+     "votes": [
+      1,
+      21,
+      26,
+      48
+     ]
+    }
+   ],
+   "cast_votes": [
+    7,
+    258,
+    376,
+    641
+   ],
+   "undervotes": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice, Supreme Court, Place 2 Unexpired Term",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JAMES P. SULLIVAN",
+     "party": "REP",
+     "votes": [
+      5,
+      237,
+      351,
+      593
+     ]
+    },
+    {
+     "name": "CHARI KELLY",
+     "party": "DEM",
+     "votes": [
+      1,
+      21,
+      23,
+      45
+     ]
+    }
+   ],
+   "cast_votes": [
+    6,
+    258,
+    374,
+    638
+   ],
+   "undervotes": [
+    1,
+    2,
+    6,
+    9
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "precinct": "2A",
+ "ballots_cast": 98,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Commissioner of the General Land Office",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAWN BUCKINGHAM",
+     "party": "REP",
+     "votes": [
+      2,
+      66,
+      17,
+      85
+     ]
+    },
+    {
+     "name": "BENJAMIN FLORES",
+     "party": "DEM",
+     "votes": [
+      0,
+      6,
+      3,
+      9
+     ]
+    },
+    {
+     "name": "NEILL SNIDER",
+     "party": "LIB",
+     "votes": [
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ],
+   "cast_votes": [
+    2,
+    73,
+    20,
+    95
+   ],
+   "undervotes": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Commissioner of Agriculture",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "NATE SHEETS",
+     "party": "REP",
+     "votes": [
+      2,
+      65,
+      17,
+      84
+     ]
+    },
+    {
+     "name": "CLAYTON TUCKER",
+     "party": "DEM",
+     "votes": [
+      0,
+      7,
+      3,
+      10
+     ]
+    },
+    {
+     "name": "AUSTIN R. KELLY",
+     "party": "LIB",
+     "votes": [
+      0,
+      2,
+      0,
+      2
+     ]
+    }
+   ],
+   "cast_votes": [
+    2,
+    74,
+    20,
+    96
+   ],
+   "undervotes": [
+    1,
+    1,
+    0,
+    2
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Railroad Commissioner",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BO FRENCH",
+     "party": "REP",
+     "votes": [
+      2,
+      65,
+      17,
+      84
+     ]
+    },
+    {
+     "name": "JON ROSENTHAL",
+     "party": "DEM",
+     "votes": [
+      0,
+      7,
+      3,
+      10
+     ]
+    },
+    {
+     "name": "ARTHUR DIBIANCA",
+     "party": "LIB",
+     "votes": [
+      0,
+      2,
+      0,
+      2
+     ]
+    }
+   ],
+   "cast_votes": [
+    2,
+    74,
+    20,
+    96
+   ],
+   "undervotes": [
+    1,
+    1,
+    0,
+    2
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Chief Justice, Supreme Court",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JIMMY BLACKLOCK",
+     "party": "REP",
+     "votes": [
+      2,
+      68,
+      17,
+      87
+     ]
+    },
+    {
+     "name": "MAGGIE ELLIS",
+     "party": "DEM",
+     "votes": [
+      0,
+      6,
+      3,
+      9
+     ]
+    }
+   ],
+   "cast_votes": [
+    2,
+    74,
+    20,
+    96
+   ],
+   "undervotes": [
+    1,
+    1,
+    0,
+    2
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

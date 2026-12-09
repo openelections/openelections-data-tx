@@ -1,0 +1,243 @@
+{
+ "precinct": "204",
+ "ballots_cast": 735,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "United States Senator",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "KEN PAXTON",
+     "party": "REP",
+     "votes": [
+      24,
+      318,
+      134,
+      476
+     ]
+    },
+    {
+     "name": "JAMES TALARICO",
+     "party": "DEM",
+     "votes": [
+      11,
+      148,
+      60,
+      219
+     ]
+    },
+    {
+     "name": "TED BROWN",
+     "party": "LIB",
+     "votes": [
+      1,
+      17,
+      13,
+      31
+     ]
+    }
+   ],
+   "cast_votes": [
+    36,
+    483,
+    207,
+    726
+   ],
+   "undervotes": [
+    0,
+    4,
+    3,
+    7
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "United States Representative, District No. 11",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "AUGUST PFLUGER",
+     "party": "REP",
+     "votes": [
+      26,
+      350,
+      158,
+      534
+     ]
+    },
+    {
+     "name": "CLAIRE REYNOLDS",
+     "party": "DEM",
+     "votes": [
+      10,
+      138,
+      52,
+      200
+     ]
+    }
+   ],
+   "cast_votes": [
+    36,
+    488,
+    210,
+    734
+   ],
+   "undervotes": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Governor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "GREG ABBOTT",
+     "party": "REP",
+     "votes": [
+      25,
+      335,
+      148,
+      508
+     ]
+    },
+    {
+     "name": "GINA HINOJOSA",
+     "party": "DEM",
+     "votes": [
+      10,
+      140,
+      56,
+      206
+     ]
+    },
+    {
+     "name": "PAT DIXON",
+     "party": "LIB",
+     "votes": [
+      0,
+      11,
+      5,
+      16
+     ]
+    }
+   ],
+   "cast_votes": [
+    35,
+    486,
+    209,
+    730
+   ],
+   "undervotes": [
+    1,
+    3,
+    1,
+    5
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Lieutenant Governor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAN PATRICK",
+     "party": "REP",
+     "votes": [
+      25,
+      340,
+      145,
+      510
+     ]
+    },
+    {
+     "name": "VIKKI GOODWIN",
+     "party": "DEM",
+     "votes": [
+      11,
+      132,
+      56,
+      199
+     ]
+    },
+    {
+     "name": "ANTHONY CRISTO",
+     "party": "LIB",
+     "votes": [
+      0,
+      10,
+      5,
+      15
+     ]
+    },
+    {
+     "name": "KEVIN MCCORMICK",
+     "party": "GRN",
+     "votes": [
+      0,
+      6,
+      3,
+      9
+     ]
+    }
+   ],
+   "cast_votes": [
+    36,
+    488,
+    209,
+    733
+   ],
+   "undervotes": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

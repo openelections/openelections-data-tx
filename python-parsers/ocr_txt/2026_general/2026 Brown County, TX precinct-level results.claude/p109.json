@@ -1,0 +1,86 @@
+{
+ "precinct": "316",
+ "ballots_cast": 147,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "May Independent School District Trustees",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "CHARLES \"CHUCK\" WOODS",
+     "party": "",
+     "votes": [
+      1,
+      17,
+      16,
+      34
+     ]
+    },
+    {
+     "name": "MICHAEL SEIDER",
+     "party": "",
+     "votes": [
+      1,
+      19,
+      13,
+      33
+     ]
+    },
+    {
+     "name": "ALLISON VAIL",
+     "party": "",
+     "votes": [
+      1,
+      12,
+      10,
+      23
+     ]
+    },
+    {
+     "name": "BO E. ALLEN",
+     "party": "",
+     "votes": [
+      4,
+      30,
+      22,
+      56
+     ]
+    },
+    {
+     "name": "BEN MCINNIS",
+     "party": "",
+     "votes": [
+      3,
+      27,
+      21,
+      51
+     ]
+    }
+   ],
+   "cast_votes": [
+    10,
+    105,
+    82,
+    197
+   ],
+   "undervotes": [
+    74,
+    211,
+    106,
+    391
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

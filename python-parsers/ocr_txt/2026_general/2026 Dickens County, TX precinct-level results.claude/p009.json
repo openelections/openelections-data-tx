@@ -1,0 +1,264 @@
+{
+ "precinct": "1B",
+ "ballots_cast": 43,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "United States Senator",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "KEN PAXTON",
+     "party": "REP",
+     "votes": [
+      2,
+      15,
+      15,
+      32
+     ]
+    },
+    {
+     "name": "JAMES TALARICO",
+     "party": "DEM",
+     "votes": [
+      0,
+      1,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "TED BROWN",
+     "party": "LIB",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Avery Ayers (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Bradford \"Brad\" Hall (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Bradford Hall (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Jade Simmons (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Zul Mohamed (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "cast_votes": [
+    2,
+    16,
+    23,
+    41
+   ],
+   "undervotes": [
+    0,
+    0,
+    2,
+    2
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "United States Representative, District No. 13",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "RONNY JACKSON",
+     "party": "REP",
+     "votes": [
+      2,
+      15,
+      16,
+      33
+     ]
+    },
+    {
+     "name": "MARK NAIR",
+     "party": "DEM",
+     "votes": [
+      0,
+      1,
+      9,
+      10
+     ]
+    }
+   ],
+   "cast_votes": [
+    2,
+    16,
+    25,
+    43
+   ],
+   "undervotes": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Governor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "GREG ABBOTT",
+     "party": "REP",
+     "votes": [
+      2,
+      15,
+      18,
+      35
+     ]
+    },
+    {
+     "name": "GINA HINOJOSA",
+     "party": "DEM",
+     "votes": [
+      0,
+      1,
+      7,
+      8
+     ]
+    },
+    {
+     "name": "PAT DIXON",
+     "party": "LIB",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Edward Earl Giles (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Jenn Mack (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Jinghpaw Majoishingra (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Mike Miller (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "cast_votes": [
+    2,
+    16,
+    25,
+    43
+   ],
+   "undervotes": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

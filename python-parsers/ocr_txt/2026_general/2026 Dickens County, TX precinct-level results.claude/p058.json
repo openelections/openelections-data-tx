@@ -1,0 +1,224 @@
+{
+ "precinct": "6B",
+ "ballots_cast": 173,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Lieutenant Governor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAN PATRICK",
+     "party": "REP",
+     "votes": [
+      6,
+      72,
+      63,
+      141
+     ]
+    },
+    {
+     "name": "VIKKI GOODWIN",
+     "party": "DEM",
+     "votes": [
+      3,
+      16,
+      2,
+      21
+     ]
+    },
+    {
+     "name": "ANTHONY CRISTO",
+     "party": "LIB",
+     "votes": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "KEVIN MCCORMICK",
+     "party": "GRN",
+     "votes": [
+      0,
+      2,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Arturo Espinosa (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Stephen Samuelson (W)",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "cast_votes": [
+    9,
+    90,
+    67,
+    166
+   ],
+   "undervotes": [
+    0,
+    2,
+    5,
+    7
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Attorney General",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "MAYES MIDDLETON",
+     "party": "REP",
+     "votes": [
+      5,
+      76,
+      66,
+      147
+     ]
+    },
+    {
+     "name": "NATHAN JOHNSON",
+     "party": "DEM",
+     "votes": [
+      3,
+      15,
+      1,
+      19
+     ]
+    },
+    {
+     "name": "TOM OXFORD",
+     "party": "LIB",
+     "votes": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    91,
+    68,
+    167
+   ],
+   "undervotes": [
+    1,
+    1,
+    4,
+    6
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Comptroller of Public Accounts",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DON HUFFINES",
+     "party": "REP",
+     "votes": [
+      5,
+      74,
+      66,
+      145
+     ]
+    },
+    {
+     "name": "SARAH ECKHARDT",
+     "party": "DEM",
+     "votes": [
+      2,
+      16,
+      2,
+      20
+     ]
+    },
+    {
+     "name": "V. ALONZO ECHAVARRIA-GARZA",
+     "party": "LIB",
+     "votes": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "SHEHLA FAIZI",
+     "party": "GRN",
+     "votes": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    90,
+    68,
+    166
+   ],
+   "undervotes": [
+    1,
+    2,
+    4,
+    7
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "precinct": "3",
+ "ballots_cast": 317,
+ "registered_voters": 823,
+ "races": [
+  {
+   "title": "Jim Hogg Independent School District Trustee At-Large - Vote for none or one",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "LUIS GUERRA",
+     "party": "",
+     "votes": [
+      15,
+      56,
+      28,
+      99
+     ]
+    },
+    {
+     "name": "TANYA SHARP RAMIREZ",
+     "party": "",
+     "votes": [
+      31,
+      93,
+      67,
+      191
+     ]
+    }
+   ],
+   "cast_votes": [
+    46,
+    149,
+    95,
+    290
+   ],
+   "undervotes": [
+    6,
+    11,
+    9,
+    26
+   ],
+   "overvotes": [
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "title": "Jim Hogg Independent School District Trustee, Precinct 3 - Vote for none or one",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BELINDA C. MOLINA",
+     "party": "",
+     "votes": [
+      27,
+      107,
+      69,
+      203
+     ]
+    }
+   ],
+   "cast_votes": [
+    27,
+    107,
+    69,
+    203
+   ],
+   "undervotes": [
+    26,
+    53,
+    35,
+    114
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

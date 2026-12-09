@@ -1,0 +1,203 @@
+{
+ "precinct": "1",
+ "ballots_cast": 334,
+ "registered_voters": 850,
+ "races": [
+  {
+   "title": "Judge, Court of Criminal Appeals, Place 4",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "KEVIN PATRICK YEARY",
+     "party": "REP",
+     "votes": [
+      8,
+      28,
+      27,
+      63
+     ]
+    },
+    {
+     "name": "AUDRA RILEY",
+     "party": "DEM",
+     "votes": [
+      18,
+      146,
+      72,
+      236
+     ]
+    }
+   ],
+   "cast_votes": [
+    26,
+    174,
+    99,
+    299
+   ],
+   "undervotes": [
+    8,
+    15,
+    12,
+    35
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Judge, Court of Criminal Appeals, Place 9",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JOHN MESSINGER",
+     "party": "REP",
+     "votes": [
+      7,
+      30,
+      27,
+      64
+     ]
+    },
+    {
+     "name": "HOLLY TAYLOR",
+     "party": "DEM",
+     "votes": [
+      19,
+      143,
+      72,
+      234
+     ]
+    }
+   ],
+   "cast_votes": [
+    26,
+    173,
+    99,
+    298
+   ],
+   "undervotes": [
+    8,
+    15,
+    12,
+    35
+   ],
+   "overvotes": [
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "title": "State Senator, District No. 21",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JULIE DAHLBERG",
+     "party": "REP",
+     "votes": [
+      2,
+      19,
+      25,
+      46
+     ]
+    },
+    {
+     "name": "JUDITH ZAFFIRINI",
+     "party": "DEM",
+     "votes": [
+      30,
+      166,
+      79,
+      275
+     ]
+    }
+   ],
+   "cast_votes": [
+    32,
+    185,
+    104,
+    321
+   ],
+   "undervotes": [
+    2,
+    4,
+    7,
+    13
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "State Representative, District No. 31",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "RYAN GUILLEN",
+     "party": "REP",
+     "votes": [
+      10,
+      50,
+      48,
+      108
+     ]
+    },
+    {
+     "name": "JENNIFER \"JJ\" DOMINGUEZ",
+     "party": "DEM",
+     "votes": [
+      18,
+      139,
+      60,
+      217
+     ]
+    }
+   ],
+   "cast_votes": [
+    28,
+    189,
+    108,
+    325
+   ],
+   "undervotes": [
+    6,
+    0,
+    3,
+    9
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

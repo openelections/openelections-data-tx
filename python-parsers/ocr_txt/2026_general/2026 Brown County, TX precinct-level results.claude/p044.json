@@ -1,0 +1,213 @@
+{
+ "precinct": "204",
+ "ballots_cast": 735,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice, Supreme Court, Place 7",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "KYLE HAWKINS",
+     "party": "REP",
+     "votes": [
+      23,
+      346,
+      151,
+      520
+     ]
+    },
+    {
+     "name": "KRISTEN HAWKINS",
+     "party": "DEM",
+     "votes": [
+      5,
+      139,
+      56,
+      200
+     ]
+    }
+   ],
+   "cast_votes": [
+    28,
+    485,
+    207,
+    720
+   ],
+   "undervotes": [
+    7,
+    4,
+    3,
+    14
+   ],
+   "overvotes": [
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "title": "Justice, Supreme Court, Place 8",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BRETT BUSBY",
+     "party": "REP",
+     "votes": [
+      21,
+      352,
+      152,
+      525
+     ]
+    },
+    {
+     "name": "GISELA D. TRIANA",
+     "party": "DEM",
+     "votes": [
+      5,
+      132,
+      53,
+      190
+     ]
+    }
+   ],
+   "cast_votes": [
+    26,
+    484,
+    205,
+    715
+   ],
+   "undervotes": [
+    10,
+    5,
+    5,
+    20
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Judge, Court of Criminal Appeals, Place 3",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "THOMAS SMITH",
+     "party": "REP",
+     "votes": [
+      21,
+      350,
+      146,
+      517
+     ]
+    },
+    {
+     "name": "OKEY ANYIAM",
+     "party": "DEM",
+     "votes": [
+      6,
+      126,
+      50,
+      182
+     ]
+    },
+    {
+     "name": "MARK ASH",
+     "party": "LIB",
+     "votes": [
+      0,
+      10,
+      10,
+      20
+     ]
+    }
+   ],
+   "cast_votes": [
+    27,
+    486,
+    206,
+    719
+   ],
+   "undervotes": [
+    8,
+    3,
+    4,
+    15
+   ],
+   "overvotes": [
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "title": "Judge, Court of Criminal Appeals, Place 4",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "KEVIN PATRICK YEARY",
+     "party": "REP",
+     "votes": [
+      23,
+      348,
+      154,
+      525
+     ]
+    },
+    {
+     "name": "AUDRA RILEY",
+     "party": "DEM",
+     "votes": [
+      5,
+      135,
+      51,
+      191
+     ]
+    }
+   ],
+   "cast_votes": [
+    28,
+    483,
+    205,
+    716
+   ],
+   "undervotes": [
+    8,
+    6,
+    5,
+    19
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

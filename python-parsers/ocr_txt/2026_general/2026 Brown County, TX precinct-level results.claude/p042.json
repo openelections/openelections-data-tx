@@ -1,0 +1,194 @@
+{
+ "precinct": "204",
+ "ballots_cast": 735,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Attorney General",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "MAYES MIDDLETON",
+     "party": "REP",
+     "votes": [
+      25,
+      345,
+      148,
+      518
+     ]
+    },
+    {
+     "name": "NATHAN JOHNSON",
+     "party": "DEM",
+     "votes": [
+      11,
+      129,
+      51,
+      191
+     ]
+    },
+    {
+     "name": "TOM OXFORD",
+     "party": "LIB",
+     "votes": [
+      0,
+      11,
+      10,
+      21
+     ]
+    }
+   ],
+   "cast_votes": [
+    36,
+    485,
+    209,
+    730
+   ],
+   "undervotes": [
+    0,
+    4,
+    1,
+    5
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Comptroller of Public Accounts",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DON HUFFINES",
+     "party": "REP",
+     "votes": [
+      26,
+      340,
+      148,
+      514
+     ]
+    },
+    {
+     "name": "SARAH ECKHARDT",
+     "party": "DEM",
+     "votes": [
+      10,
+      136,
+      49,
+      195
+     ]
+    },
+    {
+     "name": "V. ALONZO ECHAVARRIA-GARZA",
+     "party": "LIB",
+     "votes": [
+      0,
+      8,
+      8,
+      16
+     ]
+    },
+    {
+     "name": "SHEHLA FAIZI",
+     "party": "GRN",
+     "votes": [
+      0,
+      2,
+      2,
+      4
+     ]
+    }
+   ],
+   "cast_votes": [
+    36,
+    486,
+    207,
+    729
+   ],
+   "undervotes": [
+    0,
+    3,
+    3,
+    6
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Commissioner of the General Land Office",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAWN BUCKINGHAM",
+     "party": "REP",
+     "votes": [
+      25,
+      348,
+      154,
+      527
+     ]
+    },
+    {
+     "name": "BENJAMIN FLORES",
+     "party": "DEM",
+     "votes": [
+      11,
+      132,
+      49,
+      192
+     ]
+    },
+    {
+     "name": "NEILL SNIDER",
+     "party": "LIB",
+     "votes": [
+      0,
+      5,
+      5,
+      10
+     ]
+    }
+   ],
+   "cast_votes": [
+    36,
+    485,
+    208,
+    729
+   ],
+   "undervotes": [
+    0,
+    4,
+    2,
+    6
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

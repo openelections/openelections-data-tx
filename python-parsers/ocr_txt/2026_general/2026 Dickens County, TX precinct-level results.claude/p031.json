@@ -1,0 +1,202 @@
+{
+ "precinct": "3B",
+ "ballots_cast": 166,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice, 7th Court of Appeals District, Place No. 2 Unexpired Term",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "LAURA PRATT",
+     "party": "REP",
+     "votes": [
+      3,
+      65,
+      70,
+      138
+     ]
+    }
+   ],
+   "cast_votes": [
+    3,
+    65,
+    70,
+    138
+   ],
+   "undervotes": [
+    0,
+    16,
+    12,
+    28
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "District Judge, 110th Judicial District",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "TARYN MINTER",
+     "party": "REP",
+     "votes": [
+      3,
+      66,
+      70,
+      139
+     ]
+    }
+   ],
+   "cast_votes": [
+    3,
+    66,
+    70,
+    139
+   ],
+   "undervotes": [
+    0,
+    15,
+    12,
+    27
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Judge",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "KEVIN BRENDLE",
+     "party": "REP",
+     "votes": [
+      3,
+      64,
+      58,
+      125
+     ]
+    }
+   ],
+   "cast_votes": [
+    3,
+    64,
+    58,
+    125
+   ],
+   "undervotes": [
+    0,
+    17,
+    24,
+    41
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "District and County Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DANAY CARNES",
+     "party": "REP",
+     "votes": [
+      3,
+      74,
+      71,
+      148
+     ]
+    }
+   ],
+   "cast_votes": [
+    3,
+    74,
+    71,
+    148
+   ],
+   "undervotes": [
+    0,
+    7,
+    11,
+    18
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Treasurer",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BRANDI ABBOTT",
+     "party": "REP",
+     "votes": [
+      3,
+      69,
+      69,
+      141
+     ]
+    }
+   ],
+   "cast_votes": [
+    3,
+    69,
+    69,
+    141
+   ],
+   "undervotes": [
+    0,
+    12,
+    13,
+    25
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

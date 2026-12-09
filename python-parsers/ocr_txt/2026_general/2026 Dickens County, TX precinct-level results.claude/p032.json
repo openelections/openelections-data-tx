@@ -1,0 +1,95 @@
+{
+ "precinct": "3B",
+ "ballots_cast": 166,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice of the Peace",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "STELLA CARTER",
+     "party": "REP",
+     "votes": [
+      3,
+      72,
+      71,
+      146
+     ]
+    }
+   ],
+   "cast_votes": [
+    3,
+    72,
+    71,
+    146
+   ],
+   "undervotes": [
+    0,
+    9,
+    11,
+    20
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Spur ISD Proposition A",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "For",
+     "party": "",
+     "votes": [
+      1,
+      49,
+      45,
+      95
+     ]
+    },
+    {
+     "name": "Against",
+     "party": "",
+     "votes": [
+      2,
+      29,
+      34,
+      65
+     ]
+    }
+   ],
+   "cast_votes": [
+    3,
+    78,
+    79,
+    160
+   ],
+   "undervotes": [
+    0,
+    3,
+    3,
+    6
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "precinct": "1",
+ "ballots_cast": 334,
+ "registered_voters": 850,
+ "races": [
+  {
+   "title": "District Judge, 229th Judicial District",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BALDEMAR \"BALDE\" GARZA",
+     "party": "DEM",
+     "votes": [
+      30,
+      167,
+      88,
+      285
+     ]
+    }
+   ],
+   "cast_votes": [
+    30,
+    167,
+    88,
+    285
+   ],
+   "undervotes": [
+    4,
+    22,
+    23,
+    49
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Judge",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JUAN CARLOS GUERRA",
+     "party": "DEM",
+     "votes": [
+      31,
+      159,
+      88,
+      278
+     ]
+    }
+   ],
+   "cast_votes": [
+    31,
+    159,
+    88,
+    278
+   ],
+   "undervotes": [
+    3,
+    30,
+    23,
+    56
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "District and County Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "ZONIA GARZA MORALES",
+     "party": "DEM",
+     "votes": [
+      30,
+      160,
+      89,
+      279
+     ]
+    }
+   ],
+   "cast_votes": [
+    30,
+    160,
+    89,
+    279
+   ],
+   "undervotes": [
+    4,
+    29,
+    22,
+    55
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Treasurer",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "GEORGINA YVETTE GARZA",
+     "party": "DEM",
+     "votes": [
+      26,
+      163,
+      83,
+      272
+     ]
+    }
+   ],
+   "cast_votes": [
+    26,
+    163,
+    83,
+    272
+   ],
+   "undervotes": [
+    8,
+    26,
+    28,
+    62
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice of the Peace, Precinct No. 1",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "YVONNE A (BUNNIE) SAENZ",
+     "party": "DEM",
+     "votes": [
+      29,
+      171,
+      88,
+      288
+     ]
+    }
+   ],
+   "cast_votes": [
+    29,
+    171,
+    88,
+    288
+   ],
+   "undervotes": [
+    5,
+    18,
+    23,
+    46
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

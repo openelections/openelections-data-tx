@@ -1,0 +1,204 @@
+{
+ "precinct": "1",
+ "ballots_cast": 334,
+ "registered_voters": 850,
+ "races": [
+  {
+   "title": "Lieutenant Governor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAN PATRICK",
+     "party": "REP",
+     "votes": [
+      7,
+      34,
+      33,
+      74
+     ]
+    },
+    {
+     "name": "VIKKI GOODWIN",
+     "party": "DEM",
+     "votes": [
+      21,
+      139,
+      68,
+      228
+     ]
+    },
+    {
+     "name": "ANTHONY CRISTO",
+     "party": "LIB",
+     "votes": [
+      1,
+      3,
+      1,
+      5
+     ]
+    },
+    {
+     "name": "KEVIN MCCORMICK",
+     "party": "GRN",
+     "votes": [
+      0,
+      2,
+      0,
+      2
+     ]
+    }
+   ],
+   "cast_votes": [
+    29,
+    178,
+    102,
+    309
+   ],
+   "undervotes": [
+    5,
+    10,
+    9,
+    24
+   ],
+   "overvotes": [
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "title": "Attorney General",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "MAYES MIDDLETON",
+     "party": "REP",
+     "votes": [
+      7,
+      27,
+      27,
+      61
+     ]
+    },
+    {
+     "name": "NATHAN JOHNSON",
+     "party": "DEM",
+     "votes": [
+      21,
+      146,
+      72,
+      239
+     ]
+    },
+    {
+     "name": "TOM OXFORD",
+     "party": "LIB",
+     "votes": [
+      0,
+      3,
+      2,
+      5
+     ]
+    }
+   ],
+   "cast_votes": [
+    28,
+    176,
+    101,
+    305
+   ],
+   "undervotes": [
+    6,
+    13,
+    10,
+    29
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Comptroller of Public Accounts",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DON HUFFINES",
+     "party": "REP",
+     "votes": [
+      6,
+      27,
+      26,
+      59
+     ]
+    },
+    {
+     "name": "SARAH ECKHARDT",
+     "party": "DEM",
+     "votes": [
+      21,
+      140,
+      68,
+      229
+     ]
+    },
+    {
+     "name": "V. ALONZO ECHAVARRIA-GARZA",
+     "party": "LIB",
+     "votes": [
+      3,
+      9,
+      4,
+      16
+     ]
+    },
+    {
+     "name": "SHEHLA FAIZI",
+     "party": "GRN",
+     "votes": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "cast_votes": [
+    30,
+    176,
+    99,
+    305
+   ],
+   "undervotes": [
+    4,
+    13,
+    12,
+    29
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

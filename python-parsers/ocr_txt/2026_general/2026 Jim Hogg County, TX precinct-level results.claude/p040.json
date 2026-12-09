@@ -1,0 +1,134 @@
+{
+ "precinct": "5",
+ "ballots_cast": 9,
+ "registered_voters": 17,
+ "races": [
+  {
+   "title": "Justice of the Peace, Precinct No. 4",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "AARON SALAZAR",
+     "party": "DEM",
+     "votes": [
+      0,
+      1,
+      6,
+      7
+     ]
+    }
+   ],
+   "cast_votes": [
+    0,
+    1,
+    6,
+    7
+   ],
+   "undervotes": [
+    0,
+    2,
+    0,
+    2
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Jim Hogg Independent School District Trustee At-Large - Vote for none or one",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "LUIS GUERRA",
+     "party": "",
+     "votes": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "TANYA SHARP RAMIREZ",
+     "party": "",
+     "votes": [
+      0,
+      2,
+      4,
+      6
+     ]
+    }
+   ],
+   "cast_votes": [
+    0,
+    2,
+    6,
+    8
+   ],
+   "undervotes": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Jim Hogg Independent School District Trustee, Precinct 4 - Vote for none or one",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "EDDIE PENA",
+     "party": "",
+     "votes": [
+      0,
+      2,
+      5,
+      7
+     ]
+    }
+   ],
+   "cast_votes": [
+    0,
+    2,
+    5,
+    7
+   ],
+   "undervotes": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

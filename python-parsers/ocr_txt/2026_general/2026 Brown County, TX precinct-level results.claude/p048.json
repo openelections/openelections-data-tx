@@ -1,0 +1,85 @@
+{
+ "precinct": "204",
+ "ballots_cast": 735,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice of the Peace, Precinct No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "HAROLD E. HOGAN",
+     "party": "REP",
+     "votes": [
+      23,
+      397,
+      179,
+      599
+     ]
+    }
+   ],
+   "cast_votes": [
+    23,
+    397,
+    179,
+    599
+   ],
+   "undervotes": [
+    13,
+    92,
+    31,
+    136
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Constable, Precinct No. 2 Unexpired Term",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "TYE LANGEHENNIG",
+     "party": "REP",
+     "votes": [
+      23,
+      388,
+      173,
+      584
+     ]
+    }
+   ],
+   "cast_votes": [
+    23,
+    388,
+    173,
+    584
+   ],
+   "undervotes": [
+    13,
+    101,
+    37,
+    151
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

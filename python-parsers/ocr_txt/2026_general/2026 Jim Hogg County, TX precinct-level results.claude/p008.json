@@ -1,0 +1,56 @@
+{
+ "precinct": "1",
+ "ballots_cast": 334,
+ "registered_voters": 850,
+ "races": [
+  {
+   "title": "Jim Hogg Independent School District Trustee At-Large - Vote for none or one",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "LUIS GUERRA",
+     "party": "",
+     "votes": [
+      10,
+      47,
+      30,
+      87
+     ]
+    },
+    {
+     "name": "TANYA SHARP RAMIREZ",
+     "party": "",
+     "votes": [
+      19,
+      126,
+      71,
+      216
+     ]
+    }
+   ],
+   "cast_votes": [
+    29,
+    173,
+    101,
+    303
+   ],
+   "undervotes": [
+    5,
+    16,
+    10,
+    31
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

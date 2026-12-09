@@ -1,0 +1,164 @@
+{
+ "precinct": "212",
+ "ballots_cast": 591,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice of the Peace, Precinct No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "HAROLD E. HOGAN",
+     "party": "REP",
+     "votes": [
+      15,
+      268,
+      238,
+      521
+     ]
+    }
+   ],
+   "cast_votes": [
+    15,
+    268,
+    238,
+    521
+   ],
+   "undervotes": [
+    16,
+    36,
+    18,
+    70
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Constable, Precinct No. 2 Unexpired Term",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "TYE LANGEHENNIG",
+     "party": "REP",
+     "votes": [
+      15,
+      267,
+      236,
+      518
+     ]
+    }
+   ],
+   "cast_votes": [
+    15,
+    267,
+    236,
+    518
+   ],
+   "undervotes": [
+    16,
+    37,
+    20,
+    73
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "May Independent School District Trustees",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "CHARLES \"CHUCK\" WOODS",
+     "party": "",
+     "votes": [
+      11,
+      132,
+      130,
+      273
+     ]
+    },
+    {
+     "name": "MICHAEL SEIDER",
+     "party": "",
+     "votes": [
+      5,
+      93,
+      110,
+      208
+     ]
+    },
+    {
+     "name": "ALLISON VAIL",
+     "party": "",
+     "votes": [
+      6,
+      79,
+      96,
+      181
+     ]
+    },
+    {
+     "name": "BO E. ALLEN",
+     "party": "",
+     "votes": [
+      8,
+      151,
+      148,
+      307
+     ]
+    },
+    {
+     "name": "BEN MCINNIS",
+     "party": "",
+     "votes": [
+      8,
+      130,
+      134,
+      272
+     ]
+    }
+   ],
+   "cast_votes": [
+    38,
+    585,
+    618,
+    1241
+   ],
+   "undervotes": [
+    86,
+    631,
+    406,
+    1123
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

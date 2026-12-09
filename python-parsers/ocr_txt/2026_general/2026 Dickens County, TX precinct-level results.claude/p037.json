@@ -1,0 +1,203 @@
+{
+ "precinct": "4B",
+ "ballots_cast": 130,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Judge, Court of Criminal Appeals, Place 4",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "KEVIN PATRICK YEARY",
+     "party": "REP",
+     "votes": [
+      9,
+      41,
+      50,
+      100
+     ]
+    },
+    {
+     "name": "AUDRA RILEY",
+     "party": "DEM",
+     "votes": [
+      3,
+      10,
+      8,
+      21
+     ]
+    }
+   ],
+   "cast_votes": [
+    12,
+    51,
+    58,
+    121
+   ],
+   "undervotes": [
+    0,
+    1,
+    8,
+    9
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Judge, Court of Criminal Appeals, Place 9",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JOHN MESSINGER",
+     "party": "REP",
+     "votes": [
+      8,
+      41,
+      51,
+      100
+     ]
+    },
+    {
+     "name": "HOLLY TAYLOR",
+     "party": "DEM",
+     "votes": [
+      3,
+      11,
+      7,
+      21
+     ]
+    }
+   ],
+   "cast_votes": [
+    11,
+    52,
+    58,
+    121
+   ],
+   "undervotes": [
+    1,
+    0,
+    8,
+    9
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "State Senator, District No. 28",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "CHARLES PERRY",
+     "party": "REP",
+     "votes": [
+      8,
+      42,
+      53,
+      103
+     ]
+    },
+    {
+     "name": "RILEY RODRIQUEZ",
+     "party": "DEM",
+     "votes": [
+      4,
+      9,
+      8,
+      21
+     ]
+    }
+   ],
+   "cast_votes": [
+    12,
+    51,
+    61,
+    124
+   ],
+   "undervotes": [
+    0,
+    1,
+    5,
+    6
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "State Representative, District No. 83",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DUSTIN BURROWS",
+     "party": "REP",
+     "votes": [
+      8,
+      43,
+      52,
+      103
+     ]
+    },
+    {
+     "name": "MALIK WILLIAMS",
+     "party": "DEM",
+     "votes": [
+      4,
+      9,
+      7,
+      20
+     ]
+    }
+   ],
+   "cast_votes": [
+    12,
+    52,
+    59,
+    123
+   ],
+   "undervotes": [
+    0,
+    0,
+    7,
+    7
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

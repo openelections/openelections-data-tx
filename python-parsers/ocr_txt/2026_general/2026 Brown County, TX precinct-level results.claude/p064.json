@@ -1,0 +1,164 @@
+{
+ "precinct": "214",
+ "ballots_cast": 545,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice of the Peace, Precinct No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "HAROLD E. HOGAN",
+     "party": "REP",
+     "votes": [
+      23,
+      346,
+      125,
+      494
+     ]
+    }
+   ],
+   "cast_votes": [
+    23,
+    346,
+    125,
+    494
+   ],
+   "undervotes": [
+    3,
+    35,
+    13,
+    51
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Constable, Precinct No. 2 Unexpired Term",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "TYE LANGEHENNIG",
+     "party": "REP",
+     "votes": [
+      24,
+      347,
+      123,
+      494
+     ]
+    }
+   ],
+   "cast_votes": [
+    24,
+    347,
+    123,
+    494
+   ],
+   "undervotes": [
+    2,
+    34,
+    15,
+    51
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "May Independent School District Trustees",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "CHARLES \"CHUCK\" WOODS",
+     "party": "",
+     "votes": [
+      9,
+      164,
+      70,
+      243
+     ]
+    },
+    {
+     "name": "MICHAEL SEIDER",
+     "party": "",
+     "votes": [
+      3,
+      72,
+      35,
+      110
+     ]
+    },
+    {
+     "name": "ALLISON VAIL",
+     "party": "",
+     "votes": [
+      6,
+      100,
+      34,
+      140
+     ]
+    },
+    {
+     "name": "BO E. ALLEN",
+     "party": "",
+     "votes": [
+      9,
+      138,
+      44,
+      191
+     ]
+    },
+    {
+     "name": "BEN MCINNIS",
+     "party": "",
+     "votes": [
+      6,
+      107,
+      35,
+      148
+     ]
+    }
+   ],
+   "cast_votes": [
+    33,
+    581,
+    218,
+    832
+   ],
+   "undervotes": [
+    71,
+    943,
+    334,
+    1348
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

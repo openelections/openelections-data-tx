@@ -1,0 +1,46 @@
+{
+ "precinct": "411",
+ "ballots_cast": 541,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice of the Peace, Precinct No. 4",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JOHN HUNTER",
+     "party": "REP",
+     "votes": [
+      22,
+      267,
+      142,
+      431
+     ]
+    }
+   ],
+   "cast_votes": [
+    22,
+    267,
+    142,
+    431
+   ],
+   "undervotes": [
+    6,
+    76,
+    28,
+    110
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

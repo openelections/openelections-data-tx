@@ -1,0 +1,173 @@
+{
+ "precinct": "101",
+ "ballots_cast": 1338,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice, 15th Court of Appeals District, Place No. 3",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "APRIL FARRIS",
+     "party": "REP",
+     "votes": [
+      73,
+      753,
+      256,
+      1082
+     ]
+    },
+    {
+     "name": "MARC M. MEYER",
+     "party": "DEM",
+     "votes": [
+      26,
+      141,
+      49,
+      216
+     ]
+    }
+   ],
+   "cast_votes": [
+    99,
+    894,
+    305,
+    1298
+   ],
+   "undervotes": [
+    3,
+    27,
+    9,
+    39
+   ],
+   "overvotes": [
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "title": "Justice, 11th Court of Appeals District, Place No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BRUCE WILLIAMS",
+     "party": "REP",
+     "votes": [
+      78,
+      806,
+      279,
+      1163
+     ]
+    }
+   ],
+   "cast_votes": [
+    78,
+    806,
+    279,
+    1163
+   ],
+   "undervotes": [
+    25,
+    115,
+    35,
+    175
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Judge",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "TOM MUNSON",
+     "party": "REP",
+     "votes": [
+      76,
+      819,
+      281,
+      1176
+     ]
+    }
+   ],
+   "cast_votes": [
+    76,
+    819,
+    281,
+    1176
+   ],
+   "undervotes": [
+    27,
+    102,
+    33,
+    162
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Judge, County Court-at-Law",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "SAM C. MOSS",
+     "party": "REP",
+     "votes": [
+      76,
+      815,
+      275,
+      1166
+     ]
+    }
+   ],
+   "cast_votes": [
+    76,
+    815,
+    275,
+    1166
+   ],
+   "undervotes": [
+    27,
+    106,
+    39,
+    172
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

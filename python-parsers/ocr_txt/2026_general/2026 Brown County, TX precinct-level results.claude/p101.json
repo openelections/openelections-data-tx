@@ -1,0 +1,202 @@
+{
+ "precinct": "308",
+ "ballots_cast": 647,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "District Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "CHERYL JONES",
+     "party": "REP",
+     "votes": [
+      5,
+      243,
+      358,
+      606
+     ]
+    }
+   ],
+   "cast_votes": [
+    5,
+    243,
+    358,
+    606
+   ],
+   "undervotes": [
+    2,
+    17,
+    22,
+    41
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "VICKY GODFREY JENKINS",
+     "party": "REP",
+     "votes": [
+      5,
+      241,
+      358,
+      604
+     ]
+    }
+   ],
+   "cast_votes": [
+    5,
+    241,
+    358,
+    604
+   ],
+   "undervotes": [
+    2,
+    19,
+    22,
+    43
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Treasurer",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAVID BECKTOLD",
+     "party": "REP",
+     "votes": [
+      5,
+      244,
+      365,
+      614
+     ]
+    }
+   ],
+   "cast_votes": [
+    5,
+    244,
+    365,
+    614
+   ],
+   "undervotes": [
+    2,
+    16,
+    15,
+    33
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Surveyor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DON KING",
+     "party": "REP",
+     "votes": [
+      5,
+      241,
+      360,
+      606
+     ]
+    }
+   ],
+   "cast_votes": [
+    5,
+    241,
+    360,
+    606
+   ],
+   "undervotes": [
+    2,
+    19,
+    20,
+    41
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice of the Peace, Precinct No. 3",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "TROY CARROLL",
+     "party": "REP",
+     "votes": [
+      5,
+      240,
+      362,
+      607
+     ]
+    }
+   ],
+   "cast_votes": [
+    5,
+    240,
+    362,
+    607
+   ],
+   "undervotes": [
+    2,
+    20,
+    18,
+    40
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "precinct": "SK",
+ "ballots_cast": 8,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Spur ISD Proposition A",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "For",
+     "party": "",
+     "votes": [
+      0,
+      6,
+      0,
+      6
+     ]
+    },
+    {
+     "name": "Against",
+     "party": "",
+     "votes": [
+      0,
+      2,
+      0,
+      2
+     ]
+    }
+   ],
+   "cast_votes": [
+    0,
+    8,
+    0,
+    8
+   ],
+   "undervotes": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

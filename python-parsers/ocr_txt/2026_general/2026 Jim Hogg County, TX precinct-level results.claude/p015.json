@@ -1,0 +1,202 @@
+{
+ "precinct": "2",
+ "ballots_cast": 398,
+ "registered_voters": 774,
+ "races": [
+  {
+   "title": "District Judge, 229th Judicial District",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BALDEMAR \"BALDE\" GARZA",
+     "party": "DEM",
+     "votes": [
+      35,
+      196,
+      90,
+      321
+     ]
+    }
+   ],
+   "cast_votes": [
+    35,
+    196,
+    90,
+    321
+   ],
+   "undervotes": [
+    9,
+    38,
+    30,
+    77
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Judge",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JUAN CARLOS GUERRA",
+     "party": "DEM",
+     "votes": [
+      32,
+      184,
+      98,
+      314
+     ]
+    }
+   ],
+   "cast_votes": [
+    32,
+    184,
+    98,
+    314
+   ],
+   "undervotes": [
+    12,
+    50,
+    22,
+    84
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "District and County Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "ZONIA GARZA MORALES",
+     "party": "DEM",
+     "votes": [
+      33,
+      184,
+      97,
+      314
+     ]
+    }
+   ],
+   "cast_votes": [
+    33,
+    184,
+    97,
+    314
+   ],
+   "undervotes": [
+    11,
+    50,
+    23,
+    84
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Treasurer",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "GEORGINA YVETTE GARZA",
+     "party": "DEM",
+     "votes": [
+      30,
+      183,
+      94,
+      307
+     ]
+    }
+   ],
+   "cast_votes": [
+    30,
+    183,
+    94,
+    307
+   ],
+   "undervotes": [
+    14,
+    51,
+    26,
+    91
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Commissioner, Precinct No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "ABELARDO \"VALO\" ALANIZ",
+     "party": "DEM",
+     "votes": [
+      32,
+      185,
+      101,
+      318
+     ]
+    }
+   ],
+   "cast_votes": [
+    32,
+    185,
+    101,
+    318
+   ],
+   "undervotes": [
+    12,
+    49,
+    19,
+    80
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

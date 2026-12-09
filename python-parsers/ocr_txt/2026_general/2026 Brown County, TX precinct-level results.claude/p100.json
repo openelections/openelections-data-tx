@@ -1,0 +1,173 @@
+{
+ "precinct": "308",
+ "ballots_cast": 647,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice, 15th Court of Appeals District, Place No. 3",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "APRIL FARRIS",
+     "party": "REP",
+     "votes": [
+      6,
+      237,
+      349,
+      592
+     ]
+    },
+    {
+     "name": "MARC M. MEYER",
+     "party": "DEM",
+     "votes": [
+      1,
+      19,
+      26,
+      46
+     ]
+    }
+   ],
+   "cast_votes": [
+    7,
+    256,
+    375,
+    638
+   ],
+   "undervotes": [
+    0,
+    4,
+    5,
+    9
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice, 11th Court of Appeals District, Place No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BRUCE WILLIAMS",
+     "party": "REP",
+     "votes": [
+      6,
+      243,
+      355,
+      604
+     ]
+    }
+   ],
+   "cast_votes": [
+    6,
+    243,
+    355,
+    604
+   ],
+   "undervotes": [
+    1,
+    17,
+    25,
+    43
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Judge",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "TOM MUNSON",
+     "party": "REP",
+     "votes": [
+      6,
+      241,
+      358,
+      605
+     ]
+    }
+   ],
+   "cast_votes": [
+    6,
+    241,
+    358,
+    605
+   ],
+   "undervotes": [
+    1,
+    19,
+    22,
+    42
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Judge, County Court-at-Law",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "SAM C. MOSS",
+     "party": "REP",
+     "votes": [
+      6,
+      238,
+      351,
+      595
+     ]
+    }
+   ],
+   "cast_votes": [
+    6,
+    238,
+    351,
+    595
+   ],
+   "undervotes": [
+    1,
+    22,
+    29,
+    52
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "precinct": "3",
+ "ballots_cast": 317,
+ "registered_voters": 823,
+ "races": [
+  {
+   "title": "United States Senator",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "KEN PAXTON",
+     "party": "REP",
+     "votes": [
+      11,
+      38,
+      37,
+      86
+     ]
+    },
+    {
+     "name": "JAMES TALARICO",
+     "party": "DEM",
+     "votes": [
+      38,
+      113,
+      63,
+      214
+     ]
+    },
+    {
+     "name": "TED BROWN",
+     "party": "LIB",
+     "votes": [
+      1,
+      3,
+      3,
+      7
+     ]
+    }
+   ],
+   "cast_votes": [
+    50,
+    154,
+    103,
+    307
+   ],
+   "undervotes": [
+    3,
+    6,
+    1,
+    10
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "United States Representative, District No. 28",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "TANO E. TIJERINA",
+     "party": "REP",
+     "votes": [
+      8,
+      29,
+      32,
+      69
+     ]
+    },
+    {
+     "name": "HENRY CUELLAR",
+     "party": "DEM",
+     "votes": [
+      38,
+      126,
+      66,
+      230
+     ]
+    },
+    {
+     "name": "MARL\u00d3N DUR\u00c1N",
+     "party": "GRN",
+     "votes": [
+      2,
+      3,
+      2,
+      7
+     ]
+    }
+   ],
+   "cast_votes": [
+    48,
+    158,
+    100,
+    306
+   ],
+   "undervotes": [
+    5,
+    2,
+    4,
+    11
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Governor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "GREG ABBOTT",
+     "party": "REP",
+     "votes": [
+      11,
+      45,
+      38,
+      94
+     ]
+    },
+    {
+     "name": "GINA HINOJOSA",
+     "party": "DEM",
+     "votes": [
+      40,
+      111,
+      63,
+      214
+     ]
+    },
+    {
+     "name": "PAT DIXON",
+     "party": "LIB",
+     "votes": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "cast_votes": [
+    51,
+    157,
+    103,
+    311
+   ],
+   "undervotes": [
+    2,
+    3,
+    1,
+    6
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

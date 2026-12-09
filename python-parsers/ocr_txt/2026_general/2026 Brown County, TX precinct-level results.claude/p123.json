@@ -1,0 +1,202 @@
+{
+ "precinct": "410",
+ "ballots_cast": 1564,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "District Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "CHERYL JONES",
+     "party": "REP",
+     "votes": [
+      42,
+      860,
+      517,
+      1419
+     ]
+    }
+   ],
+   "cast_votes": [
+    42,
+    860,
+    517,
+    1419
+   ],
+   "undervotes": [
+    6,
+    80,
+    59,
+    145
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "VICKY GODFREY JENKINS",
+     "party": "REP",
+     "votes": [
+      42,
+      858,
+      514,
+      1414
+     ]
+    }
+   ],
+   "cast_votes": [
+    42,
+    858,
+    514,
+    1414
+   ],
+   "undervotes": [
+    6,
+    82,
+    62,
+    150
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Treasurer",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAVID BECKTOLD",
+     "party": "REP",
+     "votes": [
+      41,
+      861,
+      510,
+      1412
+     ]
+    }
+   ],
+   "cast_votes": [
+    41,
+    861,
+    510,
+    1412
+   ],
+   "undervotes": [
+    7,
+    79,
+    66,
+    152
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Surveyor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DON KING",
+     "party": "REP",
+     "votes": [
+      41,
+      854,
+      508,
+      1403
+     ]
+    }
+   ],
+   "cast_votes": [
+    41,
+    854,
+    508,
+    1403
+   ],
+   "undervotes": [
+    7,
+    86,
+    68,
+    161
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Commissioner, Precinct No. 4",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BRANDON BYARS",
+     "party": "REP",
+     "votes": [
+      42,
+      852,
+      509,
+      1403
+     ]
+    }
+   ],
+   "cast_votes": [
+    42,
+    852,
+    509,
+    1403
+   ],
+   "undervotes": [
+    6,
+    88,
+    67,
+    161
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

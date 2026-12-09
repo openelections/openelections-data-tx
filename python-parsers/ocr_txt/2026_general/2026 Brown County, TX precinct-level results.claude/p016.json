@@ -1,0 +1,46 @@
+{
+ "precinct": "105",
+ "ballots_cast": 1024,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Constable, Precinct No. 1 Unexpired Term",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAN R GRIFFITH",
+     "party": "REP",
+     "votes": [
+      39,
+      648,
+      209,
+      896
+     ]
+    }
+   ],
+   "cast_votes": [
+    39,
+    648,
+    209,
+    896
+   ],
+   "undervotes": [
+    8,
+    83,
+    37,
+    128
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

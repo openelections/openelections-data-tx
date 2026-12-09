@@ -1,0 +1,203 @@
+{
+ "precinct": "4",
+ "ballots_cast": 334,
+ "registered_voters": 947,
+ "races": [
+  {
+   "title": "Chief Justice, 15th Court of Appeals District",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "SCOTT BRISTER",
+     "party": "REP",
+     "votes": [
+      2,
+      31,
+      23,
+      56
+     ]
+    },
+    {
+     "name": "JERRY ZIMMERER",
+     "party": "DEM",
+     "votes": [
+      37,
+      113,
+      66,
+      216
+     ]
+    }
+   ],
+   "cast_votes": [
+    39,
+    144,
+    89,
+    272
+   ],
+   "undervotes": [
+    14,
+    21,
+    27,
+    62
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice, 15th Court of Appeals District, Place No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "SCOTT K. FIELD",
+     "party": "REP",
+     "votes": [
+      2,
+      31,
+      23,
+      56
+     ]
+    },
+    {
+     "name": "TOM BAKER",
+     "party": "DEM",
+     "votes": [
+      36,
+      114,
+      66,
+      216
+     ]
+    }
+   ],
+   "cast_votes": [
+    38,
+    145,
+    89,
+    272
+   ],
+   "undervotes": [
+    15,
+    20,
+    27,
+    62
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice, 15th Court of Appeals District, Place No. 3",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "APRIL FARRIS",
+     "party": "REP",
+     "votes": [
+      3,
+      33,
+      26,
+      62
+     ]
+    },
+    {
+     "name": "MARC M. MEYER",
+     "party": "DEM",
+     "votes": [
+      35,
+      110,
+      65,
+      210
+     ]
+    }
+   ],
+   "cast_votes": [
+    38,
+    143,
+    91,
+    272
+   ],
+   "undervotes": [
+    15,
+    22,
+    25,
+    62
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Chief Justice, 4th Court of Appeals District",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BERT RICHARDSON",
+     "party": "REP",
+     "votes": [
+      2,
+      32,
+      23,
+      57
+     ]
+    },
+    {
+     "name": "ANTONIA \"TONI\" ARTEAGA",
+     "party": "DEM",
+     "votes": [
+      36,
+      115,
+      68,
+      219
+     ]
+    }
+   ],
+   "cast_votes": [
+    38,
+    147,
+    91,
+    276
+   ],
+   "undervotes": [
+    15,
+    18,
+    25,
+    58
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

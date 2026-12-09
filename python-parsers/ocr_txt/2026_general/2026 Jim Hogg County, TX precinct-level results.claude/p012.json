@@ -1,0 +1,213 @@
+{
+ "precinct": "2",
+ "ballots_cast": 398,
+ "registered_voters": 774,
+ "races": [
+  {
+   "title": "Justice, Supreme Court, Place 2 Unexpired Term",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JAMES P. SULLIVAN",
+     "party": "REP",
+     "votes": [
+      4,
+      50,
+      46,
+      100
+     ]
+    },
+    {
+     "name": "CHARI KELLY",
+     "party": "DEM",
+     "votes": [
+      36,
+      166,
+      62,
+      264
+     ]
+    }
+   ],
+   "cast_votes": [
+    40,
+    216,
+    108,
+    364
+   ],
+   "undervotes": [
+    4,
+    18,
+    12,
+    34
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice, Supreme Court, Place 7",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "KYLE HAWKINS",
+     "party": "REP",
+     "votes": [
+      4,
+      48,
+      40,
+      92
+     ]
+    },
+    {
+     "name": "KRISTEN HAWKINS",
+     "party": "DEM",
+     "votes": [
+      36,
+      166,
+      68,
+      270
+     ]
+    }
+   ],
+   "cast_votes": [
+    40,
+    214,
+    108,
+    362
+   ],
+   "undervotes": [
+    4,
+    20,
+    12,
+    36
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice, Supreme Court, Place 8",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BRETT BUSBY",
+     "party": "REP",
+     "votes": [
+      3,
+      47,
+      40,
+      90
+     ]
+    },
+    {
+     "name": "GISELA D. TRIANA",
+     "party": "DEM",
+     "votes": [
+      37,
+      168,
+      68,
+      273
+     ]
+    }
+   ],
+   "cast_votes": [
+    40,
+    215,
+    108,
+    363
+   ],
+   "undervotes": [
+    4,
+    19,
+    12,
+    35
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Judge, Court of Criminal Appeals, Place 3",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "THOMAS SMITH",
+     "party": "REP",
+     "votes": [
+      5,
+      50,
+      45,
+      100
+     ]
+    },
+    {
+     "name": "OKEY ANYIAM",
+     "party": "DEM",
+     "votes": [
+      35,
+      161,
+      62,
+      258
+     ]
+    },
+    {
+     "name": "MARK ASH",
+     "party": "LIB",
+     "votes": [
+      0,
+      3,
+      3,
+      6
+     ]
+    }
+   ],
+   "cast_votes": [
+    40,
+    214,
+    110,
+    364
+   ],
+   "undervotes": [
+    4,
+    20,
+    10,
+    34
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "precinct": "5A",
+ "ballots_cast": 44,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "County Commissioner, Precinct No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "MIKE SMITH",
+     "party": "REP",
+     "votes": [
+      1,
+      24,
+      14,
+      39
+     ]
+    }
+   ],
+   "cast_votes": [
+    1,
+    24,
+    14,
+    39
+   ],
+   "undervotes": [
+    0,
+    4,
+    1,
+    5
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice of the Peace",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "STELLA CARTER",
+     "party": "REP",
+     "votes": [
+      1,
+      23,
+      13,
+      37
+     ]
+    }
+   ],
+   "cast_votes": [
+    1,
+    23,
+    13,
+    37
+   ],
+   "undervotes": [
+    0,
+    5,
+    2,
+    7
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

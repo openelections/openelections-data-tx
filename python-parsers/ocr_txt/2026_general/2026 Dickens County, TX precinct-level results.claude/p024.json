@@ -1,0 +1,46 @@
+{
+ "precinct": "2A",
+ "ballots_cast": 98,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Justice of the Peace",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "STELLA CARTER",
+     "party": "REP",
+     "votes": [
+      1,
+      70,
+      16,
+      87
+     ]
+    }
+   ],
+   "cast_votes": [
+    1,
+    70,
+    16,
+    87
+   ],
+   "undervotes": [
+    2,
+    5,
+    4,
+    11
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

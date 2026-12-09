@@ -1,0 +1,202 @@
+{
+ "precinct": "4",
+ "ballots_cast": 334,
+ "registered_voters": 947,
+ "races": [
+  {
+   "title": "District Judge, 229th Judicial District",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "BALDEMAR \"BALDE\" GARZA",
+     "party": "DEM",
+     "votes": [
+      43,
+      118,
+      90,
+      251
+     ]
+    }
+   ],
+   "cast_votes": [
+    43,
+    118,
+    90,
+    251
+   ],
+   "undervotes": [
+    10,
+    47,
+    26,
+    83
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Judge",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JUAN CARLOS GUERRA",
+     "party": "DEM",
+     "votes": [
+      46,
+      126,
+      91,
+      263
+     ]
+    }
+   ],
+   "cast_votes": [
+    46,
+    126,
+    91,
+    263
+   ],
+   "undervotes": [
+    7,
+    39,
+    25,
+    71
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "District and County Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "ZONIA GARZA MORALES",
+     "party": "DEM",
+     "votes": [
+      46,
+      124,
+      90,
+      260
+     ]
+    }
+   ],
+   "cast_votes": [
+    46,
+    124,
+    90,
+    260
+   ],
+   "undervotes": [
+    7,
+    41,
+    26,
+    74
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Treasurer",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "GEORGINA YVETTE GARZA",
+     "party": "DEM",
+     "votes": [
+      43,
+      114,
+      89,
+      246
+     ]
+    }
+   ],
+   "cast_votes": [
+    43,
+    114,
+    89,
+    246
+   ],
+   "undervotes": [
+    10,
+    51,
+    27,
+    88
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Commissioner, Precinct No. 4",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "CYNTHIA GUERRA BETANCOURT",
+     "party": "DEM",
+     "votes": [
+      45,
+      124,
+      95,
+      264
+     ]
+    }
+   ],
+   "cast_votes": [
+    45,
+    124,
+    95,
+    264
+   ],
+   "undervotes": [
+    8,
+    41,
+    21,
+    70
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

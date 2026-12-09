@@ -1,0 +1,193 @@
+{
+ "precinct": "6B",
+ "ballots_cast": 173,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Chief Justice, 15th Court of Appeals District",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "SCOTT BRISTER",
+     "party": "REP",
+     "votes": [
+      5,
+      73,
+      66,
+      144
+     ]
+    },
+    {
+     "name": "JERRY ZIMMERER",
+     "party": "DEM",
+     "votes": [
+      3,
+      14,
+      0,
+      17
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    87,
+    66,
+    161
+   ],
+   "undervotes": [
+    1,
+    5,
+    6,
+    12
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice, 15th Court of Appeals District, Place No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "SCOTT K. FIELD",
+     "party": "REP",
+     "votes": [
+      5,
+      74,
+      66,
+      145
+     ]
+    },
+    {
+     "name": "TOM BAKER",
+     "party": "DEM",
+     "votes": [
+      3,
+      14,
+      0,
+      17
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    88,
+    66,
+    162
+   ],
+   "undervotes": [
+    1,
+    4,
+    6,
+    11
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice, 15th Court of Appeals District, Place No. 3",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "APRIL FARRIS",
+     "party": "REP",
+     "votes": [
+      5,
+      73,
+      67,
+      145
+     ]
+    },
+    {
+     "name": "MARC M. MEYER",
+     "party": "DEM",
+     "votes": [
+      3,
+      14,
+      0,
+      17
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    87,
+    67,
+    162
+   ],
+   "undervotes": [
+    1,
+    5,
+    5,
+    11
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Chief Justice, 7th Court of Appeals District",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JUDY PARKER",
+     "party": "REP",
+     "votes": [
+      5,
+      76,
+      65,
+      146
+     ]
+    }
+   ],
+   "cast_votes": [
+    5,
+    76,
+    65,
+    146
+   ],
+   "undervotes": [
+    4,
+    16,
+    7,
+    27
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

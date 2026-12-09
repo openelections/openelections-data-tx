@@ -1,0 +1,134 @@
+{
+ "precinct": "5B",
+ "ballots_cast": 88,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "County Commissioner, Precinct No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "MIKE SMITH",
+     "party": "REP",
+     "votes": [
+      2,
+      33,
+      25,
+      60
+     ]
+    }
+   ],
+   "cast_votes": [
+    2,
+    33,
+    25,
+    60
+   ],
+   "undervotes": [
+    2,
+    20,
+    6,
+    28
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice of the Peace",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "STELLA CARTER",
+     "party": "REP",
+     "votes": [
+      4,
+      38,
+      22,
+      64
+     ]
+    }
+   ],
+   "cast_votes": [
+    4,
+    38,
+    22,
+    64
+   ],
+   "undervotes": [
+    0,
+    15,
+    9,
+    24
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Spur ISD Proposition A",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "For",
+     "party": "",
+     "votes": [
+      2,
+      19,
+      9,
+      30
+     ]
+    },
+    {
+     "name": "Against",
+     "party": "",
+     "votes": [
+      2,
+      31,
+      19,
+      52
+     ]
+    }
+   ],
+   "cast_votes": [
+    4,
+    50,
+    28,
+    82
+   ],
+   "undervotes": [
+    0,
+    3,
+    3,
+    6
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

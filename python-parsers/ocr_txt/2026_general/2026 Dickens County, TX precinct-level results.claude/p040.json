@@ -1,0 +1,134 @@
+{
+ "precinct": "4B",
+ "ballots_cast": 130,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "County Commissioner, Precinct No. 4",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "GREG ARNOLD",
+     "party": "REP",
+     "votes": [
+      10,
+      45,
+      57,
+      112
+     ]
+    }
+   ],
+   "cast_votes": [
+    10,
+    45,
+    57,
+    112
+   ],
+   "undervotes": [
+    2,
+    7,
+    9,
+    18
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice of the Peace",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "STELLA CARTER",
+     "party": "REP",
+     "votes": [
+      11,
+      44,
+      57,
+      112
+     ]
+    }
+   ],
+   "cast_votes": [
+    11,
+    44,
+    57,
+    112
+   ],
+   "undervotes": [
+    1,
+    8,
+    9,
+    18
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Spur ISD Proposition A",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "For",
+     "party": "",
+     "votes": [
+      7,
+      29,
+      39,
+      75
+     ]
+    },
+    {
+     "name": "Against",
+     "party": "",
+     "votes": [
+      4,
+      22,
+      21,
+      47
+     ]
+    }
+   ],
+   "cast_votes": [
+    11,
+    51,
+    60,
+    122
+   ],
+   "undervotes": [
+    1,
+    1,
+    6,
+    8
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

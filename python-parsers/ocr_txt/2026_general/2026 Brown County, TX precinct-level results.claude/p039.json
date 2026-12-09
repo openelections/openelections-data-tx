@@ -1,0 +1,202 @@
+{
+ "precinct": "202",
+ "ballots_cast": 574,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "District Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "CHERYL JONES",
+     "party": "REP",
+     "votes": [
+      25,
+      327,
+      127,
+      479
+     ]
+    }
+   ],
+   "cast_votes": [
+    25,
+    327,
+    127,
+    479
+   ],
+   "undervotes": [
+    6,
+    70,
+    19,
+    95
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "VICKY GODFREY JENKINS",
+     "party": "REP",
+     "votes": [
+      25,
+      325,
+      128,
+      478
+     ]
+    }
+   ],
+   "cast_votes": [
+    25,
+    325,
+    128,
+    478
+   ],
+   "undervotes": [
+    6,
+    72,
+    18,
+    96
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Treasurer",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAVID BECKTOLD",
+     "party": "REP",
+     "votes": [
+      25,
+      328,
+      126,
+      479
+     ]
+    }
+   ],
+   "cast_votes": [
+    25,
+    328,
+    126,
+    479
+   ],
+   "undervotes": [
+    6,
+    69,
+    20,
+    95
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Surveyor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DON KING",
+     "party": "REP",
+     "votes": [
+      24,
+      317,
+      124,
+      465
+     ]
+    }
+   ],
+   "cast_votes": [
+    24,
+    317,
+    124,
+    465
+   ],
+   "undervotes": [
+    7,
+    80,
+    22,
+    109
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Commissioner, Precinct No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JOEL KELTON",
+     "party": "REP",
+     "votes": [
+      25,
+      323,
+      124,
+      472
+     ]
+    }
+   ],
+   "cast_votes": [
+    25,
+    323,
+    124,
+    472
+   ],
+   "undervotes": [
+    6,
+    74,
+    22,
+    102
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

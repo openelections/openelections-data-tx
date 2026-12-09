@@ -1,0 +1,203 @@
+{
+ "precinct": "212",
+ "ballots_cast": 591,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "Judge, Court of Criminal Appeals, Place 9",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "JOHN MESSINGER",
+     "party": "REP",
+     "votes": [
+      15,
+      264,
+      229,
+      508
+     ]
+    },
+    {
+     "name": "HOLLY TAYLOR",
+     "party": "DEM",
+     "votes": [
+      8,
+      31,
+      22,
+      61
+     ]
+    }
+   ],
+   "cast_votes": [
+    23,
+    295,
+    251,
+    569
+   ],
+   "undervotes": [
+    8,
+    9,
+    5,
+    22
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "State Representative, District No. 68",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAVID SPILLER",
+     "party": "REP",
+     "votes": [
+      16,
+      261,
+      230,
+      507
+     ]
+    },
+    {
+     "name": "JASMINE HENDERSON",
+     "party": "DEM",
+     "votes": [
+      8,
+      36,
+      22,
+      66
+     ]
+    }
+   ],
+   "cast_votes": [
+    24,
+    297,
+    252,
+    573
+   ],
+   "undervotes": [
+    7,
+    7,
+    4,
+    18
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Chief Justice, 15th Court of Appeals District",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "SCOTT BRISTER",
+     "party": "REP",
+     "votes": [
+      21,
+      261,
+      230,
+      512
+     ]
+    },
+    {
+     "name": "JERRY ZIMMERER",
+     "party": "DEM",
+     "votes": [
+      8,
+      33,
+      21,
+      62
+     ]
+    }
+   ],
+   "cast_votes": [
+    29,
+    294,
+    251,
+    574
+   ],
+   "undervotes": [
+    2,
+    10,
+    5,
+    17
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice, 15th Court of Appeals District, Place No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "SCOTT K. FIELD",
+     "party": "REP",
+     "votes": [
+      21,
+      263,
+      230,
+      514
+     ]
+    },
+    {
+     "name": "TOM BAKER",
+     "party": "DEM",
+     "votes": [
+      8,
+      32,
+      21,
+      61
+     ]
+    }
+   ],
+   "cast_votes": [
+    29,
+    295,
+    251,
+    575
+   ],
+   "undervotes": [
+    2,
+    9,
+    5,
+    16
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

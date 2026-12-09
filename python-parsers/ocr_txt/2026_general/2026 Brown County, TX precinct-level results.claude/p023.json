@@ -1,0 +1,202 @@
+{
+ "precinct": "109",
+ "ballots_cast": 196,
+ "registered_voters": null,
+ "races": [
+  {
+   "title": "District Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "CHERYL JONES",
+     "party": "REP",
+     "votes": [
+      8,
+      80,
+      91,
+      179
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    80,
+    91,
+    179
+   ],
+   "undervotes": [
+    2,
+    8,
+    7,
+    17
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Clerk",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "VICKY GODFREY JENKINS",
+     "party": "REP",
+     "votes": [
+      8,
+      79,
+      90,
+      177
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    79,
+    90,
+    177
+   ],
+   "undervotes": [
+    2,
+    9,
+    8,
+    19
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Treasurer",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DAVID BECKTOLD",
+     "party": "REP",
+     "votes": [
+      8,
+      79,
+      91,
+      178
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    79,
+    91,
+    178
+   ],
+   "undervotes": [
+    2,
+    9,
+    7,
+    18
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "County Surveyor",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "DON KING",
+     "party": "REP",
+     "votes": [
+      8,
+      78,
+      92,
+      178
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    78,
+    92,
+    178
+   ],
+   "undervotes": [
+    2,
+    10,
+    6,
+    18
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Justice of the Peace, Precinct No. 1",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "MITCHELL W. JACOBSON",
+     "party": "REP",
+     "votes": [
+      8,
+      78,
+      91,
+      177
+     ]
+    }
+   ],
+   "cast_votes": [
+    8,
+    78,
+    91,
+    177
+   ],
+   "undervotes": [
+    2,
+    10,
+    7,
+    19
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

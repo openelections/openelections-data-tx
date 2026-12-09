@@ -1,0 +1,95 @@
+{
+ "precinct": "2",
+ "ballots_cast": 398,
+ "registered_voters": 774,
+ "races": [
+  {
+   "title": "Justice of the Peace, Precinct No. 2",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "VELSA GUERRA",
+     "party": "DEM",
+     "votes": [
+      36,
+      188,
+      101,
+      325
+     ]
+    }
+   ],
+   "cast_votes": [
+    36,
+    188,
+    101,
+    325
+   ],
+   "undervotes": [
+    8,
+    46,
+    19,
+    73
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "title": "Jim Hogg Independent School District Trustee At-Large - Vote for none or one",
+   "columns": [
+    "Absentee Voting",
+    "Early Voting",
+    "Election Day Voting",
+    "Total"
+   ],
+   "candidates": [
+    {
+     "name": "LUIS GUERRA",
+     "party": "",
+     "votes": [
+      11,
+      43,
+      22,
+      76
+     ]
+    },
+    {
+     "name": "TANYA SHARP RAMIREZ",
+     "party": "",
+     "votes": [
+      25,
+      164,
+      87,
+      276
+     ]
+    }
+   ],
+   "cast_votes": [
+    36,
+    207,
+    109,
+    352
+   ],
+   "undervotes": [
+    8,
+    27,
+    11,
+    46
+   ],
+   "overvotes": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}
