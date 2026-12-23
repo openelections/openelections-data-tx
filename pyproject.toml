@@ -5,9 +5,12 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "anthropic>=2.18.0",
     "natural-pdf>=0.7.0",
     "openpyxl>=3.1.5",
     "paddleocr>=3.7.0",
     "paddlepaddle>=3.3.1",
+    "pandas>=3.0.5",
     "requests>=2.34.2",
+    "xlrd>=2.0.2",
 ]
