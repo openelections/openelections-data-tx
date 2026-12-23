@@ -71,6 +71,7 @@ def expand_abbrevs(t):
     t = re.sub(r"\bCOURT OF APPEALS DIST\b", "COURT OF APPEALS DISTRICT", t, flags=re.I)
     t = re.sub(r"\bCT\b\.?", "COURT", t, flags=re.I)
     t = re.sub(r"\bPL\.?\s*(\d+)", r"PLACE \1", t, flags=re.I)
+    t = re.sub(r"\bPLACE\s+NO\.?\s*(?=\d)", "PLACE ", t, flags=re.I)
     t = re.sub(r"\bUNEXPIRED?\.?\b(\s+TERM)?\b", "UNEXPIRED TERM", t, flags=re.I)
     t = re.sub(r"\bBOE\b", "BOARD OF EDUCATION", t, flags=re.I)
     t = re.sub(r"\bDIST\b\.?", "DISTRICT", t, flags=re.I)

@@ -34,9 +34,10 @@ def _init_worker(lang="en"):
         text_detection_model_name="PP-OCRv5_mobile_det",
         text_recognition_model_name="PP-OCRv5_mobile_rec",
         use_textline_orientation=False,
-        use_doc_orientation_classify=True,
+        use_doc_orientation_classify=os.environ.get("NO_ORIENT") != "1",  # wide tables get flipped
         use_doc_unwarping=False,
         lang=lang,
+        cpu_threads=int(os.environ.get("OCR_THREADS", "8")),
     )
 
 

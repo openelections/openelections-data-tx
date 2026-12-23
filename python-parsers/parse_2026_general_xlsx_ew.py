@@ -27,10 +27,10 @@ from helpers_2026 import precinct_name  # noqa: E402
 warnings.filterwarnings("ignore")
 
 SUB = [
-    (r"^absentee|^mail|ballot by mail", "absentee"),
+    (r"provisional", "provisional"),
+    (r"^absentee|^mail|(?:ballot|vote) by mail", "absentee"),
     (r"^early", "early_voting"),
     (r"^election", "election_day"),
-    (r"provisional", "provisional"),
     (r"^total votes$|^total$", "total"),
 ]
 PARTY_SUFFIX_RE = re.compile(r"^(.+?)\s*\((REP|DEM|LIB|GRN|IND)\)$")
@@ -56,6 +56,7 @@ def parse(path, county):
     wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
     rows, anomalies, stats = [], [], []
     for ws in wb.worksheets:
+        ws.reset_dimensions()  # some exports declare a 1-cell sheet size
         data = [list(r) for r in ws.iter_rows(values_only=True)]
         if ws.title == "Table of Contents" or not data:
             continue

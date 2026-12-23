@@ -1,0 +1,440 @@
+county Milam
+election general
+cols T
+race US U.S. Representative, District 17 | REP Pete Sessions | DEM Casey Shepard
+race SS State Senator, District 5 | REP Charles Schwertner | DEM Paul Thomasson
+race SH State Representative, District 17 | REP Stan Gerdes | DEM Mary Elizabeth Klenz
+race A3C Chief Justice, 3rd Court of Appeals District | REP Cory Liu | DEM Darlene Byrne
+race CJ County Judge | REP Bill Whitmire
+race DC District Clerk | REP Karen Berry
+race CC County Clerk | REP Jodi Morgan
+race TAX County Tax Assessor-Collector, Unexpired Term | REP Frank Summers
+race TR County Treasurer | REP Lauri Hooter
+race COM2 County Commissioner, Precinct 2 | REP James Denman
+race COM4 County Commissioner, Precinct 4 | REP Wesley Payne
+race JP1 Justice of the Peace, Precinct 1 | REP Ernest Del Bosque
+race JP2 Justice of the Peace, Precinct 2 | REP Sam Berry
+race JP3 Justice of the Peace, Precinct 3 | REP Andy Isaacs
+race JP4 Justice of the Peace, Precinct 4 | - David Yarbrough
+race GISD Gause Independent School District Trustee [4] | - Carl Turnage | - Kane Coats | - Chris Douglas | - Lisa Baggerly Grenwelge | - Mike Griffin
+race PA Bartlett Independent School District Proposition A | - For | - Against
+race PB Bartlett Independent School District Proposition B | - For | - Against
+race PC Bartlett Independent School District Proposition C | - For | - Against
+order
+# 101 1350
+SEN: 891, 404, 41; U 14
+US: 983, 351; U 16
+GOV: 951, 372, 19; U 8
+LTG: 963, 344, 14, 15; U 14
+AG: 959, 346, 19; U 26
+CPA: 955, 337, 23, 5; U 30
+GLO: 956, 345, 19; U 30
+AGR: 957, 342, 19; U 32
+RRC: 944, 348, 21; U 37
+SCC: 973, 346; U 31
+SC2: 970, 346; U 34
+SC7: 972, 345; U 33
+SC8: 974, 340; U 36
+CCA3: 977, 308, 26; U 39
+CCA4: 969, 342; U 39
+CCA9: 968, 341; U 41
+SS: 984, 345; U 21
+SH: 985, 344; U 21
+A15C: 976, 336; U 38
+A15P2: 971, 338; U 41
+A15P3: 963, 347; U 40
+A3C: 950, 349; U 51
+CJ: 1102; U 248
+DC: 1127; U 223
+CC: 1137; U 213
+TAX: 1115; U 235
+TR: 1105; U 245
+JP1: 1146; U 204
+# 105 571
+SEN: 405, 144, 17; U 5
+US: 431, 137; U 3
+GOV: 417, 139, 12; U 3
+LTG: 409, 135, 15, 6; U 6
+AG: 415, 134, 13; U 9
+CPA: 421, 136, 6, 1; U 7
+GLO: 424, 129, 11; U 7
+AGR: 411, 135, 18; U 7
+RRC: 411, 134, 17; U 9
+SCC: 428, 137; U 6
+SC2: 424, 139; U 8
+SC7: 424, 139; U 8
+SC8: 428, 135; U 8
+CCA3: 421, 116, 24; U 10
+CCA4: 427, 137; U 7
+CCA9: 428, 134; U 9
+SS: 428, 136; U 7
+SH: 423, 140; U 8
+A15C: 424, 138; U 9
+A15P2: 425, 134; U 12
+A15P3: 429, 132; U 10
+A3C: 420, 137; U 14
+CJ: 479; U 92
+DC: 485; U 86
+CC: 487; U 84
+TAX: 483; U 88
+TR: 484; U 87
+JP1: 480; U 91
+# 203 239
+SEN: 179, 52, 7; U 1
+US: 188, 48; U 3
+GOV: 182, 51, 5; U 1
+LTG: 181, 48, 3, 2; U 5
+AG: 178, 47, 6; U 8
+CPA: 184, 45, 1, 2; U 7
+GLO: 183, 45, 4; U 7
+AGR: 181, 45, 4; U 9
+RRC: 177, 46, 5; U 11
+SCC: 182, 48; U 9
+SC2: 182, 47; U 10
+SC7: 182, 48; U 9
+SC8: 184, 45; U 10
+CCA3: 182, 44, 5; U 8
+CCA4: 182, 49; U 8
+CCA9: 182, 47; U 10
+SS: 183, 47; U 9
+SH: 180, 49; U 10
+A15C: 183, 46; U 10
+A15P2: 182, 47; U 10
+A15P3: 181, 48; U 10
+A3C: 182, 48; U 9
+CJ: 202; U 37
+DC: 204; U 35
+CC: 201; U 38
+TAX: 202; U 37
+TR: 203; U 36
+COM2: 209; U 30
+JP2: 204; U 35
+# 207 356
+SEN: 213, 128, 13; U 2
+US: 224, 125; U 7
+GOV: 226, 122, 6; U 2
+LTG: 215, 126, 8, 5; U 2
+AG: 222, 121, 8; U 5
+CPA: 221, 120, 10, 0; U 5
+GLO: 225, 115, 11; U 5
+AGR: 219, 124, 8; U 5
+RRC: 221, 118, 10; U 7
+SCC: 226, 124; U 6
+SC2: 230, 121; U 5
+SC7: 225, 123; U 8
+SC8: 227, 119; U 10
+CCA3: 224, 111, 12; U 9
+CCA4: 229, 120; U 7
+CCA9: 224, 122; U 10
+SS: 228, 121; U 7
+SH: 233, 118; U 5
+A15C: 228, 120; U 8
+A15P2: 223, 122; U 11
+A15P3: 226, 120; U 10
+A3C: 224, 123; U 9
+CJ: 273; U 83
+DC: 275; U 81
+CC: 276; U 80
+TAX: 283; U 73
+TR: 279; U 77
+COM2: 278; U 78
+JP2: 277; U 79
+# 210 348
+SEN: 257, 78, 10; U 3
+US: 270, 74; U 4
+GOV: 268, 76, 4; U 0
+LTG: 265, 74, 2, 6; U 1
+AG: 270, 74, 2; U 2
+CPA: 269, 72, 4, 1; U 2
+GLO: 266, 77, 4; U 1
+AGR: 264, 80, 2; U 2
+RRC: 267, 77, 1; U 3
+SCC: 272, 72; U 4
+SC2: 269, 76; U 3
+SC7: 270, 75; U 3
+SC8: 271, 72; U 5
+CCA3: 271, 68, 5; U 4
+CCA4: 270, 76; U 2
+CCA9: 270, 76; U 2
+SS: 274, 70; U 4
+SH: 268, 74; U 6
+A15C: 270, 76; U 2
+A15P2: 273, 73; U 2
+A15P3: 266, 79; U 3
+A3C: 265, 77; U 6
+CJ: 290; U 58
+DC: 290; U 58
+CC: 294; U 54
+TAX: 291; U 57
+TR: 290; U 58
+COM2: 288; U 60
+JP2: 293; U 55
+# 212 1022
+SEN: 624, 351, 37; U 10
+US: 666, 340; U 16
+GOV: 655, 349, 15; U 3
+LTG: 657, 329, 17, 9; U 10
+AG: 653, 329, 25; U 15
+CPA: 649, 334, 20, 3; U 15; O 1
+GLO: 654, 332, 22; U 14
+AGR: 646, 334, 27; U 15
+RRC: 635, 335, 28; U 24
+SCC: 663, 340; U 19
+SC2: 663, 335; U 24
+SC7: 659, 340; U 23
+SC8: 661, 339; U 22
+CCA3: 658, 317, 26; U 21
+CCA4: 658, 335; U 29
+CCA9: 652, 340; U 30
+SS: 656, 339; U 27
+SH: 651, 337; U 34
+A15C: 654, 340; U 28
+A15P2: 657, 333; U 32
+A15P3: 647, 336; U 39
+A3C: 644, 337; U 41
+CJ: 776; U 246
+DC: 799; U 223
+CC: 808; U 214
+TAX: 801; U 221
+TR: 793; U 229
+COM2: 786; U 236
+JP2: 811; U 211
+# 316 11
+SEN: 7, 3, 0; U 1
+US: 5, 3; U 3
+GOV: 7, 4, 0; U 0
+LTG: 7, 4, 0, 0; U 0
+AG: 7, 4, 0; U 0
+CPA: 7, 4, 0, 0; U 0
+GLO: 7, 4, 0; U 0
+AGR: 7, 4, 0; U 0
+RRC: 7, 4, 0; U 0
+SCC: 7, 4; U 0
+SC2: 6, 4; U 1
+SC7: 7, 4; U 0
+SC8: 7, 4; U 0
+CCA3: 7, 4, 0; U 0
+CCA4: 7, 4; U 0
+CCA9: 7, 4; U 0
+SS: 6, 4; U 1
+SH: 5, 3; U 3
+A15C: 7, 4; U 0
+A15P2: 7, 4; U 0
+A15P3: 7, 4; U 0
+A3C: 7, 3; U 1
+CJ: 5; U 6
+DC: 5; U 6
+CC: 5; U 6
+TAX: 5; U 6
+TR: 5; U 6
+JP3: 5; U 6
+# 317 798
+SEN: 608, 159, 27; U 4
+US: 652, 141; U 5
+GOV: 627, 154, 16; U 1
+LTG: 634, 137, 18, 6; U 3
+AG: 637, 141, 13; U 7
+CPA: 638, 140, 11, 2; U 7
+GLO: 638, 137, 12; U 11
+AGR: 632, 148, 8; U 10
+RRC: 640, 136, 9; U 13
+SCC: 653, 136; U 9
+SC2: 649, 138; U 11
+SC7: 642, 142; U 14
+SC8: 647, 137; U 14
+CCA3: 649, 121, 14; U 14
+CCA4: 646, 137; U 15
+CCA9: 643, 139; U 16
+SS: 639, 145; U 14
+SH: 645, 143; U 10
+A15C: 646, 140; U 12
+A15P2: 640, 141; U 17
+A15P3: 640, 140; U 18
+A3C: 628, 146; U 24
+CJ: 699; U 99
+DC: 702; U 96
+CC: 698; U 100
+TAX: 691; U 107
+TR: 700; U 98
+JP3: 688; U 110
+# 318 1424
+SEN: 908, 461, 47; U 8
+US: 991, 424; U 9
+GOV: 955, 440, 25; U 4
+LTG: 952, 425, 29, 13; U 5
+AG: 957, 432, 28; U 7
+CPA: 958, 432, 22, 6; U 6
+GLO: 973, 409, 32; U 10
+AGR: 961, 417, 29; U 17
+RRC: 950, 433, 28; U 13
+SCC: 962, 444; U 18
+SC2: 979, 429; U 16
+SC7: 973, 432; U 19
+SC8: 979, 425; U 20
+CCA3: 977, 389, 40; U 18
+CCA4: 983, 425; U 16
+CCA9: 980, 428; U 16
+SS: 971, 434; U 19
+SH: 963, 441; U 20
+A15C: 987, 418; U 19
+A15P2: 984, 420; U 20
+A15P3: 981, 421; U 22
+A3C: 974, 427; U 23
+CJ: 1153; U 271
+DC: 1146; U 278
+CC: 1146; U 278
+TAX: 1136; U 288
+TR: 1143; U 281
+JP3: 1137; U 287
+# 419 991
+SEN: 633, 328, 19; U 11
+US: 673, 311; U 7
+GOV: 666, 310, 13; U 2
+LTG: 655, 305, 13, 13; U 5
+AG: 661, 308, 15; U 7
+CPA: 656, 307, 15, 4; U 9
+GLO: 662, 303, 17; U 9
+AGR: 662, 308, 14; U 7
+RRC: 656, 310, 14; U 11
+SCC: 669, 309; U 13
+SC2: 671, 307; U 13
+SC7: 664, 312; U 15
+SC8: 673, 308; U 10
+CCA3: 663, 289, 26; U 13
+CCA4: 665, 309; U 17
+CCA9: 663, 311; U 17
+SS: 664, 310; U 17
+SH: 665, 306; U 20
+A15C: 672, 304; U 15
+A15P2: 660, 310; U 21
+A15P3: 664, 303; U 24
+A3C: 652, 313; U 26
+CJ: 773; U 218
+DC: 769; U 222
+CC: 769; U 222
+TAX: 771; U 220
+TR: 762; U 229
+COM4: 770; U 221
+JP4: 794; U 197
+# 420 1489
+SEN: 1123, 329, 32; U 5
+US: 1185, 293; U 11
+GOV: 1140, 316, 27; U 5; O 1
+LTG: 1153, 297, 21, 8; U 10
+AG: 1150, 294, 27; U 18
+CPA: 1160, 289, 19, 3; U 17; O 1
+GLO: 1156, 283, 27; U 23
+AGR: 1138, 300, 27; U 24
+RRC: 1145, 294, 24; U 26
+SCC: 1166, 299; U 24
+SC2: 1172, 288; U 29
+SC7: 1160, 296; U 33
+SC8: 1177, 281; U 31
+CCA3: 1163, 259, 32; U 35
+CCA4: 1165, 288; U 36
+CCA9: 1170, 284; U 35
+SS: 1170, 305; U 14
+SH: 1153, 304; U 32
+A15C: 1174, 284; U 31
+A15P2: 1168, 288; U 33
+A15P3: 1172, 282; U 35
+A3C: 1152, 301; U 36
+CJ: 1223; U 266
+DC: 1253; U 236
+CC: 1249; U 240
+TAX: 1238; U 251
+TR: 1242; U 247
+COM4: 1272; U 217
+JP4: 1223; U 266
+# 105 - Bartlett 171
+SEN: 124, 35, 11; U 1
+US: 135, 34; U 2
+GOV: 136, 33, 2; U 0
+LTG: 135, 34, 1, 1; U 0
+AG: 133, 33, 2; U 3
+CPA: 133, 34, 2, 0; U 2
+GLO: 134, 31, 3; U 3
+AGR: 131, 36, 2; U 2
+RRC: 131, 33, 5; U 2
+SCC: 136, 32; U 3
+SC2: 134, 34; U 3
+SC7: 133, 34; U 4
+SC8: 134, 33; U 4
+CCA3: 130, 31, 6; U 4
+CCA4: 136, 32; U 3
+CCA9: 135, 32; U 4
+SS: 139, 30; U 2
+SH: 135, 32; U 4
+A15C: 137, 30; U 4
+A15P2: 137, 30; U 4
+A15P3: 134, 33; U 4
+A3C: 133, 33; U 5
+CJ: 145; U 26
+DC: 143; U 28
+CC: 143; U 28
+TAX: 145; U 26
+TR: 145; U 26
+JP1: 145; U 26
+PA: 43, 120; U 8
+PB: 32, 131; U 8
+PC: 32, 130; U 9
+# 316 - Gause 411
+SEN: 288, 106, 14; U 3
+US: 306, 101; U 4
+GOV: 294, 105, 10; U 2
+LTG: 300, 96, 8, 6; U 1
+AG: 305, 97, 5; U 4
+CPA: 303, 94, 8, 1; U 5
+GLO: 307, 98, 5; U 1
+AGR: 303, 96, 9; U 3
+RRC: 300, 99, 9; U 3
+SCC: 313, 95; U 3
+SC2: 311, 97; U 3
+SC7: 311, 98; U 2
+SC8: 313, 94; U 4
+CCA3: 311, 91, 7; U 2
+CCA4: 309, 98; U 4
+CCA9: 310, 97; U 4
+SS: 305, 102; U 4
+SH: 302, 104; U 5
+A15C: 309, 97; U 5
+A15P2: 308, 98; U 5
+A15P3: 308, 97; U 6
+A3C: 305, 100; U 6
+CJ: 353; U 58
+DC: 356; U 55
+CC: 357; U 54
+TAX: 343; U 68
+TR: 351; U 60
+JP3: 352; U 59
+GISD: 198, 302, 90, 172, 162; U 720
+# 317 - Gause 2
+SEN: 2, 0, 0; U 0
+US: 2, 0; U 0
+GOV: 2, 0, 0; U 0
+LTG: 2, 0, 0, 0; U 0
+AG: 2, 0, 0; U 0
+CPA: 2, 0, 0, 0; U 0
+GLO: 2, 0, 0; U 0
+AGR: 2, 0, 0; U 0
+RRC: 2, 0, 0; U 0
+SCC: 2, 0; U 0
+SC2: 2, 0; U 0
+SC7: 2, 0; U 0
+SC8: 2, 0; U 0
+CCA3: 2, 0, 0; U 0
+CCA4: 2, 0; U 0
+CCA9: 2, 0; U 0
+SS: 2, 0; U 0
+SH: 2, 0; U 0
+A15C: 2, 0; U 0
+A15P2: 2, 0; U 0
+A15P3: 2, 0; U 0
+A3C: 2, 0; U 0
+CJ: 2; U 0
+DC: 2; U 0
+CC: 2; U 0
+TAX: 2; U 0
+TR: 2; U 0
+JP3: 2; U 0
+GISD: 0, 0, 0, 0, 0; U 8
