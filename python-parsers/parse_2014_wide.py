@@ -117,6 +117,15 @@ def resolve_office(title):
         t = "Commissioner of the General Land Office"
     for pat, rep in WIDE_SMART_TOKENS:
         t = re.sub(pat, rep, t, flags=re.I)
+    # the APPEALS -> 'Court of Appeals' token doubles up on full titles
+    t = re.sub(r"\bCriminal\s+Court of Appeals\b", "Criminal Appeals", t, flags=re.I)
+    t = re.sub(r"\bCourt of Court of Appeals\b", "Court of Appeals", t, flags=re.I)
+    t = re.sub(r"\bJudical\b", "Judicial", t, flags=re.I)
+    t = re.sub(r"^United States,\s*Representative,\s*District,",
+               "United States Representative, District", t, flags=re.I)
+    t = re.sub(r"^Prop\s+(\d+)$", r"Proposition \1", t, flags=re.I)
+    t = re.sub(r"^Dem Chair$", "County Chairman", t, flags=re.I)
+    t = re.sub(r"^Commissioner of Ag$", "Commissioner of Agriculture", t, flags=re.I)
     if re.search(r"public accounts", t, re.I) and not re.search(r"comptroller", t, re.I):
         t = "Comptroller of Public Accounts"
     if re.fullmatch(r"commissioner\s+(of\s+)?agri?c?(ulture)?", t.rstrip("?."), re.I):
@@ -177,7 +186,16 @@ def zavala(sheets, county, party):
             c0 = str(row[0] or "").strip() if row else ""
             cells = [v for v in row[1:] if num(v) is not None]
             if not cells:
-                if c0:
+                # referenda: 'for  995' | 'against  239' beside the title
+                votes = [m for m in (re.match(r"(for|against)\s+(\d+)$",
+                                              str(v or "").strip(), re.I)
+                                     for v in row[1:]) if m]
+                for m in votes:
+                    office, district = resolve_office(race)
+                    recs.append(mk(county, "Total", office,
+                                   m.group(1).title(), party, m.group(2),
+                                   district=district))
+                if c0 and not votes:
                     race = c0
                 continue
             if race is None:
@@ -186,9 +204,24 @@ def zavala(sheets, county, party):
             if skip_row(c0, cells):
                 continue
             office, district = resolve_office(race)
-            recs.append(mk(county, "", office, c0, party, cells[-1],
+            recs.append(mk(county, "Total", office, c0, party, cells[-1],
                            district=district))
     return recs
+
+
+# The state party referenda, by the titles counties print without a number
+PROP_LABELS = {
+    "ON IMMIGRATION REFORM": "Proposition 1",
+    "A LIVING WAGE FOR ALL TEXANS": "Proposition 2",
+    "MEDICAID EXPANSION": "Proposition 3",
+    "ON NON-DISCRIMINATION LEGISLATION": "Proposition 4",
+    "RELIGIOUS FREEDOM": "Proposition 1",
+    "SECOND AMENDMENT": "Proposition 2",
+    "FRANCHISE TAX": "Proposition 3",
+    "WELFARE REFORM": "Proposition 4",
+    "NO LAWMAKER EXCEPTIONS": "Proposition 5",
+    "OBAMACARE": "Proposition 6",
+}
 
 
 # ---------------------------------------------------------------------------
@@ -196,38 +229,32 @@ def zavala(sheets, county, party):
 # pcts 1-4 + subtotal | TOTAL); race rows all-caps in col 0
 # ---------------------------------------------------------------------------
 def kinney(sheets, county, party):
-    """Columns: 4 early pcts | EV subtotal | 4 ED pcts | ED subtotal | TOTAL."""
+    """Columns: 4 early pcts | EV subtotal | 4 ED pcts | ED subtotal | TOTAL.
+    One record per precinct; blank cells mean the race was not on that
+    precinct's ballot."""
     recs = []
     for name, rows in sheets:
         race = None
-        # locate the subtotal/total columns on the label row
-        sub_cols = {}
-        for row in rows:
-            for i in range(1, len(row)):
-                t = str(row[i] or "").strip().upper()
-                if t in ("SUB TOTAL", "SUBTOTAL", "TOTAL"):
-                    sub_cols[i] = True
-            break
         for row in rows:
             c0 = str(row[0] or "").strip() if row else ""
             u = c0.upper()
-            if u.startswith(("UNOFFICIAL", "EARLY VOTING", "ELECTION DAY")):
+            if not c0 or u.startswith(("UNOFFICIAL", "EARLY VOTING",
+                                       "ELECTION DAY")):
                 continue
-            vals = [(i, num(row[i])) for i in range(1, len(row))]
-            vals = [(i, v) for i, v in vals if v is not None]
-            # race rows are ALL-CAPS labels (candidates are title case)
-            if c0.isupper() and c0 and re.search(r"[A-Z]{3}", u) \
-                    and u not in ("SUB", "TOTAL"):
-                race = c0
+            # race rows are all-caps labels; FOR/AGAINST/YES/NO are choices
+            if c0.isupper() and u not in ("FOR", "AGAINST", "YES", "NO"):
+                race = PROP_LABELS.get(u, c0)
                 continue
-            if not vals or not c0:
+            if race is None:
                 continue
-            ev = sum(v for i, v in vals if 1 <= i <= 4)
-            ed = sum(v for i, v in vals if 6 <= i <= 9)
-            total = vals[-1][1]
             office, district = resolve_office(race)
-            recs.append(mk(county, "", office, c0, party, total, ev, ed,
-                           district=district))
+            for k in range(1, 5):
+                ev, ed = num(row[k]), num(row[k + 5])
+                if ev is None and ed is None:
+                    continue
+                recs.append(mk(county, str(k), office, c0, party,
+                               (ev or 0) + (ed or 0), ev or 0, ed or 0,
+                               district=district))
     return recs
 
 
@@ -479,38 +506,121 @@ def jasper_office(banner):
     return resolve_office(banner)
 
 
+WALLER_RACE_RE = re.compile(r"^(?:DEM|REP)\s*-\s*(.+)$", re.I | re.S)
+
+
 def waller(sheets, county, party):
+    """The precinct label sits at the *bottom* of each page, and a race
+    heading is sometimes fused with its first candidate."""
     recs = []
     for name, rows in sheets:
-        race = None
-        pct = ""
+        pct = None
         for row in rows:
-            c0 = row[0] if row else ""
-            joined = " ".join(str(c) for c in row if str(c).strip())
-            m = re.search(r"Precinct\s+(\d+)", joined)
-            if m and "Ballots Cast" in joined:
+            m = re.match(r"\s*Precinct\s+(\S+)\s*\(Ballots Cast",
+                         " ".join(str(c) for c in row if str(c).strip()))
+            if m:
                 pct = m.group(1)
+        race = None
+        for row in rows:
+            texts = [str(c).strip() for c in row
+                     if isinstance(c, str) and str(c).strip() and num(c) is None]
+            nums = [f for f in (to_f(c) for c in row
+                                if not (isinstance(c, str) and num(c) is None))
+                    if f is not None]
+            if not texts:
                 continue
-            t = str(c0).strip() if isinstance(c0, str) else ""
-            if t and not num(c0) and not t.lower().startswith(("cast", "over", "under")):
-                m2 = re.match(r"^(?:DEM|REP|LIB|GRN)\s*-\s*(.+?),\s*Vote", t, re.I)
-                if m2:
-                    race = m2.group(1).strip()
+            t = " ".join(texts)
+            # 'Justice of the Peace, Precinct <cand>' | 'No. 1, Vote For 1'
+            if len(texts) == 2 and re.match(r"No\. \d+, Vote", texts[1]):
+                m = re.match(r"(.*\bPrecinct)\s+(.+)$", texts[0], re.S)
+                if m:
+                    t = f"{m.group(1)} {texts[1]} {m.group(2)}"
+            # '14th Court of Appeals <cand> | District, Place 4, ...'
+            m = re.match(r"(.*Court of Appeals)\s+(\w+ \w+)\s+(District, Place .+)$",
+                         t, re.S)
+            if m and len(texts) == 2:
+                t = f"{m.group(1)} {m.group(3)} {m.group(2)}"
+            m = WALLER_RACE_RE.match(t)
+            if m:
+                m2 = re.match(r"(.+?),\s*Vote For\s+\d+\s*(.*)$", m.group(1),
+                              re.S)
+                if not m2:
+                    race = None
+                    continue
+                race, t = m2.group(1).strip(), m2.group(2).strip()
+            # '... Vote For 1\n82': the early votes stuck to the heading
+            m = re.match(r"(\d+)\s+(.+)$", t, re.S)
+            if m and len(nums) == 5:
+                t = m.group(2)
+                nums.insert(0, float(m.group(1)))
+            if race is None or not t or len(nums) < 5:
                 continue
-            if not race or not t:
+            if t.lower().startswith("cast votes"):
                 continue
-            # numeric cells in row order: [early, pct, election, pct, total, pct]
-            nums = []
-            for c in row[1:]:
-                f = to_f(c)
-                if f is not None:
-                    nums.append(f)
-            if len(nums) < 5:
+            t = t.rstrip(":")
+            ptitle = re.match(r"PROPOSITION:\s*(.+?):?$", race, re.I)
+            title = ptitle.group(1) if ptitle else race
+            office, district = resolve_office(
+                PROP_LABELS.get(title.upper(), title))
+            m = re.match(r"(Chief )?Justice, (\d+\w+ Court of Appeals District)"
+                         r"(?:, Place (\d+))?(.*)$", title)
+            if m:
+                office = ("Chief Justice, " if m.group(1) else "Justice ") + m.group(2)
+                district = (m.group(3) or "") + (
+                    " Unexpired Term" if "Unexpired" in m.group(4) else "")
+            recs.append(mk(county, pct or "", office, t, party, nums[4],
+                           nums[0], nums[2], district=district))
+    return recs
+
+
+# ---------------------------------------------------------------------------
+# hamilton: one 'Total'-delimited block per race and precinct. The
+# 'Election Day' column already includes the early votes (the sheet says so).
+# The race title and the precinct number may each sit on the heading row or on
+# the first candidate row.
+# ---------------------------------------------------------------------------
+def hamilton(sheets, county, party):
+    recs = []
+    for name, rows in sheets:
+        if name.strip().lower().startswith("d"):
+            party = "DEM"
+        elif name.strip().lower().startswith("r"):
+            party = "REP"
+        block = []
+        race = None
+
+        def flush():
+            pcts = {b[0] for b in block if b[0]}
+            if block:
+                assert len(pcts) == 1, (name, race, block)
+            office, district = resolve_office(race) if block else ("", "")
+            for _, cand, tot, ev in block:
+                recs.append(mk(county, next(iter(pcts)), office, cand, party,
+                               tot, ev, tot - ev, district=district))
+            block.clear()
+
+        pending = ""
+        for row in rows[1:]:
+            c = [str(v if v is not None else "").strip() for v in row[:9]]
+            c += [""] * (9 - len(c))
+            ref = re.match(r"Referendum No\. ?(\d+)", c[1])
+            if c[5] in ("For", "Against"):
+                # the Republican referenda sit one column to the left
+                c[5:9] = ["", c[5], c[6], c[8]]
+            if ref or c[5]:
+                flush()
+                race = f"Proposition {ref.group(1)}" if ref else c[5]
+                pending = ""
+            if c[4]:
+                pending = re.sub(r"\.0$", "", c[4])
+            nums = [n for n in (num(v) for v in c[7:9]) if n is not None]
+            cand = c[6]
+            if not cand or cand == "Total" or len(nums) != 2 or race is None:
+                if cand == "Total" or (block and not cand):
+                    flush()
                 continue
-            ev, ed, tot = nums[0], nums[2], nums[4]
-            office, district = resolve_office(race)
-            recs.append(mk(county, pct, office, t, party, tot, ev, ed,
-                           district=district))
+            block.append((pending, cand, nums[0], nums[1]))
+        flush()
     return recs
 
 
@@ -604,9 +714,16 @@ def newton(sheets, county, party):
             if c0 and not vals:
                 race = c0
                 continue
+            # 'Prop. 1 <title>   Yes' opens a proposition; 'No' follows it
+            prop = re.match(r"(Prop\. \d+ .*\S)\s+(Yes)$", c0, re.I)
+            if prop:
+                race, c0 = re.sub(r"\s+", " ", prop.group(1)), prop.group(2)
             if race is None or not c0 or not vals:
                 continue
-            office, district = resolve_office(race)
+            if race.startswith("Prop. "):
+                office, district = race.replace("Prop.", "Proposition"), ""
+            else:
+                office, district = resolve_office(race)
             for i, v in vals.items():
                 if phase == "early":
                     recs.append(mk(county, labels[i], office, c0, party, v, v,
@@ -619,11 +736,12 @@ def newton(sheets, county, party):
 
 # ---------------------------------------------------------------------------
 # jasper: candidate-column table under merged office banners. The main file
-# (with the same columns) carries totals; the '-early' file carries early votes.
+# carries election-day votes; the '-early' file (same columns) early votes.
+# Their sum matches the county canvass.
 # ---------------------------------------------------------------------------
 def jasper(sheets, county, party):
     phase = "early" if re.search(r"early", SOURCE_NAME.get("name", ""), re.I) \
-        else "total"
+        else "election"
     recs = []
     for name, rows in sheets:
         candidates = None
@@ -659,14 +777,14 @@ def jasper(sheets, county, party):
                 if v is None:
                     continue
                 office, district = jasper_office(banner)
+                if cand.upper() == "TOTAL NO. VOTED":
+                    office, cand = "Ballots Cast", ""
                 if phase == "early":
                     recs.append(mk(county, c0, office, cand, party, v, v, "",
                                    district=district))
                 else:
-                    rr = mk(county, c0, office, cand, party, v, "",
-                            v, district=district)
-                    rr["_total_only"] = True
-                    recs.append(rr)
+                    recs.append(mk(county, c0, office, cand, party, v, "",
+                                   v, district=district))
     return recs
 
 
@@ -888,45 +1006,38 @@ def rains(sheets, county, party):
 # falls: header 'PCT 101' pairs (EARLY, ELECTION), race rows col0, cand col1
 # ---------------------------------------------------------------------------
 def falls(sheets, county, party):
+    """'PCT nnn' labels the EARLY column; the ELECTION column to its right
+    belongs to the same precinct."""
     recs = []
     for name, rows in sheets:
-        pct_labels = []   # row index with 'PCT ###' labels
-        ph_labels = []
+        cols = []
         for ri, row in enumerate(rows):
-            if any(str(row[i] or "").strip().upper().startswith("PCT ")
-                   for i in range(min(len(row), 28))):
-                pct_labels = [(i, precinct_name(str(row[i]).strip()[4:]))
-                              for i in range(len(row))
-                              if str(row[i] or "").strip().upper().startswith("PCT ")]
-                # next row carries EARLY/ELECTION markers per column
-                ph = rows[ri + 1] if ri + 1 < len(rows) else []
-                ph_labels = [(i, col) for i in range(len(row))
-                             if (col := str(ph[i] or "").strip().upper()) in ("EARLY", "ELECTION")]
+            cells = [str(v or "").strip().upper() for v in row]
+            if any(c.startswith("PCT ") for c in cells):
+                phase = [str(v or "").strip().upper() for v in rows[ri + 1]]
+                for i, c in enumerate(cells):
+                    if c.startswith("PCT "):
+                        assert phase[i] == "EARLY" and phase[i + 1] == "ELECTION"
+                        cols.append((i, precinct_name(c[4:])))
                 break
-        if not pct_labels:
-            continue
-        colphase = {}
-        for i, col in ph_labels:
-            colphase[i] = col
         race = None
         for row in rows:
             c0 = str(row[0] or "").strip()
-            cand = str(row[1] if len(row) > 1 else "").strip() if not c0 else c0
-            if not cand:
-                continue
-            vals = [(i, num(row[i])) for i in colphase]
-            vals = [(i, v) for i, v in vals if v is not None]
-            if not vals:
+            if c0:
                 race = c0
                 continue
-            office, district = resolve_office(race)
-            ev = sum(v for i, v in vals if colphase[i] == "EARLY")
-            ed = sum(v for i, v in vals if colphase[i] == "ELECTION")
-            for i, v in vals:
-                recs.append(mk(county, dict(pct_labels).get(i, ""), office, cand,
-                               party, v,
-                               v if colphase[i] == "EARLY" else "",
-                               v if colphase[i] == "ELECTION" else "",
+            cand = str(row[1] or "").strip() if len(row) > 1 else ""
+            if race is None or not cand:
+                continue
+            m = re.match(r"PROP (\d+)", race)
+            office, district = resolve_office(
+                f"Proposition {m.group(1)}" if m else race)
+            for i, pct in cols:
+                ev, ed = num(row[i]), num(row[i + 1])
+                if ev is None and ed is None:
+                    continue
+                recs.append(mk(county, pct, office, cand, party,
+                               (ev or 0) + (ed or 0), ev or 0, ed or 0,
                                district=district))
     return recs
 
@@ -1337,41 +1448,47 @@ def wichita(sheets, county, party):
 # precinct labels; EARLY cols 1..7, 'Early Total' col, ELECTION DAY block after
 # ---------------------------------------------------------------------------
 def shackelford(sheets, county, party):
-    """The '2014 Primary-Rep' sheet: race rows (ALL CAPS) carry the precinct
-    numbers; data rows start with the candidate; EARLY votes in cols 1..7,
-    ELECTION DAY votes in cols 9..15 ('Early Total' col 8)."""
+    """The '2014 Primary-Rep' sheet: header rows (some also carrying a race
+    title) list the precincts; EARLY votes in cols 1..7 ('Early Total' col 8),
+    ELECTION DAY votes in cols 9..15. Each proposition is one text cell
+    ('<title>: ... YES ... NO') whose row holds the Yes votes, with the No
+    votes on the next row that has numbers but no label."""
     recs = []
     for name, rows in sheets:
-        if not re.search(r"2014", name):
+        if not re.search(r"2014 Primary-Rep\s*$", name):
             continue
-        race = None
+        labels, race, prop = None, None, None
         for row in rows:
-            c0 = str(row[0] or "").strip()
-            if not c0:
+            c0 = re.sub(r"\s+", " ", str(row[0] or "")).strip()
+            if num(row[1]) == 101 and num(row[2]) == 202:
+                labels = {i: str(int(num(row[i]))) for i in range(1, 8)}
+                if c0:
+                    race, prop = c0, None
                 continue
-            labs = [(i, str(row[i]).strip().replace(".0", ""))
-                    for i in range(1, len(row))
-                    if re.fullmatch(r"\d+(\.0)?", str(row[i] or "").strip())]
-            nums = [i for i, _ in labs]
-            if OFFICE_LEAD_WORDS.match(c0):
-                race = c0
-                if not nums:
-                    continue
-            if race is None:
+            has_votes = any(num(row[i]) is not None
+                            for i in (*range(1, 8), *range(9, 16)))
+            if not has_votes:
+                if c0:
+                    race, prop = c0, None
                 continue
-            early_start = next((i for i in range(1, len(row))
-                                if str(row[i] or "").strip().upper().startswith("EARLY")), 1)
-            office, district = resolve_office(race)
-            ev = sum((num(row[i]) or 0) for i in range(1, 8)
-                     if num(row[i]) is not None)
-            ed = sum((num(row[i]) or 0) for i in range(9, 16)
-                     if num(row[i]) is not None)
-            # the race row itself carries no votes; skip it
-            if skip_row(c0, [1]) or (num(row[1]) is None and num(row[9]) is None):
+            if labels is None:
                 continue
-            cand = " ".join(str(r).strip() for r in [c0])
-            recs.append(mk(county, "", office, c0, party, ev + ed, ev, ed,
-                           district=district))
+            m = re.match(r"([^:]+):.*\bYES\b", c0)
+            if m:
+                prop, cand = m.group(1), "Yes"
+            elif not c0 and prop:
+                cand = "No"
+            elif c0 and race:
+                cand = c0
+            else:
+                continue
+            office, district = (prop, "") if prop else resolve_office(race)
+            for i, pct in labels.items():
+                ev, ed = num(row[i]) or 0, num(row[i + 8]) or 0
+                recs.append(mk(county, pct, office, cand, party, ev + ed, ev,
+                               ed, district=district))
+            if cand == "No":
+                prop = None
     return recs
 
 
@@ -1398,12 +1515,14 @@ def cottle(sheets, county, party):
             if race is None or not c0:
                 continue
             office, district = resolve_office(race)
-            ev = sum((num(row[i]) or 0) for i in range(7, 12) if i < len(row))
-            ed = sum((num(row[i]) or 0) for i in range(1, 6) if i < len(row))
-            tot = num(row[-1]) if len(row) else None
-            tot = tot if tot not in (None, 0) else ev + ed
-            recs.append(mk(county, "", office, c0, party, tot, ev, ed,
-                           district=district))
+            # ED columns 1-5, EV columns 7-11, same precinct order
+            for k, pct in enumerate(("101", "102", "201", "301", "401")):
+                ed, ev = num(row[1 + k]), num(row[7 + k])
+                if ev is None and ed is None:
+                    continue
+                recs.append(mk(county, pct, office, c0, party,
+                               (ev or 0) + (ed or 0), ev or 0, ed or 0,
+                               district=district))
     return cottle_surnames(recs)
 
 
@@ -1602,7 +1721,7 @@ def panola(sheets, county, party):
                    for i in range(0, 8)):
                 pos = next(i for i in range(0, len(row))
                            if str(row[i] or "").strip().upper().startswith("PRECINCTS"))
-                start = pos + 2
+                start = pos + 1
                 for i in range(start, len(row)):
                     t = str(row[i] or "").strip()
                     if t == "TOTAL":
@@ -1624,9 +1743,13 @@ def panola(sheets, county, party):
                 last_cand = None
                 continue
             if mark in ("EARLY", "PRECINCT", "ABSENTEE", "EARLY VOTING"):
-                cand = c0
+                # the candidate is named on the EARLY row only
+                cand = c0 or last_cand or ""
                 last_cand = cand
-                office, district = resolve_office(race)
+                if race is None:
+                    office, district, cand = "Ballots Cast", "", ""
+                else:
+                    office, district = resolve_office(race)
                 for i, pct in labels:
                     v = num(row[i])
                     if v is None:
@@ -1647,6 +1770,7 @@ HANDLERS.update({
     "panola": panola,
     "rains": rains,
     "falls": falls,
+    "hamilton": hamilton,
     "franklin": franklin,
     "kimble": kimble,
     "hansford": hansford,

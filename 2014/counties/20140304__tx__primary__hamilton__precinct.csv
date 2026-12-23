@@ -1,83 +1,428 @@
 county,precinct,office,district,party,candidate,votes,early_voting,election_day
-Hamilton,,U.S. Senate,,REP,Reid Reasor,7,7,
-Hamilton,2,U.S. Senate,,REP,John Cornyn,143,143,
-Hamilton,2,U.S. Senate,,REP,Steve Stockman,27,27,
-Hamilton,2,U.S. Senate,,REP,Ken Cope,6,6,
-Hamilton,2,U.S. Senate,,REP,Curt Cleaver,1,1,
-Hamilton,2,U.S. Senate,,REP,Dwayne Stovall,18,18,
-Hamilton,2,U.S. Senate,,REP,Linda Vega,5,5,
-Hamilton,2,U.S. Senate,,REP,Chris Mapp,3,3,
-Hamilton,2,U.S. Senate,,,Total,210,210,
-Hamilton,3,U.S. Senate,,REP,Reid Reasor,7,7,
-Hamilton,3,U.S. Senate,,REP,John Cornyn,40,40,
-Hamilton,3,U.S. Senate,,REP,Steve Stockman,7,7,
-Hamilton,3,U.S. Senate,,REP,Ken Cope,3,3,
-Hamilton,3,U.S. Senate,,REP,Dwayne Stovall,2,2,
-Hamilton,,U.S. Senate,,,Total,59,59,
-Hamilton,4,U.S. Senate,,REP,Reid Reasor,9,9,
-Hamilton,4,U.S. Senate,,REP,John Cornyn,142,142,
-Hamilton,4,U.S. Senate,,REP,Steve Stockman,42,42,
-Hamilton,4,U.S. Senate,,REP,Ken Cope,1,1,
-Hamilton,4,U.S. Senate,,REP,Curt Cleaver,5,5,
-Hamilton,4,U.S. Senate,,REP,Dwayne Stovall,12,12,
-Hamilton,4,U.S. Senate,,REP,Linda Vega,1,1,
-Hamilton,,U.S. Senate,,,Total,212,212,
-Hamilton,1,U.S. House,25,REP,Miriam Martinez,7,7,
-Hamilton,2,Governor,,REP,Miriam Martinez,6,6,
-Hamilton,4,Governor,,REP,Miriam Martinez,6,6,
-Hamilton,3,Attorney General,,REP,Dan Branch,24,24,
-Hamilton,4,Attorney General,,REP,Dan Branch,85,85,
-Hamilton,1,Comptroller,,REP,Harvey Hilderbran,21,21,
-Hamilton,2,Comptroller,,REP,Harvey Hilderbran,54,54,
-Hamilton,3,Comptroller,,REP,Harvey Hilderbran,19,19,
-Hamilton,4,Comptroller,,REP,Harvey Hilderbran,43,43,
-Hamilton,1,Comptroller,,REP,George P. Bush,98,98,
-Hamilton,2,Comptroller,,REP,George P. Bush,148,148,
-Hamilton,3,Comptroller,,REP,George P. Bush,48,48,
-Hamilton,4,Comptroller,,REP,George P. Bush,140,140,
-Hamilton,1,Comptroller,,REP,J. Allen Carnes,26,26,
-Hamilton,2,Comptroller,,REP,J. Allen Carnes,42,42,
-Hamilton,3,Comptroller,,REP,J. Allen Carnes,6,6,
-Hamilton,4,Comptroller,,REP,J. Allen Carnes,43,43,
-Hamilton,1,Comptroller,,,Malachi Boyulus,11,11,
-Hamilton,2,Comptroller,,,Malachi Boyulus,15,15,
-Hamilton,3,Comptroller,,,Malachi Boyulus,4,4,
-Hamilton,4,Comptroller,,,Malachi Boyulus,22,22,
-Hamilton,1,Comptroller,,REP,Nathan Hecht,66,66,
-Hamilton,2,Comptroller,,REP,Nathan Hecht,81,81,
-Hamilton,3,Comptroller,,REP,Nathan Hecht,27,27,
-Hamilton,4,Comptroller,,REP,Nathan Hecht,102,102,
-Hamilton,1,Supreme Court,Place 6,REP,Sharon McCally,33,33,
-Hamilton,2,Supreme Court,Place 6,REP,Sharon McCally,75,75,
-Hamilton,3,Supreme Court,Place 6,REP,Sharon McCally,21,21,
-Hamilton,4,Supreme Court,Place 6,REP,Sharon McCally,63,63,
-Hamilton,2,County Treasurer,,,Keith Allen Curry,110,110,
-Hamilton,4,County Treasurer,,,Dickie Clary,110,110,
-Hamilton,3,County Treasurer,,,Laurie Jackson Brous,50,50,
-Hamilton,2,County Chairman,,,Judy Roach,168,168,
-Hamilton,3,County Chairman,,,Judy Roach,50,50,
-Hamilton,4,County Chairman,,,Judy Roach,164,164,
-Hamilton,1,For,,,289,139,139,
-Hamilton,2,For,,,393,212,212,
-Hamilton,3,For,,,205,55,55,
-Hamilton,4,For,,,348,215,215,
-Hamilton,1,For,,,267,131,131,
-Hamilton,2,For,,,340,181,181,
-Hamilton,3,For,,,180,49,49,
-Hamilton,4,For,,,298,176,176,
-Hamilton,1,For,,,256,131,131,
-Hamilton,2,For,,,354,188,188,
-Hamilton,3,For,,,171,48,48,
-Hamilton,4,For,,,291,170,170,
-Hamilton,1,For,,,284,135,135,
-Hamilton,2,For,,,396,205,205,
-Hamilton,3,For,,,204,57,57,
-Hamilton,4,For,,,340,209,209,
-Hamilton,1,For,,,296,144,144,
-Hamilton,2,For,,,417,218,218,
-Hamilton,3,For,,,207,56,56,
-Hamilton,4,For,,,361,220,220,
-Hamilton,1,For,,,285,137,137,
-Hamilton,2,For,,,381,199,199,
-Hamilton,3,For,,,200,57,57,
-Hamilton,4,For,,,344,209,209,
+Hamilton,1,U.S. Senate,,REP,Reid Reasor,9,5,4
+Hamilton,1,U.S. Senate,,REP,John Cornyn,157,76,81
+Hamilton,1,U.S. Senate,,REP,Steve Stockman,79,38,41
+Hamilton,1,U.S. Senate,,REP,Ken Cope,4,3,1
+Hamilton,1,U.S. Senate,,REP,Curt Cleaver,4,1,3
+Hamilton,1,U.S. Senate,,REP,Dwayne Stovall,21,9,12
+Hamilton,1,U.S. Senate,,REP,Linda Vega,4,3,1
+Hamilton,1,U.S. Senate,,REP,Chris Mapp,4,2,2
+Hamilton,2,U.S. Senate,,REP,Reid Reasor,9,7,2
+Hamilton,2,U.S. Senate,,REP,John Cornyn,264,143,121
+Hamilton,2,U.S. Senate,,REP,Steve Stockman,65,27,38
+Hamilton,2,U.S. Senate,,REP,Ken Cope,8,6,2
+Hamilton,2,U.S. Senate,,REP,Curt Cleaver,2,1,1
+Hamilton,2,U.S. Senate,,REP,Dwayne Stovall,26,18,8
+Hamilton,2,U.S. Senate,,REP,Linda Vega,17,5,12
+Hamilton,2,U.S. Senate,,REP,Chris Mapp,5,3,2
+Hamilton,3,U.S. Senate,,REP,Reid Reasor,12,7,5
+Hamilton,3,U.S. Senate,,REP,John Cornyn,119,40,79
+Hamilton,3,U.S. Senate,,REP,Steve Stockman,43,7,36
+Hamilton,3,U.S. Senate,,REP,Ken Cope,5,3,2
+Hamilton,3,U.S. Senate,,REP,Curt Cleaver,2,0,2
+Hamilton,3,U.S. Senate,,REP,Dwayne Stovall,28,2,26
+Hamilton,3,U.S. Senate,,REP,Linda Vega,0,0,0
+Hamilton,3,U.S. Senate,,REP,Chris Mapp,0,0,0
+Hamilton,4,U.S. Senate,,REP,Reid Reasor,17,9,8
+Hamilton,4,U.S. Senate,,REP,John Cornyn,227,142,85
+Hamilton,4,U.S. Senate,,REP,Steve Stockman,73,42,31
+Hamilton,4,U.S. Senate,,REP,Ken Cope,5,1,4
+Hamilton,4,U.S. Senate,,REP,Curt Cleaver,5,5,0
+Hamilton,4,U.S. Senate,,REP,Dwayne Stovall,15,12,3
+Hamilton,4,U.S. Senate,,REP,Linda Vega,5,1,4
+Hamilton,4,U.S. Senate,,REP,Chris Mapp,2,0,2
+Hamilton,1,U.S. House,25,REP,Roger Williams,181,86,95
+Hamilton,2,U.S. House,25,REP,Roger Williams,252,140,112
+Hamilton,3,U.S. House,25,REP,Roger Williams,151,45,106
+Hamilton,4,U.S. House,25,REP,Roger Williams,252,155,97
+Hamilton,1,Governor,,REP,Miriam Martinez,10,7,3
+Hamilton,1,Governor,,REP,Gregg Abbott,271,131,140
+Hamilton,1,Governor,,REP,Lisa Fritsch,6,3,3
+Hamilton,1,Governor,,REP,SECEDE Kilgore,3,2,1
+Hamilton,2,Governor,,REP,Miriam Martinez,11,6,5
+Hamilton,2,Governor,,REP,Gregg Abbott,362,192,170
+Hamilton,2,Governor,,REP,Lisa Fritsch,21,9,12
+Hamilton,2,Governor,,REP,SECEDE Kilgore,6,3,3
+Hamilton,3,Governor,,REP,Miriam Martinez,3,0,3
+Hamilton,3,Governor,,REP,Gregg Abbott,200,55,145
+Hamilton,3,Governor,,REP,Lisa Fritsch,4,0,4
+Hamilton,3,Governor,,REP,SECEDE Kilgore,4,3,1
+Hamilton,4,Governor,,REP,Miriam Martinez,9,6,3
+Hamilton,4,Governor,,REP,Gregg Abbott,333,198,135
+Hamilton,4,Governor,,REP,Lisa Fritsch,11,8,3
+Hamilton,4,Governor,,REP,SECEDE Kilgore,3,3,0
+Hamilton,1,Lieutenant Governor,,REP,Jerry Patterson,40,19,21
+Hamilton,1,Lieutenant Governor,,REP,David Dewhurst,80,35,45
+Hamilton,1,Lieutenant Governor,,REP,Dan Patrick,83,41,42
+Hamilton,1,Lieutenant Governor,,REP,Todd Staples,82,44,38
+Hamilton,2,Lieutenant Governor,,REP,Jerry Patterson,38,24,14
+Hamilton,2,Lieutenant Governor,,REP,David Dewhurst,138,69,69
+Hamilton,2,Lieutenant Governor,,REP,Dan Patrick,134,74,60
+Hamilton,2,Lieutenant Governor,,REP,Todd Staples,100,46,54
+Hamilton,3,Lieutenant Governor,,REP,Jerry Patterson,23,4,19
+Hamilton,3,Lieutenant Governor,,REP,David Dewhurst,50,16,34
+Hamilton,3,Lieutenant Governor,,REP,Dan Patrick,89,31,58
+Hamilton,3,Lieutenant Governor,,REP,Todd Staples,46,7,39
+Hamilton,4,Lieutenant Governor,,REP,Jerry Patterson,35,21,14
+Hamilton,4,Lieutenant Governor,,REP,David Dewhurst,113,71,42
+Hamilton,4,Lieutenant Governor,,REP,Dan Patrick,126,83,43
+Hamilton,4,Lieutenant Governor,,REP,Todd Staples,81,41,40
+Hamilton,1,Attorney General,,REP,Dan Branch,113,58,55
+Hamilton,1,Attorney General,,REP,Barry Smitherman,46,22,24
+Hamilton,1,Attorney General,,REP,Ken Paxton,114,53,61
+Hamilton,2,Attorney General,,REP,Dan Branch,152,69,83
+Hamilton,2,Attorney General,,REP,Barry Smitherman,91,52,39
+Hamilton,2,Attorney General,,REP,Ken Paxton,140,78,62
+Hamilton,3,Attorney General,,REP,Dan Branch,84,24,60
+Hamilton,3,Attorney General,,REP,Barry Smitherman,47,14,33
+Hamilton,3,Attorney General,,REP,Ken Paxton,73,20,53
+Hamilton,4,Attorney General,,REP,Dan Branch,140,85,55
+Hamilton,4,Attorney General,,REP,Barry Smitherman,61,38,23
+Hamilton,4,Attorney General,,REP,Ken Paxton,138,85,53
+Hamilton,1,Comptroller,,REP,Harvey Hilderbran,49,21,28
+Hamilton,1,Comptroller,,REP,Raul Torres,11,6,5
+Hamilton,1,Comptroller,,REP,Debra Medina,55,28,27
+Hamilton,1,Comptroller,,REP,Glenn Hegar,128,63,65
+Hamilton,2,Comptroller,,REP,Harvey Hilderbran,90,54,36
+Hamilton,2,Comptroller,,REP,Raul Torres,15,5,10
+Hamilton,2,Comptroller,,REP,Debra Medina,89,47,42
+Hamilton,2,Comptroller,,REP,Glenn Hegar,153,76,77
+Hamilton,3,Comptroller,,REP,Harvey Hilderbran,46,19,27
+Hamilton,3,Comptroller,,REP,Raul Torres,8,2,6
+Hamilton,3,Comptroller,,REP,Debra Medina,23,6,17
+Hamilton,3,Comptroller,,REP,Glenn Hegar,125,30,95
+Hamilton,4,Comptroller,,REP,Harvey Hilderbran,71,43,28
+Hamilton,4,Comptroller,,REP,Raul Torres,10,5,5
+Hamilton,4,Comptroller,,REP,Debra Medina,72,43,29
+Hamilton,4,Comptroller,,REP,Glenn Hegar,170,103,67
+Hamilton,1,Land Commissioner,,REP,George P. Bush,195,98,97
+Hamilton,1,Land Commissioner,,REP,David Watts,74,35,39
+Hamilton,2,Land Commissioner,,REP,George P. Bush,275,148,127
+Hamilton,2,Land Commissioner,,REP,David Watts,97,53,44
+Hamilton,3,Land Commissioner,,REP,George P. Bush,143,48,95
+Hamilton,3,Land Commissioner,,REP,David Watts,56,11,45
+Hamilton,4,Land Commissioner,,REP,George P. Bush,224,140,84
+Hamilton,4,Land Commissioner,,REP,David Watts,113,66,47
+Hamilton,1,Commissioner of Agriculture,,REP,J. Allen Carnes,46,26,20
+Hamilton,1,Commissioner of Agriculture,,REP,Joe Cotton,35,22,13
+Hamilton,1,Commissioner of Agriculture,,REP,Tommy Merritt,12,9,3
+Hamilton,1,Commissioner of Agriculture,,REP,Eric Opiela,38,17,21
+Hamilton,1,Commissioner of Agriculture,,REP,Sid Miller,151,62,89
+Hamilton,2,Commissioner of Agriculture,,REP,J. Allen Carnes,96,42,54
+Hamilton,2,Commissioner of Agriculture,,REP,Joe Cotton,35,19,16
+Hamilton,2,Commissioner of Agriculture,,REP,Tommy Merritt,27,20,7
+Hamilton,2,Commissioner of Agriculture,,REP,Eric Opiela,68,25,43
+Hamilton,2,Commissioner of Agriculture,,REP,Sid Miller,169,101,68
+Hamilton,3,Commissioner of Agriculture,,REP,J. Allen Carnes,33,6,27
+Hamilton,3,Commissioner of Agriculture,,REP,Joe Cotton,8,3,5
+Hamilton,3,Commissioner of Agriculture,,REP,Tommy Merritt,11,5,6
+Hamilton,3,Commissioner of Agriculture,,REP,Eric Opiela,41,5,36
+Hamilton,3,Commissioner of Agriculture,,REP,Sid Miller,110,38,72
+Hamilton,4,Commissioner of Agriculture,,REP,J. Allen Carnes,81,43,38
+Hamilton,4,Commissioner of Agriculture,,REP,Joe Cotton,43,28,15
+Hamilton,4,Commissioner of Agriculture,,REP,Tommy Merritt,12,7,5
+Hamilton,4,Commissioner of Agriculture,,REP,Eric Opiela,54,27,27
+Hamilton,4,Commissioner of Agriculture,,REP,Sid Miller,157,108,49
+Hamilton,1,Railroad Commissioner,,REP,Malachi Boyulus,25,11,14
+Hamilton,1,Railroad Commissioner,,REP,Wayne Christian,111,54,57
+Hamilton,1,Railroad Commissioner,,REP,Becky Berger,43,22,21
+Hamilton,1,Railroad Commissioner,,REP,Ryan Sitton,62,30,32
+Hamilton,2,Railroad Commissioner,,REP,Malachi Boyulus,42,15,27
+Hamilton,2,Railroad Commissioner,,REP,Wayne Christian,147,86,61
+Hamilton,2,Railroad Commissioner,,REP,Becky Berger,61,28,33
+Hamilton,2,Railroad Commissioner,,REP,Ryan Sitton,83,50,33
+Hamilton,3,Railroad Commissioner,,REP,Malachi Boyulus,27,4,23
+Hamilton,3,Railroad Commissioner,,REP,Wayne Christian,85,33,52
+Hamilton,3,Railroad Commissioner,,REP,Becky Berger,23,2,21
+Hamilton,3,Railroad Commissioner,,REP,Ryan Sitton,52,14,38
+Hamilton,4,Railroad Commissioner,,REP,Malachi Boyulus,34,22,12
+Hamilton,4,Railroad Commissioner,,REP,Wayne Christian,141,79,62
+Hamilton,4,Railroad Commissioner,,REP,Becky Berger,56,32,24
+Hamilton,4,Railroad Commissioner,,REP,Ryan Sitton,76,50,26
+Hamilton,1,Supreme Court,Chief,REP,Nathan Hecht,150,66,84
+Hamilton,1,Supreme Court,Chief,REP,Robert Talton,83,47,36
+Hamilton,2,Supreme Court,Chief,REP,Nathan Hecht,180,81,99
+Hamilton,2,Supreme Court,Chief,REP,Robert Talton,144,92,52
+Hamilton,3,Supreme Court,Chief,REP,Nathan Hecht,111,27,84
+Hamilton,3,Supreme Court,Chief,REP,Robert Talton,81,28,53
+Hamilton,4,Supreme Court,Chief,REP,Nathan Hecht,179,102,77
+Hamilton,4,Supreme Court,Chief,REP,Robert Talton,117,80,37
+Hamilton,1,Supreme Court,Place 6,REP,Joe Pool,89,41,48
+Hamilton,1,Supreme Court,Place 6,REP,Jeff Brown,139,72,67
+Hamilton,2,Supreme Court,Place 6,REP,Joe Pool,136,78,58
+Hamilton,2,Supreme Court,Place 6,REP,Jeff Brown,187,97,90
+Hamilton,3,Supreme Court,Place 6,REP,Joe Pool,52,19,33
+Hamilton,3,Supreme Court,Place 6,REP,Jeff Brown,132,35,97
+Hamilton,4,Supreme Court,Place 6,REP,Joe Pool,111,67,44
+Hamilton,4,Supreme Court,Place 6,REP,Jeff Brown,189,118,71
+Hamilton,1,Supreme Court,Place 7,REP,Jeff Boyde,215,107,108
+Hamilton,2,Supreme Court,Place 7,REP,Jeff Boyde,287,159,128
+Hamilton,3,Supreme Court,Place 7,REP,Jeff Boyde,169,50,119
+Hamilton,4,Supreme Court,Place 7,REP,Jeff Boyde,262,163,99
+Hamilton,1,Supreme Court,Place 8,REP,Sharon McCally,68,33,35
+Hamilton,1,Supreme Court,Place 8,REP,Phil Johnson,160,76,84
+Hamilton,2,Supreme Court,Place 8,REP,Sharon McCally,127,75,52
+Hamilton,2,Supreme Court,Place 8,REP,Phil Johnson,193,102,91
+Hamilton,3,Supreme Court,Place 8,REP,Sharon McCally,60,21,39
+Hamilton,3,Supreme Court,Place 8,REP,Phil Johnson,126,34,92
+Hamilton,4,Supreme Court,Place 8,REP,Sharon McCally,103,63,40
+Hamilton,4,Supreme Court,Place 8,REP,Phil Johnson,191,117,74
+Hamilton,1,Court of Criminal Appeals,Place 3,REP,Barbara Walther,84,45,39
+Hamilton,1,Court of Criminal Appeals,Place 3,REP,Bert Richardson,132,62,70
+Hamilton,2,Court of Criminal Appeals,Place 3,REP,Barbara Walther,114,58,56
+Hamilton,2,Court of Criminal Appeals,Place 3,REP,Bert Richardson,185,109,76
+Hamilton,3,Court of Criminal Appeals,Place 3,REP,Barbara Walther,48,11,37
+Hamilton,3,Court of Criminal Appeals,Place 3,REP,Bert Richardson,127,41,86
+Hamilton,4,Court of Criminal Appeals,Place 3,REP,Barbara Walther,105,56,49
+Hamilton,4,Court of Criminal Appeals,Place 3,REP,Bert Richardson,176,116,60
+Hamilton,1,Court of Criminal Appeals,Place 4,REP,Richard Dean Davis,91,34,57
+Hamilton,1,Court of Criminal Appeals,Place 4,REP,Jani Jo Wood,27,16,11
+Hamilton,1,Court of Criminal Appeals,Place 4,REP,Kevin Patrick Yeary,99,53,46
+Hamilton,2,Court of Criminal Appeals,Place 4,REP,Richard Dean Davis,156,83,73
+Hamilton,2,Court of Criminal Appeals,Place 4,REP,Jani Jo Wood,43,22,21
+Hamilton,2,Court of Criminal Appeals,Place 4,REP,Kevin Patrick Yeary,106,67,39
+Hamilton,3,Court of Criminal Appeals,Place 4,REP,Richard Dean Davis,66,23,43
+Hamilton,3,Court of Criminal Appeals,Place 4,REP,Jani Jo Wood,17,1,16
+Hamilton,3,Court of Criminal Appeals,Place 4,REP,Kevin Patrick Yeary,94,28,66
+Hamilton,4,Court of Criminal Appeals,Place 4,REP,Richard Dean Davis,119,79,40
+Hamilton,4,Court of Criminal Appeals,Place 4,REP,Jani Jo Wood,47,22,25
+Hamilton,4,Court of Criminal Appeals,Place 4,REP,Kevin Patrick Yeary,118,75,43
+Hamilton,1,Court of Criminal Appeals,Place 9,REP,"W. C. ""Bud"" Kirkendall",109,55,54
+Hamilton,1,Court of Criminal Appeals,Place 9,REP,David Newell,104,47,57
+Hamilton,2,Court of Criminal Appeals,Place 9,REP,"W. C. ""Bud"" Kirkendall",170,84,86
+Hamilton,2,Court of Criminal Appeals,Place 9,REP,David Newell,131,85,46
+Hamilton,3,Court of Criminal Appeals,Place 9,REP,"W. C. ""Bud"" Kirkendall",83,24,59
+Hamilton,3,Court of Criminal Appeals,Place 9,REP,David Newell,93,30,63
+Hamilton,4,Court of Criminal Appeals,Place 9,REP,"W. C. ""Bud"" Kirkendall",158,93,65
+Hamilton,4,Court of Criminal Appeals,Place 9,REP,David Newell,127,81,46
+Hamilton,1,State House,59,REP,Danny Pelton,124,66,58
+Hamilton,1,State House,59,REP,J. D. Sheffield,156,71,85
+Hamilton,1,State House,59,REP,"Howard ""Eddie"" Ray",13,6,7
+Hamilton,2,State House,59,REP,Danny Pelton,143,78,65
+Hamilton,2,State House,59,REP,J. D. Sheffield,245,123,122
+Hamilton,2,State House,59,REP,"Howard ""Eddie"" Ray",23,15,8
+Hamilton,3,State House,59,REP,Danny Pelton,85,24,61
+Hamilton,3,State House,59,REP,J. D. Sheffield,107,25,82
+Hamilton,3,State House,59,REP,"Howard ""Eddie"" Ray",13,7,6
+Hamilton,4,State House,59,REP,Danny Pelton,139,82,57
+Hamilton,4,State House,59,REP,J. D. Sheffield,192,120,72
+Hamilton,4,State House,59,REP,"Howard ""Eddie"" Ray",20,12,8
+Hamilton,1,Justice 10th Court of Appeals District,2,REP,Rex Davis,217,112,105
+Hamilton,2,Justice 10th Court of Appeals District,2,REP,Rex Davis,290,161,129
+Hamilton,3,Justice 10th Court of Appeals District,2,REP,Rex Davis,164,48,116
+Hamilton,4,Justice 10th Court of Appeals District,2,REP,Rex Davis,266,156,110
+Hamilton,1,District Judge 220th Judicial District,,REP,Phil Robertson,229,118,111
+Hamilton,2,District Judge 220th Judicial District,,REP,Phil Robertson,314,170,144
+Hamilton,3,District Judge 220th Judicial District,,REP,Phil Robertson,167,49,118
+Hamilton,4,District Judge 220th Judicial District,,REP,Phil Robertson,288,171,117
+Hamilton,1,County Judge,,REP,Mark Tynes,245,125,120
+Hamilton,2,County Judge,,REP,Mark Tynes,318,179,139
+Hamilton,3,County Judge,,REP,Mark Tynes,168,48,120
+Hamilton,4,County Judge,,REP,Mark Tynes,298,181,117
+Hamilton,1,County Treasurer,,REP,Shawna Dyer,129,68,61
+Hamilton,1,County Treasurer,,REP,Christi Armstrong,135,65,70
+Hamilton,2,County Treasurer,,REP,Shawna Dyer,198,105,93
+Hamilton,2,County Treasurer,,REP,Christi Armstrong,186,93,93
+Hamilton,3,County Treasurer,,REP,Shawna Dyer,77,20,57
+Hamilton,3,County Treasurer,,REP,Christi Armstrong,94,26,68
+Hamilton,4,County Treasurer,,REP,Shawna Dyer,199,118,81
+Hamilton,4,County Treasurer,,REP,Christi Armstrong,113,64,49
+Hamilton,2,County Commissioner Precinct 2,,REP,Keith Allen Curry,216,110,106
+Hamilton,2,County Commissioner Precinct 2,,REP,Clayton Roberts,207,109,98
+Hamilton,4,County Commissioner Precinct 4,,REP,Dickie Clary,179,110,69
+Hamilton,4,County Commissioner Precinct 4,,REP,Justin Slone,49,32,17
+Hamilton,4,County Commissioner Precinct 4,,REP,Russ Mentzer,48,26,22
+Hamilton,4,County Commissioner Precinct 4,,REP,Michael Bosse,90,57,33
+Hamilton,3,Justice Of The Peace Pct. 3,,REP,Laurie Jackson Brous,183,50,133
+Hamilton,1,County Chairman,,REP,Judy Roach,225,110,115
+Hamilton,2,County Chairman,,REP,Judy Roach,312,168,144
+Hamilton,3,County Chairman,,REP,Judy Roach,167,50,117
+Hamilton,4,County Chairman,,REP,Judy Roach,276,164,112
+Hamilton,1,Proposition 1,,REP,For,289,139,150
+Hamilton,1,Proposition 1,,REP,Against,7,3,4
+Hamilton,2,Proposition 1,,REP,For,393,212,181
+Hamilton,2,Proposition 1,,REP,Against,20,4,16
+Hamilton,3,Proposition 1,,REP,For,205,55,150
+Hamilton,3,Proposition 1,,REP,Against,2,1,1
+Hamilton,4,Proposition 1,,REP,For,348,215,133
+Hamilton,4,Proposition 1,,REP,Against,5,4,1
+Hamilton,1,Proposition 2,,REP,For,267,131,136
+Hamilton,1,Proposition 2,,REP,Against,23,12,11
+Hamilton,2,Proposition 2,,REP,For,340,181,159
+Hamilton,2,Proposition 2,,REP,Against,65,32,33
+Hamilton,3,Proposition 2,,REP,For,180,49,131
+Hamilton,3,Proposition 2,,REP,Against,25,6,19
+Hamilton,4,Proposition 2,,REP,For,298,176,122
+Hamilton,4,Proposition 2,,REP,Against,58,41,17
+Hamilton,1,Proposition 3,,REP,For,256,131,125
+Hamilton,1,Proposition 3,,REP,Against,26,8,18
+Hamilton,2,Proposition 3,,REP,For,354,188,166
+Hamilton,2,Proposition 3,,REP,Against,45,21,24
+Hamilton,3,Proposition 3,,REP,For,171,48,123
+Hamilton,3,Proposition 3,,REP,Against,25,6,19
+Hamilton,4,Proposition 3,,REP,For,291,170,121
+Hamilton,4,Proposition 3,,REP,Against,57,42,15
+Hamilton,1,Proposition 4,,REP,For,284,135,149
+Hamilton,1,Proposition 4,,REP,Against,14,10,4
+Hamilton,2,Proposition 4,,REP,For,396,205,191
+Hamilton,2,Proposition 4,,REP,Against,21,10,11
+Hamilton,3,Proposition 4,,REP,For,204,57,147
+Hamilton,3,Proposition 4,,REP,Against,5,0,5
+Hamilton,4,Proposition 4,,REP,For,340,209,131
+Hamilton,4,Proposition 4,,REP,Against,22,12,10
+Hamilton,1,Proposition 5,,REP,For,296,144,152
+Hamilton,1,Proposition 5,,REP,Against,2,0,2
+Hamilton,2,Proposition 5,,REP,For,417,218,199
+Hamilton,2,Proposition 5,,REP,Against,4,1,3
+Hamilton,3,Proposition 5,,REP,For,207,56,151
+Hamilton,3,Proposition 5,,REP,Against,1,1,0
+Hamilton,4,Proposition 5,,REP,For,361,220,141
+Hamilton,4,Proposition 5,,REP,Against,0,0,0
+Hamilton,1,Proposition 6,,REP,For,285,137,148
+Hamilton,1,Proposition 6,,REP,Against,10,8,2
+Hamilton,2,Proposition 6,,REP,For,381,199,182
+Hamilton,2,Proposition 6,,REP,Against,39,17,22
+Hamilton,3,Proposition 6,,REP,For,200,57,143
+Hamilton,3,Proposition 6,,REP,Against,6,0,6
+Hamilton,4,Proposition 6,,REP,For,344,209,135
+Hamilton,4,Proposition 6,,REP,Against,18,12,6
+Hamilton,1,U.S. Senate,,DEM,David M. Alameel,11,5,6
+Hamilton,1,U.S. Senate,,DEM,Kesha Rogers,10,4,6
+Hamilton,1,U.S. Senate,,DEM,"Michael ""Fjet"" Fjetland",2,0,2
+Hamilton,1,U.S. Senate,,DEM,Harry Kim,4,1,3
+Hamilton,1,U.S. Senate,,DEM,Maxey Marie Scherr,2,1,1
+Hamilton,2,U.S. Senate,,DEM,David M. Alameel,16,10,6
+Hamilton,2,U.S. Senate,,DEM,Kesha Rogers,5,4,1
+Hamilton,2,U.S. Senate,,DEM,"Michael ""Fjet"" Fjetland",1,1,0
+Hamilton,2,U.S. Senate,,DEM,Harry Kim,1,1,0
+Hamilton,2,U.S. Senate,,DEM,Maxey Marie Scherr,3,2,1
+Hamilton,3,U.S. Senate,,DEM,David M. Alameel,20,3,17
+Hamilton,3,U.S. Senate,,DEM,Kesha Rogers,7,0,7
+Hamilton,3,U.S. Senate,,DEM,"Michael ""Fjet"" Fjetland",0,0,0
+Hamilton,3,U.S. Senate,,DEM,Harry Kim,2,0,2
+Hamilton,3,U.S. Senate,,DEM,Maxey Marie Scherr,5,1,4
+Hamilton,4,U.S. Senate,,DEM,David M. Alameel,24,13,11
+Hamilton,4,U.S. Senate,,DEM,Kesha Rogers,5,4,1
+Hamilton,4,U.S. Senate,,DEM,"Michael ""Fjet"" Fjetland",3,2,1
+Hamilton,4,U.S. Senate,,DEM,Harry Kim,1,1,0
+Hamilton,4,U.S. Senate,,DEM,Maxey Marie Scherr,11,5,6
+Hamilton,1,U.S. House,25,DEM,Stuart Gourd,16,7,9
+Hamilton,1,U.S. House,25,DEM,Marco Montoya,13,5,8
+Hamilton,2,U.S. House,25,DEM,Stuart Gourd,14,9,5
+Hamilton,2,U.S. House,25,DEM,Marco Montoya,10,7,3
+Hamilton,3,U.S. House,25,DEM,Stuart Gourd,20,3,17
+Hamilton,3,U.S. House,25,DEM,Marco Montoya,11,1,10
+Hamilton,4,U.S. House,25,DEM,Stuart Gourd,17,5,12
+Hamilton,4,U.S. House,25,DEM,Marco Montoya,23,17,6
+Hamilton,1,Governor,,DEM,"Reynaldo ""Ray"" Madrigal",8,3,5
+Hamilton,1,Governor,,DEM,Wendy R. Davis,34,11,23
+Hamilton,2,Governor,,DEM,"Reynaldo ""Ray"" Madrigal",2,1,1
+Hamilton,2,Governor,,DEM,Wendy R. Davis,31,19,12
+Hamilton,3,Governor,,DEM,"Reynaldo ""Ray"" Madrigal",2,1,1
+Hamilton,3,Governor,,DEM,Wendy R. Davis,33,3,30
+Hamilton,4,Governor,,DEM,"Reynaldo ""Ray"" Madrigal",5,3,2
+Hamilton,4,Governor,,DEM,Wendy R. Davis,50,28,22
+Hamilton,1,Lieutenant Governor,,DEM,Leticia Van de Putte,29,12,17
+Hamilton,2,Lieutenant Governor,,DEM,Leticia Van de Putte,26,17,9
+Hamilton,3,Lieutenant Governor,,DEM,Leticia Van de Putte,32,4,28
+Hamilton,4,Lieutenant Governor,,DEM,Leticia Van de Putte,34,21,13
+Hamilton,1,Attorney General,,DEM,Sam Houston,32,13,19
+Hamilton,2,Attorney General,,DEM,Sam Houston,28,19,9
+Hamilton,3,Attorney General,,DEM,Sam Houston,33,4,29
+Hamilton,4,Attorney General,,DEM,Sam Houston,37,22,15
+Hamilton,1,Comptroller,,DEM,Mike Collier,30,12,18
+Hamilton,2,Comptroller,,DEM,Mike Collier,28,19,9
+Hamilton,3,Comptroller,,DEM,Mike Collier,32,4,28
+Hamilton,4,Comptroller,,DEM,Mike Collier,37,22,15
+Hamilton,1,Land Commissioner,,DEM,John Cook,30,12,18
+Hamilton,2,Land Commissioner,,DEM,John Cook,27,18,9
+Hamilton,3,Land Commissioner,,DEM,John Cook,32,4,28
+Hamilton,4,Land Commissioner,,DEM,John Cook,37,22,15
+Hamilton,1,Commissioner of Agriculture,,DEM,"Richard ""Kinky"" Friedman",12,4,8
+Hamilton,1,Commissioner of Agriculture,,DEM,Jim Hogan,18,8,10
+Hamilton,1,Commissioner of Agriculture,,DEM,Hugh Asa Fitzsimons III,1,1,0
+Hamilton,2,Commissioner of Agriculture,,DEM,"Richard ""Kinky"" Friedman",16,8,8
+Hamilton,2,Commissioner of Agriculture,,DEM,Jim Hogan,10,9,1
+Hamilton,2,Commissioner of Agriculture,,DEM,Hugh Asa Fitzsimons III,1,1,0
+Hamilton,3,Commissioner of Agriculture,,DEM,"Richard ""Kinky"" Friedman",14,3,11
+Hamilton,3,Commissioner of Agriculture,,DEM,Jim Hogan,17,1,16
+Hamilton,3,Commissioner of Agriculture,,DEM,Hugh Asa Fitzsimons III,4,0,4
+Hamilton,4,Commissioner of Agriculture,,DEM,"Richard ""Kinky"" Friedman",20,11,9
+Hamilton,4,Commissioner of Agriculture,,DEM,Jim Hogan,21,13,8
+Hamilton,4,Commissioner of Agriculture,,DEM,Hugh Asa Fitzsimons III,7,3,4
+Hamilton,1,Railroad Commissioner,,DEM,Dale Henry,16,8,8
+Hamilton,1,Railroad Commissioner,,DEM,Steve Brown,14,4,10
+Hamilton,2,Railroad Commissioner,,DEM,Dale Henry,18,9,9
+Hamilton,2,Railroad Commissioner,,DEM,Steve Brown,8,8,0
+Hamilton,3,Railroad Commissioner,,DEM,Dale Henry,17,2,15
+Hamilton,3,Railroad Commissioner,,DEM,Steve Brown,16,2,14
+Hamilton,4,Railroad Commissioner,,DEM,Dale Henry,25,16,9
+Hamilton,4,Railroad Commissioner,,DEM,Steve Brown,16,8,8
+Hamilton,1,Supreme Court,Chief,DEM,William Moody,27,10,17
+Hamilton,2,Supreme Court,Chief,DEM,William Moody,26,18,8
+Hamilton,3,Supreme Court,Chief,DEM,William Moody,29,4,25
+Hamilton,4,Supreme Court,Chief,DEM,William Moody,35,21,14
+Hamilton,1,Supreme Court,Place 6,DEM,Lawrence Edward Meyers,29,11,18
+Hamilton,2,Supreme Court,Place 6,DEM,Lawrence Edward Meyers,26,18,8
+Hamilton,3,Supreme Court,Place 6,DEM,Lawrence Edward Meyers,30,4,26
+Hamilton,4,Supreme Court,Place 6,DEM,Lawrence Edward Meyers,34,21,13
+Hamilton,1,Supreme Court,Place 7,DEM,Gina Benavides,29,11,18
+Hamilton,2,Supreme Court,Place 7,DEM,Gina Benavides,26,18,8
+Hamilton,3,Supreme Court,Place 7,DEM,Gina Benavides,31,4,27
+Hamilton,4,Supreme Court,Place 7,DEM,Gina Benavides,34,21,13
+Hamilton,1,Court of Criminal Appeals,Place 3,DEM,John Granberg,29,11,18
+Hamilton,2,Court of Criminal Appeals,Place 3,DEM,John Granberg,26,19,7
+Hamilton,3,Court of Criminal Appeals,Place 3,DEM,John Granberg,29,4,25
+Hamilton,4,Court of Criminal Appeals,Place 3,DEM,John Granberg,36,21,15
+Hamilton,1,County Judge,,DEM,David Lengefeld,36,15,21
+Hamilton,2,County Judge,,DEM,David Lengefeld,32,20,12
+Hamilton,3,County Judge,,DEM,David Lengefeld,34,3,31
+Hamilton,4,County Judge,,DEM,David Lengefeld,56,33,23
+Hamilton,1,District Clerk,,DEM,Leoma Larance,37,14,23
+Hamilton,2,District Clerk,,DEM,Leoma Larance,31,20,11
+Hamilton,3,District Clerk,,DEM,Leoma Larance,32,4,28
+Hamilton,4,District Clerk,,DEM,Leoma Larance,52,31,21
+Hamilton,1,County Clerk,,DEM,Debbie Rudolph,36,14,22
+Hamilton,2,County Clerk,,DEM,Debbie Rudolph,34,21,13
+Hamilton,3,County Clerk,,DEM,Debbie Rudolph,35,4,31
+Hamilton,4,County Clerk,,DEM,Debbie Rudolph,55,33,22
+Hamilton,1,County Treasurer,,DEM,Debbie Broyles Eoff,33,12,21
+Hamilton,2,County Treasurer,,DEM,Debbie Broyles Eoff,29,18,11
+Hamilton,3,County Treasurer,,DEM,Debbie Broyles Eoff,35,4,31
+Hamilton,4,County Treasurer,,DEM,Debbie Broyles Eoff,52,30,22
+Hamilton,2,County Commissioner Pct.2,,DEM,Charlie Schumann,26,18,8
+Hamilton,1,Justice Of The Peace Precinct 1,,DEM,James Lively,37,15,22
+Hamilton,2,Justice Of The Peace Precinct 1,,DEM,James Lively,33,20,13
+Hamilton,4,Justice Of The Peace Precinct 1,,DEM,James Lively,53,31,22
+Hamilton,1,Proposition 1,,DEM,For,24,11,13
+Hamilton,1,Proposition 1,,DEM,Against,9,3,6
+Hamilton,2,Proposition 1,,DEM,For,25,15,10
+Hamilton,2,Proposition 1,,DEM,Against,6,4,2
+Hamilton,3,Proposition 1,,DEM,For,24,3,21
+Hamilton,3,Proposition 1,,DEM,Against,7,1,6
+Hamilton,4,Proposition 1,,DEM,For,47,26,21
+Hamilton,4,Proposition 1,,DEM,Against,5,4,1
+Hamilton,1,Proposition 2,,DEM,For,25,7,18
+Hamilton,1,Proposition 2,,DEM,Against,10,6,4
+Hamilton,2,Proposition 2,,DEM,For,26,18,8
+Hamilton,2,Proposition 2,,DEM,Against,9,3,6
+Hamilton,3,Proposition 2,,DEM,For,30,3,27
+Hamilton,3,Proposition 2,,DEM,Against,3,1,2
+Hamilton,4,Proposition 2,,DEM,For,49,28,21
+Hamilton,4,Proposition 2,,DEM,Against,11,6,5
+Hamilton,1,Proposition 3,,DEM,For,26,10,16
+Hamilton,1,Proposition 3,,DEM,Against,10,4,6
+Hamilton,2,Proposition 3,,DEM,For,25,17,8
+Hamilton,2,Proposition 3,,DEM,Against,8,3,5
+Hamilton,3,Proposition 3,,DEM,For,30,3,27
+Hamilton,3,Proposition 3,,DEM,Against,2,1,1
+Hamilton,4,Proposition 3,,DEM,For,51,29,22
+Hamilton,4,Proposition 3,,DEM,Against,9,5,4
+Hamilton,1,Proposition 4,,DEM,For,22,8,14
+Hamilton,1,Proposition 4,,DEM,Against,11,6,5
+Hamilton,2,Proposition 4,,DEM,For,28,18,10
+Hamilton,2,Proposition 4,,DEM,Against,7,3,4
+Hamilton,3,Proposition 4,,DEM,For,27,2,25
+Hamilton,3,Proposition 4,,DEM,Against,5,2,3
+Hamilton,4,Proposition 4,,DEM,For,53,31,22
+Hamilton,4,Proposition 4,,DEM,Against,7,3,4

@@ -1,11 +1,11 @@
 county,precinct,office,district,party,candidate,votes,absentee,early_voting,election_day
-Young,5,,,,Ballots Cast,443,23,370,50
-Young,5,,,,Registered Voters,2850,,,
-Young,5,,,Republican,Straight Party,292,18,245,29
-Young,5,,,Democratic,Straight Party,14,1,13,0
-Young,5,,,Libertarian,Straight Party,3,0,2,1
-Young,5,,,Green,Straight Party,0,0,0,0
-Young,5,,,,Straight Party,309,,,
+Young,5,Ballots Cast,,,,443,23,370,50
+Young,5,Registered Voters,,,,2850,,,
+Young,5,Straight Party,,Republican,,292,18,245,29
+Young,5,Straight Party,,Democratic,,14,1,13,0
+Young,5,Straight Party,,Libertarian,,3,0,2,1
+Young,5,Straight Party,,Green,,0,0,0,0
+Young,5,Straight Party,,,,309,,,
 Young,5,President,,Republican,Donald J. Trump,395,21,330,44
 Young,5,President,,Democratic,Hillary Clinton,30,2,25,3
 Young,5,President,,Libertarian,Gary Johnson,7,0,5,2
@@ -24,13 +24,13 @@ Young,5,Railroad Commissioner,,Green,Martina Salinas,2,0,1,1
 Young,5,Railroad Commissioner,,,,435,,,
 Young,5,State Representative,68,Republican,Drew Springer,405,21,340,44
 Young,5,State Representative,68,,,405,,,
-Young,6,,,,Ballots Cast,157,13,107,37
-Young,6,,,,Registered Voters,216,,,
-Young,6,,,Republican,Straight Party,91,4,62,25
-Young,6,,,Democratic,Straight Party,4,0,3,1
-Young,6,,,Libertarian,Straight Party,1,0,1,0
-Young,6,,,Green,Straight Party,0,0,0,0
-Young,6,,,,Straight Party,96,,,
+Young,6,Ballots Cast,,,,157,13,107,37
+Young,6,Registered Voters,,,,216,,,
+Young,6,Straight Party,,Republican,,91,4,62,25
+Young,6,Straight Party,,Democratic,,4,0,3,1
+Young,6,Straight Party,,Libertarian,,1,0,1,0
+Young,6,Straight Party,,Green,,0,0,0,0
+Young,6,Straight Party,,,,96,,,
 Young,6,President,,Republican,Donald J. Trump,135,9,94,32
 Young,6,President,,Democratic,Hillary Clinton,11,2,7,2
 Young,6,President,,Libertarian,Gary Johnson,6,2,4,0
@@ -47,13 +47,13 @@ Young,6,Railroad Commissioner,,Green,Martina Salinas,1,0,1,0
 Young,6,Railroad Commissioner,,,,154,,,
 Young,6,State Representative,68,Republican,Drew Springer,146,13,99,34
 Young,6,State Representative,68,,,146,,,
-Young,7,,,,Ballots Cast,117,7,77,33
-Young,7,,,,Registered Voters,154,,,
-Young,7,,,Republican,Straight Party,67,1,46,20
-Young,7,,,Democratic,Straight Party,6,2,4,0
-Young,7,,,Libertarian,Straight Party,0,0,0,0
-Young,7,,,Green,Straight Party,0,0,0,0
-Young,7,,,,Straight Party,73,,,
+Young,7,Ballots Cast,,,,117,7,77,33
+Young,7,Registered Voters,,,,154,,,
+Young,7,Straight Party,,Republican,,67,1,46,20
+Young,7,Straight Party,,Democratic,,6,2,4,0
+Young,7,Straight Party,,Libertarian,,0,0,0,0
+Young,7,Straight Party,,Green,,0,0,0,0
+Young,7,Straight Party,,,,73,,,
 Young,7,President,,Republican,Donald J. Trump,101,3,67,31
 Young,7,President,,Democratic,Hillary Clinton,11,3,6,2
 Young,7,President,,Libertarian,Gary Johnson,3,0,3,0
@@ -70,13 +70,13 @@ Young,7,Railroad Commissioner,,Green,Martina Salinas,2,0,0,2
 Young,7,Railroad Commissioner,,,,113,,,
 Young,7,State Representative,68,Republican,Drew Springer,102,3,69,30
 Young,7,State Representative,68,,,102,,,
-Young,10,,,,Ballots Cast,274,24,92,158
-Young,10,,,,Registered Voters,444,,,
-Young,10,,,Republican,Straight Party,175,15,58,102
-Young,10,,,Democratic,Straight Party,16,1,8,7
-Young,10,,,Libertarian,Straight Party,3,0,0,3
-Young,10,,,Green,Straight Party,1,0,0,1
-Young,10,,,,Straight Party,195,,,
+Young,10,Ballots Cast,,,,274,24,92,158
+Young,10,Registered Voters,,,,444,,,
+Young,10,Straight Party,,Republican,,175,15,58,102
+Young,10,Straight Party,,Democratic,,16,1,8,7
+Young,10,Straight Party,,Libertarian,,3,0,0,3
+Young,10,Straight Party,,Green,,1,0,0,1
+Young,10,Straight Party,,,,195,,,
 Young,10,President,,Republican,Donald J. Trump,235,21,76,138
 Young,10,President,,Democratic,Hillary Clinton,27,1,11,15
 Young,10,President,,Libertarian,Gary Johnson,7,0,4,3
@@ -93,13 +93,13 @@ Young,10,Railroad Commissioner,,Green,Martina Salinas,3,0,1,2
 Young,10,Railroad Commissioner,,,,268,,,
 Young,10,State Representative,68,Republican,Drew Springer,238,23,78,137
 Young,10,State Representative,68,,,238,,,
-Young,16,,,,Ballots Cast,176,3,87,86
-Young,16,,,,Registered Voters,259,,,
-Young,16,,,Republican,Straight Party,132,2,61,69
-Young,16,,,Democratic,Straight Party,2,0,2,0
-Young,16,,,Libertarian,Straight Party,1,0,1,0
-Young,16,,,Green,Straight Party,0,0,0,0
-Young,16,,,,Straight Party,135,,,
+Young,16,Ballots Cast,,,,176,3,87,86
+Young,16,Registered Voters,,,,259,,,
+Young,16,Straight Party,,Republican,,132,2,61,69
+Young,16,Straight Party,,Democratic,,2,0,2,0
+Young,16,Straight Party,,Libertarian,,1,0,1,0
+Young,16,Straight Party,,Green,,0,0,0,0
+Young,16,Straight Party,,,,135,,,
 Young,16,President,,Republican,Donald J. Trump,170,2,83,85
 Young,16,President,,Democratic,Hillary Clinton,3,0,3,0
 Young,16,President,,Libertarian,Gary Johnson,2,1,1,0
@@ -116,13 +116,13 @@ Young,16,Railroad Commissioner,,Green,Martina Salinas,1,0,1,0
 Young,16,Railroad Commissioner,,,,168,,,
 Young,16,State Representative,68,Republican,Drew Springer,164,3,77,84
 Young,16,State Representative,68,,,164,,,
-Young,20,,,,Ballots Cast,153,7,95,51
-Young,20,,,,Registered Voters,239,,,
-Young,20,,,Republican,Straight Party,102,1,64,37
-Young,20,,,Democratic,Straight Party,10,3,3,4
-Young,20,,,Libertarian,Straight Party,0,0,0,0
-Young,20,,,Green,Straight Party,0,0,0,0
-Young,20,,,,Straight Party,112,,,
+Young,20,Ballots Cast,,,,153,7,95,51
+Young,20,Registered Voters,,,,239,,,
+Young,20,Straight Party,,Republican,,102,1,64,37
+Young,20,Straight Party,,Democratic,,10,3,3,4
+Young,20,Straight Party,,Libertarian,,0,0,0,0
+Young,20,Straight Party,,Green,,0,0,0,0
+Young,20,Straight Party,,,,112,,,
 Young,20,President,,Republican,Donald J. Trump,133,3,84,46
 Young,20,President,,Democratic,Hillary Clinton,14,4,6,4
 Young,20,President,,Libertarian,Gary Johnson,2,0,2,0
@@ -139,13 +139,13 @@ Young,20,Railroad Commissioner,,Green,Martina Salinas,1,1,0,0
 Young,20,Railroad Commissioner,,,,142,,,
 Young,20,State Representative,68,Republican,Drew Springer,133,3,86,44
 Young,20,State Representative,68,,,133,,,
-Young,22,,,,Ballots Cast,1389,122,1062,205
-Young,22,,,,Registered Voters,3266,,,
-Young,22,,,Republican,Straight Party,850,82,651,117
-Young,22,,,Democratic,Straight Party,60,11,42,7
-Young,22,,,Libertarian,Straight Party,4,0,4,0
-Young,22,,,Green,Straight Party,4,0,3,1
-Young,22,,,,Straight Party,918,,,
+Young,22,Ballots Cast,,,,1389,122,1062,205
+Young,22,Registered Voters,,,,3266,,,
+Young,22,Straight Party,,Republican,,850,82,651,117
+Young,22,Straight Party,,Democratic,,60,11,42,7
+Young,22,Straight Party,,Libertarian,,4,0,4,0
+Young,22,Straight Party,,Green,,4,0,3,1
+Young,22,Straight Party,,,,918,,,
 Young,22,President,,Republican,Donald J. Trump,1234,99,952,183
 Young,22,President,,Democratic,Hillary Clinton,109,18,76,15
 Young,22,President,,Libertarian,Gary Johnson,21,3,13,5
@@ -163,13 +163,13 @@ Young,22,Railroad Commissioner,,Green,Martina Salinas,11,0,9,2
 Young,22,Railroad Commissioner,,,,1351,,,
 Young,22,State Representative,68,Republican,Drew Springer,1255,106,963,186
 Young,22,State Representative,68,,,1255,,,
-Young,23,,,,Ballots Cast,1323,127,857,339
-Young,23,,,,Registered Voters,2200,,,
-Young,23,,,Republican,Straight Party,763,68,489,206
-Young,23,,,Democratic,Straight Party,113,20,73,20
-Young,23,,,Libertarian,Straight Party,8,1,4,3
-Young,23,,,Green,Straight Party,7,1,3,3
-Young,23,,,,Straight Party,891,,,
+Young,23,Ballots Cast,,,,1323,127,857,339
+Young,23,Registered Voters,,,,2200,,,
+Young,23,Straight Party,,Republican,,763,68,489,206
+Young,23,Straight Party,,Democratic,,113,20,73,20
+Young,23,Straight Party,,Libertarian,,8,1,4,3
+Young,23,Straight Party,,Green,,7,1,3,3
+Young,23,Straight Party,,,,891,,,
 Young,23,President,,Republican,Donald J. Trump,1075,87,703,285
 Young,23,President,,Democratic,Hillary Clinton,182,32,116,34
 Young,23,President,,Libertarian,Gary Johnson,29,5,13,11
@@ -187,13 +187,13 @@ Young,23,Railroad Commissioner,,Green,Martina Salinas,13,2,6,5
 Young,23,Railroad Commissioner,,,,1266,,,
 Young,23,State Representative,68,Republican,Drew Springer,1099,90,715,294
 Young,23,State Representative,68,,,1099,,,
-Young,24,,,,Ballots Cast,249,23,192,34
-Young,24,,,,Registered Voters,1940,,,
-Young,24,,,Republican,Straight Party,153,15,116,22
-Young,24,,,Democratic,Straight Party,18,1,14,3
-Young,24,,,Libertarian,Straight Party,0,0,0,0
-Young,24,,,Green,Straight Party,0,0,0,0
-Young,24,,,,Straight Party,171,,,
+Young,24,Ballots Cast,,,,249,23,192,34
+Young,24,Registered Voters,,,,1940,,,
+Young,24,Straight Party,,Republican,,153,15,116,22
+Young,24,Straight Party,,Democratic,,18,1,14,3
+Young,24,Straight Party,,Libertarian,,0,0,0,0
+Young,24,Straight Party,,Green,,0,0,0,0
+Young,24,Straight Party,,,,171,,,
 Young,24,President,,Republican,Donald J. Trump,215,18,167,30
 Young,24,President,,Democratic,Hillary Clinton,28,3,21,4
 Young,24,President,,Libertarian,Gary Johnson,3,1,2,0
@@ -210,13 +210,13 @@ Young,24,Railroad Commissioner,,Green,Martina Salinas,3,1,1,1
 Young,24,Railroad Commissioner,,,,243,,,
 Young,24,State Representative,68,Republican,Drew Springer,217,18,170,29
 Young,24,State Representative,68,,,217,,,
-Young,22 c,,,,Ballots Cast,986,98,760,128
-Young,22 c,,,,Registered Voters,1590,,,
-Young,22 c,,,Republican,Straight Party,546,52,429,65
-Young,22 c,,,Democratic,Straight Party,53,7,39,7
-Young,22 c,,,Libertarian,Straight Party,8,0,5,3
-Young,22 c,,,Green,Straight Party,0,0,0,0
-Young,22 c,,,,Straight Party,607,,,
+Young,22 c,Ballots Cast,,,,986,98,760,128
+Young,22 c,Registered Voters,,,,1590,,,
+Young,22 c,Straight Party,,Republican,,546,52,429,65
+Young,22 c,Straight Party,,Democratic,,53,7,39,7
+Young,22 c,Straight Party,,Libertarian,,8,0,5,3
+Young,22 c,Straight Party,,Green,,0,0,0,0
+Young,22 c,Straight Party,,,,607,,,
 Young,22 c,President,,Republican,Donald J. Trump,829,78,650,101
 Young,22 c,President,,Democratic,Hillary Clinton,104,18,69,17
 Young,22 c,President,,Libertarian,Gary Johnson,24,1,15,8
@@ -235,13 +235,13 @@ Young,22 c,Railroad Commissioner,,Green,Martina Salinas,7,0,5,2
 Young,22 c,Railroad Commissioner,,,,946,,,
 Young,22 c,State Representative,68,Republican,Drew Springer,859,81,671,107
 Young,22 c,State Representative,68,,,859,,,
-Young,24 c,,,,Ballots Cast,949,59,710,180
-Young,24 c,,,,Registered Voters,1899,,,
-Young,24 c,,,Republican,Straight Party,520,23,411,86
-Young,24 c,,,Democratic,Straight Party,102,16,66,20
-Young,24 c,,,Libertarian,Straight Party,9,0,6,3
-Young,24 c,,,Green,Straight Party,3,0,2,1
-Young,24 c,,,,Straight Party,634,,,
+Young,24 c,Ballots Cast,,,,949,59,710,180
+Young,24 c,Registered Voters,,,,1899,,,
+Young,24 c,Straight Party,,Republican,,520,23,411,86
+Young,24 c,Straight Party,,Democratic,,102,16,66,20
+Young,24 c,Straight Party,,Libertarian,,9,0,6,3
+Young,24 c,Straight Party,,Green,,3,0,2,1
+Young,24 c,Straight Party,,,,634,,,
 Young,24 c,President,,Republican,Donald J. Trump,735,39,563,133
 Young,24 c,President,,Democratic,Hillary Clinton,145,19,95,31
 Young,24 c,President,,Libertarian,Gary Johnson,34,1,26,7
@@ -259,13 +259,13 @@ Young,24 c,Railroad Commissioner,,Green,Martina Salinas,12,1,8,3
 Young,24 c,Railroad Commissioner,,,,901,,,
 Young,24 c,State Representative,68,Republican,Drew Springer,780,42,599,139
 Young,24 c,State Representative,68,,,780,,,
-Young,5 c,,,,Ballots Cast,1584,155,1192,237
-Young,5 c,,,,Registered Voters,2692,,,
-Young,5 c,,,Republican,Straight Party,872,80,673,119
-Young,5 c,,,Democratic,Straight Party,112,15,68,29
-Young,5 c,,,Libertarian,Straight Party,12,1,8,3
-Young,5 c,,,Green,Straight Party,3,1,2,0
-Young,5 c,,,,Straight Party,999,,,
+Young,5 c,Ballots Cast,,,,1584,155,1192,237
+Young,5 c,Registered Voters,,,,2692,,,
+Young,5 c,Straight Party,,Republican,,872,80,673,119
+Young,5 c,Straight Party,,Democratic,,112,15,68,29
+Young,5 c,Straight Party,,Libertarian,,12,1,8,3
+Young,5 c,Straight Party,,Green,,3,1,2,0
+Young,5 c,Straight Party,,,,999,,,
 Young,5 c,President,,Republican,Donald J. Trump,1344,164,991,189
 Young,5 c,President,,Democratic,Hillary Clinton,212,37,138,37
 Young,5 c,President,,Libertarian,Gary Johnson,42,5,28,9
@@ -282,13 +282,13 @@ Young,5 c,Railroad Commissioner,,Green,Martina Salinas,18,1,13,4
 Young,5 c,Railroad Commissioner,,,,1588,,,
 Young,5 c,State Representative,68,Republican,Drew Springer,1420,161,1059,200
 Young,5 c,State Representative,68,,,1420,,,
-Young,Totals,,,,Ballots Cast,7800,661,5601,1538
-Young,Totals,,,,Registered Voters,17749,,,
-Young,Totals,,,Republican,Straight Party,4563,361,3305,897
-Young,Totals,,,Democratic,Straight Party,510,77,335,98
-Young,Totals,,,Libertarian,Straight Party,49,2,31,16
-Young,Totals,,,Green,Straight Party,18,2,10,6
-Young,Totals,,,,Straight Party,5140,,,
+Young,Totals,Ballots Cast,,,,7800,661,5601,1538
+Young,Totals,Registered Voters,,,,17749,,,
+Young,Totals,Straight Party,,Republican,,4563,361,3305,897
+Young,Totals,Straight Party,,Democratic,,510,77,335,98
+Young,Totals,Straight Party,,Libertarian,,49,2,31,16
+Young,Totals,Straight Party,,Green,,18,2,10,6
+Young,Totals,Straight Party,,,,5140,,,
 Young,Totals,President,,Republican,Donald J. Trump,6601,544,4760,1297
 Young,Totals,President,,Democratic,Hillary Clinton,876,139,573,164
 Young,Totals,President,,Libertarian,Gary Johnson,180,19,116,45

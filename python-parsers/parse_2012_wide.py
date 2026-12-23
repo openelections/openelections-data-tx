@@ -607,6 +607,7 @@ HANDLERS = {
 
     "mcmullen": ("candidate_rows", {"race_col": 0, "cand_col": 0,
                                     "merge": "additive",
+                                    "split_phases": True,
                                     "label_row_before_re": r"TOTAL REG",
                                     "exclude_label_re": r"^(TOTAL|EARLY VOTE|VOTER|TOTAL REG)"}),
     "panola": ("candidate_rows", {"race_col": 0, "cand_col": 3, "label_col": 5,
@@ -641,11 +642,21 @@ def merge_records(county, recs):
             else:
                 out.append(rs[0])
         return out
+    split = HANDLERS[slug][1].get("split_phases")
+    if split:
+        # one file per phase, each spelling the precinct labels its own way
+        # ('2AB  4AB', '2AB,4AB', 'Pct 3          Total')
+        for r in recs:
+            p = re.sub(r"[\s,]+", " ", str(r["precinct"])).strip()
+            r["precinct"] = re.sub(r"\s+TOTAL$", "", p, flags=re.I)
     # additive: sum the phase values per (office, candidate, precinct)
     sums = defaultdict(lambda: [0, None, False])
+    phases = defaultdict(lambda: {"early_voting": 0, "election_day": 0})
     for r in recs:
         k = (r["office"], r["district"], r["candidate"], r["precinct"])
         sums[k][0] += r["votes"]
+        phases[k]["early_voting" if r.get("phase") == "early"
+                  else "election_day"] += r["votes"]
         if r.get("party"):
             sums[k][1] = r["party"]
         elif sums[k][1] is None and r.get("party2"):
@@ -653,7 +664,8 @@ def merge_records(county, recs):
         if r.get("_repaired"):
             sums[k][2] = True
     return [{"office": o, "district": d, "candidate": c, "precinct": p, "votes": v,
-             "phase": "", "party": pa, "_repaired": rep}
+             "phase": "", "party": pa, "_repaired": rep,
+             **(phases[(o, d, c, p)] if split else {})}
             for (o, d, c, p), (v, pa, rep) in sums.items()]
 
 
@@ -966,6 +978,47 @@ def repair_offices(recs, county):
     return n
 
 
+# mcmullen: the early and election-day files word these contests or names
+# differently; keyed by the letters of the candidate name
+MCMULLEN_FIXES = {
+    "RICHARDSEIDEL": {"office": "County Commissioner Pct 3", "district": ""},
+    "SCOTTYMCCLAUGHERTY": {"office": "County Commissioner Pct 3"},
+    "TIMTEAL": {"office": "County Commissioner Pct 1"},
+    "HILARIOLARRYGARCIA": {"office": "County Commissioner Pct 1",
+                           "candidate": 'HILARIO "LARRY" GARCIA'},
+    "EMMETTBUBBASHELTON": {"candidate": 'EMMETT "BUBBA" SHELTON'},
+    "ANGELBOSTWICK": {"office": "Tax Assessor-Collector"},
+    "RICHARDAWARREN": {"office": "Republican Party Chair",
+                       "candidate": "RICHARD A. WARREN"},
+    "ELIZABETHURRAYKOLB": {"office": "Railroad Commissioner Unexpired Term",
+                           "candidate": "Elizabeth Murray-Kolb"},
+    "ELIZABETHMURRAYKOLB": {"candidate": "Elizabeth Murray-Kolb"},
+    "LELAPETTENGER": {"candidate": "Lela Pittenger"},
+    "JOECOTTEN": {"candidate": "Joe Cotton"},
+}
+
+
+def merge_mcmullen(rows):
+    """One row per precinct and candidate, early + election day."""
+    out = {}
+    for r in rows:
+        name = re.sub(r"[^A-Z]", "", r["candidate"].upper())
+        r.update(MCMULLEN_FIXES.get(name, {}))
+        r["office"] = r["office"].rstrip(":")
+        if name == "TOTALREGISTEREDVOTERS":
+            continue  # not votes; the combined 2AB 4AB cell holds two counts
+        if name == "VOTERTURNOUT":
+            r.update(office="Ballots Cast", candidate="")
+        k = tuple(r[f] for f in ("precinct", "office", "district", "party",
+                                 "candidate"))
+        if k in out:
+            for f in ("votes", "early_voting", "election_day"):
+                out[k][f] += r[f]
+        else:
+            out[k] = r
+    return list(out.values())
+
+
 def run_county(county, out, sources):
     cfg, kind = {}, None
     if county.lower().replace(" ", "_") in HANDLERS:
@@ -1052,7 +1105,15 @@ def run_county(county, out, sources):
         rows.append({"county": county, "precinct": r["precinct"], "office": office,
                      "district": district, "party": r["party"],
                      "candidate": r["candidate"], "votes": r["votes"]})
-    write_county_csv(out, county, rows, FIELDNAMES)
+        for k in ("early_voting", "election_day"):
+            if k in r:
+                rows[-1][k] = r[k]
+    if cfg.get("split_phases"):
+        rows = merge_mcmullen(rows)
+    fields = list(FIELDNAMES)
+    if any("early_voting" in r for r in rows):
+        fields += [f for f in ("early_voting", "election_day") if f not in fields]
+    write_county_csv(out, county, rows, fields)
     print(f"wrote {out}: {len(rows)} rows")
     return len(rows)
 

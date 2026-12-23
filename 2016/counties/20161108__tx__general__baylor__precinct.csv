@@ -1,29 +1,29 @@
 county,precinct,office,district,party,candidate,election_day,early_voting,votes
-Baylor,1,,,,Ballots Cast,144,,144
-Baylor,2,,,,Ballots Cast,141,,141
-Baylor,3,,,,Ballots Cast,111,,111
-Baylor,4,,,,Ballots Cast,136,,136
-Baylor,Total,,,,Ballots Cast,532,981,1513
-Baylor,1,,,Republican,Straight Party,45,,45
-Baylor,2,,,Republican,Straight Party,51,,51
-Baylor,3,,,Republican,Straight Party,38,,38
-Baylor,4,,,Republican,Straight Party,47,,47
-Baylor,Total,,,Republican,Straight Party,181,419,600
-Baylor,1,,,Democratic,Straight Party,8,,8
-Baylor,2,,,Democratic,Straight Party,15,,15
-Baylor,3,,,Democratic,Straight Party,18,,18
-Baylor,4,,,Democratic,Straight Party,9,,9
-Baylor,Total,,,Democratic,Straight Party,50,64,114
-Baylor,1,,,Libertarian,Straight Party,1,,1
-Baylor,2,,,Libertarian,Straight Party,1,,1
-Baylor,3,,,Libertarian,Straight Party,0,,0
-Baylor,4,,,Libertarian,Straight Party,3,,3
-Baylor,Total,,,Libertarian,Straight Party,5,0,5
-Baylor,1,,,Green,Straight Party,0,,0
-Baylor,2,,,Green,Straight Party,0,,0
-Baylor,3,,,Green,Straight Party,1,,1
-Baylor,4,,,Green,Straight Party,0,,0
-Baylor,Total,,,Green,Straight Party,1,1,2
+Baylor,1,Ballots Cast,,,,144,,144
+Baylor,2,Ballots Cast,,,,141,,141
+Baylor,3,Ballots Cast,,,,111,,111
+Baylor,4,Ballots Cast,,,,136,,136
+Baylor,Total,Ballots Cast,,,,532,981,1513
+Baylor,1,Straight Party,,Republican,,45,,45
+Baylor,2,Straight Party,,Republican,,51,,51
+Baylor,3,Straight Party,,Republican,,38,,38
+Baylor,4,Straight Party,,Republican,,47,,47
+Baylor,Total,Straight Party,,Republican,,181,419,600
+Baylor,1,Straight Party,,Democratic,,8,,8
+Baylor,2,Straight Party,,Democratic,,15,,15
+Baylor,3,Straight Party,,Democratic,,18,,18
+Baylor,4,Straight Party,,Democratic,,9,,9
+Baylor,Total,Straight Party,,Democratic,,50,64,114
+Baylor,1,Straight Party,,Libertarian,,1,,1
+Baylor,2,Straight Party,,Libertarian,,1,,1
+Baylor,3,Straight Party,,Libertarian,,0,,0
+Baylor,4,Straight Party,,Libertarian,,3,,3
+Baylor,Total,Straight Party,,Libertarian,,5,0,5
+Baylor,1,Straight Party,,Green,,0,,0
+Baylor,2,Straight Party,,Green,,0,,0
+Baylor,3,Straight Party,,Green,,1,,1
+Baylor,4,Straight Party,,Green,,0,,0
+Baylor,Total,Straight Party,,Green,,1,1,2
 Baylor,1,President,,Republican,Donald J. Trump,123,,123
 Baylor,2,President,,Republican,Donald J. Trump,106,,106
 Baylor,3,President,,Republican,Donald J. Trump,87,,87

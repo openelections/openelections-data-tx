@@ -1,40 +1,40 @@
 county,precinct,office,district,party,candidate,early_voting,election_day,votes
-Duval,1,,,,Ballots Cast,634,340,974
-Duval,1,,,,Ballots Cast,406,213,619
-Duval,1,,,,Over Votes,0,0,0
-Duval,1,,,,Under Votes,228,127,355
-Duval,2,,,,Ballots Cast,578,221,799
-Duval,2,,,,Ballots Cast,337,138,475
-Duval,2,,,,Over Votes,0,0,0
-Duval,2,,,,Under Votes,241,83,324
-Duval,3,,,,Ballots Cast,170,115,285
-Duval,3,,,,Ballots Cast,84,62,146
-Duval,3,,,,Over Votes,0,0,0
-Duval,3,,,,Under Votes,86,53,139
-Duval,4,,,,Ballots Cast,65,35,100
-Duval,4,,,,Ballots Cast,37,17,54
-Duval,4,,,,Over Votes,0,0,0
-Duval,4,,,,Under Votes,28,18,46
-Duval,5,,,,Ballots Cast,139,68,207
-Duval,5,,,,Ballots Cast,87,42,129
-Duval,5,,,,Over Votes,0,0,0
-Duval,5,,,,Under Votes,52,26,78
-Duval,6,,,,Ballots Cast,59,33,92
-Duval,6,,,,Ballots Cast,30,18,48
-Duval,6,,,,Over Votes,0,0,0
-Duval,6,,,,Under Votes,29,15,44
-Duval,7,,,,Ballots Cast,55,21,76
-Duval,7,,,,Ballots Cast,23,10,33
-Duval,7,,,,Over Votes,0,0,0
-Duval,7,,,,Under Votes,32,11,43
-Duval,8,,,,Ballots Cast,845,317,1162
-Duval,8,,,,Ballots Cast,462,183,645
-Duval,8,,,,Over Votes,0,0,0
-Duval,8,,,,Under Votes,383,134,517
-Duval,9,,,,Ballots Cast,381,231,612
-Duval,9,,,,Ballots Cast,243,143,386
-Duval,9,,,,Over Votes,1,0,1
-Duval,9,,,,Under Votes,137,88,225
+Duval,1,Ballots Cast,,,,634,340,974
+Duval,1,Straight Party,,,Ballots Cast,406,213,619
+Duval,1,Straight Party,,,Over Votes,0,0,0
+Duval,1,Straight Party,,,Under Votes,228,127,355
+Duval,2,Ballots Cast,,,,578,221,799
+Duval,2,Straight Party,,,Ballots Cast,337,138,475
+Duval,2,Straight Party,,,Over Votes,0,0,0
+Duval,2,Straight Party,,,Under Votes,241,83,324
+Duval,3,Ballots Cast,,,,170,115,285
+Duval,3,Straight Party,,,Ballots Cast,84,62,146
+Duval,3,Straight Party,,,Over Votes,0,0,0
+Duval,3,Straight Party,,,Under Votes,86,53,139
+Duval,4,Ballots Cast,,,,65,35,100
+Duval,4,Straight Party,,,Ballots Cast,37,17,54
+Duval,4,Straight Party,,,Over Votes,0,0,0
+Duval,4,Straight Party,,,Under Votes,28,18,46
+Duval,5,Ballots Cast,,,,139,68,207
+Duval,5,Straight Party,,,Ballots Cast,87,42,129
+Duval,5,Straight Party,,,Over Votes,0,0,0
+Duval,5,Straight Party,,,Under Votes,52,26,78
+Duval,6,Ballots Cast,,,,59,33,92
+Duval,6,Straight Party,,,Ballots Cast,30,18,48
+Duval,6,Straight Party,,,Over Votes,0,0,0
+Duval,6,Straight Party,,,Under Votes,29,15,44
+Duval,7,Ballots Cast,,,,55,21,76
+Duval,7,Straight Party,,,Ballots Cast,23,10,33
+Duval,7,Straight Party,,,Over Votes,0,0,0
+Duval,7,Straight Party,,,Under Votes,32,11,43
+Duval,8,Ballots Cast,,,,845,317,1162
+Duval,8,Straight Party,,,Ballots Cast,462,183,645
+Duval,8,Straight Party,,,Over Votes,0,0,0
+Duval,8,Straight Party,,,Under Votes,383,134,517
+Duval,9,Ballots Cast,,,,381,231,612
+Duval,9,Straight Party,,,Ballots Cast,243,143,386
+Duval,9,Straight Party,,,Over Votes,1,0,1
+Duval,9,Straight Party,,,Under Votes,137,88,225
 Duval,1,U.S. Senate,,REP,Ted Cruz,149,79,228
 Duval,1,U.S. Senate,,DEM,Beto O'Rourke,466,237,703
 Duval,1,U.S. Senate,,LIB,Neal M. Dikeman,2,1,3

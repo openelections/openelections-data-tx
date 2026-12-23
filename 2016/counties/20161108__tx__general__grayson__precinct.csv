@@ -35,7 +35,7 @@ Grayson,0033 PRECINCT 406,Registered,,,,2557
 Grayson,0034 PRECINCT 407,Registered,,,,261
 Grayson,0035 PRECINCT 408,Registered,,,,1277
 Grayson,0036 PRECINCT 409,Registered,,,,4269
-Grayson,,Registered,,,,78723
+Grayson,Total,Registered,,,,78723
 Grayson,0001 PRECINCT 101,Ballots Cast,,,,1930
 Grayson,0002 PRECINCT 102,Ballots Cast,,,,1285
 Grayson,0003 PRECINCT 103,Ballots Cast,,,,336
@@ -72,7 +72,7 @@ Grayson,0033 PRECINCT 406,Ballots Cast,,,,1654
 Grayson,0034 PRECINCT 407,Ballots Cast,,,,97
 Grayson,0035 PRECINCT 408,Ballots Cast,,,,807
 Grayson,0036 PRECINCT 409,Ballots Cast,,,,2819
-Grayson,,Ballots Cast,,,,47819
+Grayson,Total,Ballots Cast,,,,47819
 Grayson,0001 PRECINCT 101,President,,Rep,Donald Trump,1110
 Grayson,0002 PRECINCT 102,President,,Rep,Donald Trump,427
 Grayson,0003 PRECINCT 103,President,,Rep,Donald Trump,279
@@ -109,7 +109,7 @@ Grayson,0033 PRECINCT 406,President,,Rep,Donald Trump,1373
 Grayson,0034 PRECINCT 407,President,,Rep,Donald Trump,56
 Grayson,0035 PRECINCT 408,President,,Rep,Donald Trump,598
 Grayson,0036 PRECINCT 409,President,,Rep,Donald Trump,2003
-Grayson,,President,,Rep,Donald Trump,35325
+Grayson,Total,President,,Rep,Donald Trump,35325
 Grayson,0001 PRECINCT 101,President,,Dem,Hillary Clinton,702
 Grayson,0002 PRECINCT 102,President,,Dem,Hillary Clinton,770
 Grayson,0003 PRECINCT 103,President,,Dem,Hillary Clinton,45
@@ -146,7 +146,7 @@ Grayson,0033 PRECINCT 406,President,,Dem,Hillary Clinton,225
 Grayson,0034 PRECINCT 407,President,,Dem,Hillary Clinton,33
 Grayson,0035 PRECINCT 408,President,,Dem,Hillary Clinton,162
 Grayson,0036 PRECINCT 409,President,,Dem,Hillary Clinton,671
-Grayson,,President,,Dem,Hillary Clinton,10301
+Grayson,Total,President,,Dem,Hillary Clinton,10301
 Grayson,0001 PRECINCT 101,President,,Lbt,Gary Johnson,64
 Grayson,0002 PRECINCT 102,President,,Lbt,Gary Johnson,50
 Grayson,0003 PRECINCT 103,President,,Lbt,Gary Johnson,6
@@ -183,7 +183,7 @@ Grayson,0033 PRECINCT 406,President,,Lbt,Gary Johnson,33
 Grayson,0034 PRECINCT 407,President,,Lbt,Gary Johnson,2
 Grayson,0035 PRECINCT 408,President,,Lbt,Gary Johnson,27
 Grayson,0036 PRECINCT 409,President,,Lbt,Gary Johnson,80
-Grayson,,President,,Lbt,Gary Johnson,1258
+Grayson,Total,President,,Lbt,Gary Johnson,1258
 Grayson,0001 PRECINCT 101,President,,Grn,Jill Stein,19
 Grayson,0002 PRECINCT 102,President,,Grn,Jill Stein,20
 Grayson,0003 PRECINCT 103,President,,Grn,Jill Stein,1
@@ -220,7 +220,7 @@ Grayson,0033 PRECINCT 406,President,,Grn,Jill Stein,3
 Grayson,0034 PRECINCT 407,President,,Grn,Jill Stein,6
 Grayson,0035 PRECINCT 408,President,,Grn,Jill Stein,4
 Grayson,0036 PRECINCT 409,President,,Grn,Jill Stein,11
-Grayson,,President,,Grn,Jill Stein,264
+Grayson,Total,President,,Grn,Jill Stein,264
 Grayson,0001 PRECINCT 101,President,,,Write-ins,27
 Grayson,0002 PRECINCT 102,President,,,Write-ins,11
 Grayson,0003 PRECINCT 103,President,,,Write-ins,3
@@ -257,7 +257,7 @@ Grayson,0033 PRECINCT 406,President,,,Write-ins,16
 Grayson,0034 PRECINCT 407,President,,,Write-ins,0
 Grayson,0035 PRECINCT 408,President,,,Write-ins,13
 Grayson,0036 PRECINCT 409,President,,,Write-ins,32
-Grayson,,President,,,Write-ins,467
+Grayson,Total,President,,,Write-ins,467
 Grayson,0001 PRECINCT 101,U.S. House,4,Rep,John Ratcliffe,1233
 Grayson,0002 PRECINCT 102,U.S. House,4,Rep,John Ratcliffe,542
 Grayson,0003 PRECINCT 103,U.S. House,4,Rep,John Ratcliffe,274
@@ -294,7 +294,7 @@ Grayson,0033 PRECINCT 406,U.S. House,4,Rep,John Ratcliffe,1374
 Grayson,0034 PRECINCT 407,U.S. House,4,Rep,John Ratcliffe,62
 Grayson,0035 PRECINCT 408,U.S. House,4,Rep,John Ratcliffe,626
 Grayson,0036 PRECINCT 409,U.S. House,4,Rep,John Ratcliffe,2183
-Grayson,,U.S. House,4,Rep,John Ratcliffe,36662
+Grayson,Total,U.S. House,4,Rep,John Ratcliffe,36662
 Grayson,0001 PRECINCT 101,U.S. House,4,Lbt,Cody Wommack,308
 Grayson,0002 PRECINCT 102,U.S. House,4,Lbt,Cody Wommack,316
 Grayson,0003 PRECINCT 103,U.S. House,4,Lbt,Cody Wommack,27
@@ -331,7 +331,7 @@ Grayson,0033 PRECINCT 406,U.S. House,4,Lbt,Cody Wommack,129
 Grayson,0034 PRECINCT 407,U.S. House,4,Lbt,Cody Wommack,16
 Grayson,0035 PRECINCT 408,U.S. House,4,Lbt,Cody Wommack,87
 Grayson,0036 PRECINCT 409,U.S. House,4,Lbt,Cody Wommack,321
-Grayson,,U.S. House,4,Lbt,Cody Wommack,5083
+Grayson,Total,U.S. House,4,Lbt,Cody Wommack,5083
 Grayson,0001 PRECINCT 101,State House,62,Rep,Larry Phillips,1337
 Grayson,0002 PRECINCT 102,State House,62,Rep,Larry Phillips,659
 Grayson,0003 PRECINCT 103,State House,62,Rep,Larry Phillips,281
@@ -368,4 +368,4 @@ Grayson,0033 PRECINCT 406,State House,62,Rep,Larry Phillips,1413
 Grayson,0034 PRECINCT 407,State House,62,Rep,Larry Phillips,67
 Grayson,0035 PRECINCT 408,State House,62,Rep,Larry Phillips,660
 Grayson,0036 PRECINCT 409,State House,62,Rep,Larry Phillips,2281
-Grayson,,State House,62,Rep,Larry Phillips,38230
+Grayson,Total,State House,62,Rep,Larry Phillips,38230
