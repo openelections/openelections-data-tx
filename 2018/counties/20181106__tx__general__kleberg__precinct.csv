@@ -1,6 +1,6 @@
 county,precinct,office,district,party,candidate,votes,election_day,early_voting,mail,provisional,limited
-Kleberg,0001 Precinct 11,,,,Registered Voters,1819,,,,,
-Kleberg,0001 Precinct 11,,,,Ballots Cast,940,287,547,64,1,41
+Kleberg,0001 Precinct 11,Registered Voters,,,,1819,,,,,
+Kleberg,0001 Precinct 11,Ballots Cast,,,,940,287,547,64,1,41
 Kleberg,0001 Precinct 11,Straight Party,,REP,Republican Party,213,69,126,14,0,4
 Kleberg,0001 Precinct 11,Straight Party,,DEM,Democratic Party,131,35,77,16,1,2
 Kleberg,0001 Precinct 11,Straight Party,,LIB,Libertarian Party,7,2,5,0,0,0
@@ -31,8 +31,8 @@ Kleberg,0001 Precinct 11,Railroad Commissioner,,DEM,Roman McAllen,342,110,179,28
 Kleberg,0001 Precinct 11,Railroad Commissioner,,LIB,Mike Wright,39,12,22,3,0,2
 Kleberg,0001 Precinct 11,State Representative,43,REP,J.M. Lozano,590,180,374,31,0,5
 Kleberg,0001 Precinct 11,State Representative,43,DEM,Dee Ann Torres Miller,301,102,166,27,1,5
-Kleberg,0002 Precinct 12,,,,Registered Voters,1309,,,,,
-Kleberg,0002 Precinct 12,,,,Ballots Cast,673,213,414,42,4,0
+Kleberg,0002 Precinct 12,Registered Voters,,,,1309,,,,,
+Kleberg,0002 Precinct 12,Ballots Cast,,,,673,213,414,42,4,0
 Kleberg,0002 Precinct 12,Straight Party,,REP,Republican Party,157,42,104,9,2,0
 Kleberg,0002 Precinct 12,Straight Party,,DEM,Democratic Party,100,41,50,8,1,0
 Kleberg,0002 Precinct 12,Straight Party,,LIB,Libertarian Party,4,2,2,0,0,0
@@ -63,8 +63,8 @@ Kleberg,0002 Precinct 12,Railroad Commissioner,,DEM,Roman McAllen,227,79,128,18,
 Kleberg,0002 Precinct 12,Railroad Commissioner,,LIB,Mike Wright,27,12,14,1,0,0
 Kleberg,0002 Precinct 12,State Representative,43,REP,J.M. Lozano,458,136,295,24,3,0
 Kleberg,0002 Precinct 12,State Representative,43,DEM,Dee Ann Torres Miller,206,74,114,17,1,0
-Kleberg,0003 Precinct 13,,,,Registered Voters,1342,,,,,
-Kleberg,0003 Precinct 13,,,,Ballots Cast,720,241,414,62,3,0
+Kleberg,0003 Precinct 13,Registered Voters,,,,1342,,,,,
+Kleberg,0003 Precinct 13,Ballots Cast,,,,720,241,414,62,3,0
 Kleberg,0003 Precinct 13,Straight Party,,REP,Republican Party,130,46,76,7,1,0
 Kleberg,0003 Precinct 13,Straight Party,,DEM,Democratic Party,189,67,101,20,1,0
 Kleberg,0003 Precinct 13,Straight Party,,LIB,Libertarian Party,4,2,2,0,0,0
@@ -95,8 +95,8 @@ Kleberg,0003 Precinct 13,Railroad Commissioner,,DEM,Roman McAllen,392,121,230,40
 Kleberg,0003 Precinct 13,Railroad Commissioner,,LIB,Mike Wright,21,8,12,1,0,0
 Kleberg,0003 Precinct 13,State Representative,43,REP,J.M. Lozano,357,119,210,27,1,0
 Kleberg,0003 Precinct 13,State Representative,43,DEM,Dee Ann Torres Miller,352,116,201,34,1,0
-Kleberg,0004 Precinct 14,,,,Registered Voters,487,,,,,
-Kleberg,0004 Precinct 14,,,,Ballots Cast,224,76,124,24,0,0
+Kleberg,0004 Precinct 14,Registered Voters,,,,487,,,,,
+Kleberg,0004 Precinct 14,Ballots Cast,,,,224,76,124,24,0,0
 Kleberg,0004 Precinct 14,Straight Party,,REP,Republican Party,32,8,22,2,0,0
 Kleberg,0004 Precinct 14,Straight Party,,DEM,Democratic Party,51,21,23,7,0,0
 Kleberg,0004 Precinct 14,Straight Party,,LIB,Libertarian Party,4,2,2,0,0,0
@@ -127,8 +127,8 @@ Kleberg,0004 Precinct 14,Railroad Commissioner,,DEM,Roman McAllen,108,40,55,13,0
 Kleberg,0004 Precinct 14,Railroad Commissioner,,LIB,Mike Wright,11,5,6,0,0,0
 Kleberg,0004 Precinct 14,State Representative,43,REP,J.M. Lozano,127,39,76,12,0,0
 Kleberg,0004 Precinct 14,State Representative,43,DEM,Dee Ann Torres Miller,94,35,47,12,0,0
-Kleberg,0005 Precinct 21,,,,Registered Voters,441,,,,,
-Kleberg,0005 Precinct 21,,,,Ballots Cast,137,54,71,12,0,0
+Kleberg,0005 Precinct 21,Registered Voters,,,,441,,,,,
+Kleberg,0005 Precinct 21,Ballots Cast,,,,137,54,71,12,0,0
 Kleberg,0005 Precinct 21,Straight Party,,REP,Republican Party,15,10,4,1,0,0
 Kleberg,0005 Precinct 21,Straight Party,,DEM,Democratic Party,48,19,24,5,0,0
 Kleberg,0005 Precinct 21,Straight Party,,LIB,Libertarian Party,0,0,0,0,0,0
@@ -159,8 +159,8 @@ Kleberg,0005 Precinct 21,Railroad Commissioner,,DEM,Roman McAllen,95,36,50,9,0,0
 Kleberg,0005 Precinct 21,Railroad Commissioner,,LIB,Mike Wright,4,1,3,0,0,0
 Kleberg,0005 Precinct 21,State Representative,43,REP,J.M. Lozano,59,27,29,3,0,0
 Kleberg,0005 Precinct 21,State Representative,43,DEM,Dee Ann Torres Miller,75,26,40,9,0,0
-Kleberg,0006 Precinct 22,,,,Registered Voters,926,,,,,
-Kleberg,0006 Precinct 22,,,,Ballots Cast,480,140,300,39,1,0
+Kleberg,0006 Precinct 22,Registered Voters,,,,926,,,,,
+Kleberg,0006 Precinct 22,Ballots Cast,,,,480,140,300,39,1,0
 Kleberg,0006 Precinct 22,Straight Party,,REP,Republican Party,93,26,62,5,0,0
 Kleberg,0006 Precinct 22,Straight Party,,DEM,Democratic Party,114,34,68,11,1,0
 Kleberg,0006 Precinct 22,Straight Party,,LIB,Libertarian Party,6,2,4,0,0,0
@@ -191,8 +191,8 @@ Kleberg,0006 Precinct 22,Railroad Commissioner,,DEM,Roman McAllen,235,62,149,23,
 Kleberg,0006 Precinct 22,Railroad Commissioner,,LIB,Mike Wright,20,7,12,1,0,0
 Kleberg,0006 Precinct 22,State Representative,43,REP,J.M. Lozano,272,89,160,23,0,0
 Kleberg,0006 Precinct 22,State Representative,43,DEM,Dee Ann Torres Miller,205,49,139,16,1,0
-Kleberg,0007 Precinct 23,,,,Registered Voters,1273,,,,,
-Kleberg,0007 Precinct 23,,,,Ballots Cast,552,198,315,38,1,0
+Kleberg,0007 Precinct 23,Registered Voters,,,,1273,,,,,
+Kleberg,0007 Precinct 23,Ballots Cast,,,,552,198,315,38,1,0
 Kleberg,0007 Precinct 23,Straight Party,,REP,Republican Party,87,40,43,4,0,0
 Kleberg,0007 Precinct 23,Straight Party,,DEM,Democratic Party,166,57,99,10,0,0
 Kleberg,0007 Precinct 23,Straight Party,,LIB,Libertarian Party,6,4,2,0,0,0
@@ -223,8 +223,8 @@ Kleberg,0007 Precinct 23,Railroad Commissioner,,DEM,Roman McAllen,321,96,200,24,
 Kleberg,0007 Precinct 23,Railroad Commissioner,,LIB,Mike Wright,15,11,3,1,0,0
 Kleberg,0007 Precinct 23,State Representative,43,REP,J.M. Lozano,261,110,135,15,1,0
 Kleberg,0007 Precinct 23,State Representative,43,DEM,Dee Ann Torres Miller,273,84,170,19,0,0
-Kleberg,0008 Precinct 24,,,,Registered Voters,1261,,,,,
-Kleberg,0008 Precinct 24,,,,Ballots Cast,580,179,357,43,1,0
+Kleberg,0008 Precinct 24,Registered Voters,,,,1261,,,,,
+Kleberg,0008 Precinct 24,Ballots Cast,,,,580,179,357,43,1,0
 Kleberg,0008 Precinct 24,Straight Party,,REP,Republican Party,104,30,65,8,1,0
 Kleberg,0008 Precinct 24,Straight Party,,DEM,Democratic Party,135,46,76,13,0,0
 Kleberg,0008 Precinct 24,Straight Party,,LIB,Libertarian Party,6,4,2,0,0,0
@@ -255,8 +255,8 @@ Kleberg,0008 Precinct 24,Railroad Commissioner,,DEM,Roman McAllen,274,87,159,28,
 Kleberg,0008 Precinct 24,Railroad Commissioner,,LIB,Mike Wright,22,5,16,1,0,0
 Kleberg,0008 Precinct 24,State Representative,43,REP,J.M. Lozano,322,101,197,23,1,0
 Kleberg,0008 Precinct 24,State Representative,43,DEM,Dee Ann Torres Miller,249,74,155,20,0,0
-Kleberg,0009 Precinct 31,,,,Registered Voters,1346,,,,,
-Kleberg,0009 Precinct 31,,,,Ballots Cast,702,215,446,40,1,0
+Kleberg,0009 Precinct 31,Registered Voters,,,,1346,,,,,
+Kleberg,0009 Precinct 31,Ballots Cast,,,,702,215,446,40,1,0
 Kleberg,0009 Precinct 31,Straight Party,,REP,Republican Party,164,52,101,11,0,0
 Kleberg,0009 Precinct 31,Straight Party,,DEM,Democratic Party,113,36,70,7,0,0
 Kleberg,0009 Precinct 31,Straight Party,,LIB,Libertarian Party,4,1,3,0,0,0
@@ -287,8 +287,8 @@ Kleberg,0009 Precinct 31,Railroad Commissioner,,DEM,Roman McAllen,245,71,158,16,
 Kleberg,0009 Precinct 31,Railroad Commissioner,,LIB,Mike Wright,27,15,11,1,0,0
 Kleberg,0009 Precinct 31,State Representative,43,REP,J.M. Lozano,494,152,311,30,1,0
 Kleberg,0009 Precinct 31,State Representative,43,DEM,Dee Ann Torres Miller,201,61,131,9,0,0
-Kleberg,0010 Precinct 32,,,,Registered Voters,1146,,,,,
-Kleberg,0010 Precinct 32,,,,Ballots Cast,521,171,320,29,1,0
+Kleberg,0010 Precinct 32,Registered Voters,,,,1146,,,,,
+Kleberg,0010 Precinct 32,Ballots Cast,,,,521,171,320,29,1,0
 Kleberg,0010 Precinct 32,Straight Party,,REP,Republican Party,113,29,79,5,0,0
 Kleberg,0010 Precinct 32,Straight Party,,DEM,Democratic Party,120,44,65,10,1,0
 Kleberg,0010 Precinct 32,Straight Party,,LIB,Libertarian Party,6,2,4,0,0,0
@@ -319,8 +319,8 @@ Kleberg,0010 Precinct 32,Railroad Commissioner,,DEM,Roman McAllen,249,89,139,20,
 Kleberg,0010 Precinct 32,Railroad Commissioner,,LIB,Mike Wright,16,7,8,1,0,0
 Kleberg,0010 Precinct 32,State Representative,43,REP,J.M. Lozano,296,93,194,9,0,0
 Kleberg,0010 Precinct 32,State Representative,43,DEM,Dee Ann Torres Miller,220,77,122,20,1,0
-Kleberg,0011 Precincts 33/34,,,,Registered Voters,1255,,,,,
-Kleberg,0011 Precincts 33/34,,,,Ballots Cast,759,359,327,30,0,43
+Kleberg,0011 Precincts 33/34,Registered Voters,,,,1255,,,,,
+Kleberg,0011 Precincts 33/34,Ballots Cast,,,,759,359,327,30,0,43
 Kleberg,0011 Precincts 33/34,Straight Party,,REP,Republican Party,188,88,94,6,0,0
 Kleberg,0011 Precincts 33/34,Straight Party,,DEM,Democratic Party,110,60,38,12,0,0
 Kleberg,0011 Precincts 33/34,Straight Party,,LIB,Libertarian Party,5,3,2,0,0,0
@@ -351,8 +351,8 @@ Kleberg,0011 Precincts 33/34,Railroad Commissioner,,DEM,Roman McAllen,251,111,10
 Kleberg,0011 Precincts 33/34,Railroad Commissioner,,LIB,Mike Wright,28,16,9,0,0,3
 Kleberg,0011 Precincts 33/34,State Representative,43,REP,J.M. Lozano,495,247,231,16,0,1
 Kleberg,0011 Precincts 33/34,State Representative,43,DEM,Dee Ann Torres Miller,207,99,94,14,0,0
-Kleberg,0012 Precinct 35,,,,Registered Voters,1100,,,,,
-Kleberg,0012 Precinct 35,,,,Ballots Cast,559,255,279,25,0,0
+Kleberg,0012 Precinct 35,Registered Voters,,,,1100,,,,,
+Kleberg,0012 Precinct 35,Ballots Cast,,,,559,255,279,25,0,0
 Kleberg,0012 Precinct 35,Straight Party,,REP,Republican Party,142,63,71,8,0,0
 Kleberg,0012 Precinct 35,Straight Party,,DEM,Democratic Party,114,52,50,12,0,0
 Kleberg,0012 Precinct 35,Straight Party,,LIB,Libertarian Party,7,5,2,0,0,0
@@ -383,8 +383,8 @@ Kleberg,0012 Precinct 35,Railroad Commissioner,,DEM,Roman McAllen,206,95,96,15,0
 Kleberg,0012 Precinct 35,Railroad Commissioner,,LIB,Mike Wright,23,10,13,0,0,0
 Kleberg,0012 Precinct 35,State Representative,43,REP,J.M. Lozano,377,181,187,9,0,0
 Kleberg,0012 Precinct 35,State Representative,43,DEM,Dee Ann Torres Miller,173,67,90,16,0,0
-Kleberg,0013 Precinct 41,,,,Registered Voters,587,,,,,
-Kleberg,0013 Precinct 41,,,,Ballots Cast,210,76,104,27,3,0
+Kleberg,0013 Precinct 41,Registered Voters,,,,587,,,,,
+Kleberg,0013 Precinct 41,Ballots Cast,,,,210,76,104,27,3,0
 Kleberg,0013 Precinct 41,Straight Party,,REP,Republican Party,20,6,13,1,0,0
 Kleberg,0013 Precinct 41,Straight Party,,DEM,Democratic Party,83,30,44,8,1,0
 Kleberg,0013 Precinct 41,Straight Party,,LIB,Libertarian Party,1,0,0,1,0,0
@@ -415,8 +415,8 @@ Kleberg,0013 Precinct 41,Railroad Commissioner,,DEM,Roman McAllen,145,52,69,23,1
 Kleberg,0013 Precinct 41,Railroad Commissioner,,LIB,Mike Wright,5,1,4,0,0,0
 Kleberg,0013 Precinct 41,State Representative,43,REP,J.M. Lozano,75,29,33,11,2,0
 Kleberg,0013 Precinct 41,State Representative,43,DEM,Dee Ann Torres Miller,124,42,67,14,1,0
-Kleberg,0014 Precinct 42,,,,Registered Voters,944,,,,,
-Kleberg,0014 Precinct 42,,,,Ballots Cast,347,112,189,46,0,0
+Kleberg,0014 Precinct 42,Registered Voters,,,,944,,,,,
+Kleberg,0014 Precinct 42,Ballots Cast,,,,347,112,189,46,0,0
 Kleberg,0014 Precinct 42,Straight Party,,REP,Republican Party,42,13,23,6,0,0
 Kleberg,0014 Precinct 42,Straight Party,,DEM,Democratic Party,118,43,59,16,0,0
 Kleberg,0014 Precinct 42,Straight Party,,LIB,Libertarian Party,4,1,3,0,0,0
@@ -447,8 +447,8 @@ Kleberg,0014 Precinct 42,Railroad Commissioner,,DEM,Roman McAllen,225,67,125,33,
 Kleberg,0014 Precinct 42,Railroad Commissioner,,LIB,Mike Wright,15,6,7,2,0,0
 Kleberg,0014 Precinct 42,State Representative,43,REP,J.M. Lozano,126,50,63,13,0,0
 Kleberg,0014 Precinct 42,State Representative,43,DEM,Dee Ann Torres Miller,203,57,117,29,0,0
-Kleberg,0015 Precinct 43,,,,Registered Voters,1541,,,,,
-Kleberg,0015 Precinct 43,,,,Ballots Cast,704,214,435,52,3,0
+Kleberg,0015 Precinct 43,Registered Voters,,,,1541,,,,,
+Kleberg,0015 Precinct 43,Ballots Cast,,,,704,214,435,52,3,0
 Kleberg,0015 Precinct 43,Straight Party,,REP,Republican Party,112,26,81,5,0,0
 Kleberg,0015 Precinct 43,Straight Party,,DEM,Democratic Party,204,80,105,17,2,0
 Kleberg,0015 Precinct 43,Straight Party,,LIB,Libertarian Party,4,2,2,0,0,0
@@ -479,8 +479,8 @@ Kleberg,0015 Precinct 43,Railroad Commissioner,,DEM,Roman McAllen,368,128,205,32
 Kleberg,0015 Precinct 43,Railroad Commissioner,,LIB,Mike Wright,40,14,25,1,0,0
 Kleberg,0015 Precinct 43,State Representative,43,REP,J.M. Lozano,360,101,238,21,0,0
 Kleberg,0015 Precinct 43,State Representative,43,DEM,Dee Ann Torres Miller,330,109,187,31,3,0
-Kleberg,0016 Precinct 44,,,,Registered Voters,557,,,,,
-Kleberg,0016 Precinct 44,,,,Ballots Cast,238,81,139,18,0,0
+Kleberg,0016 Precinct 44,Registered Voters,,,,557,,,,,
+Kleberg,0016 Precinct 44,Ballots Cast,,,,238,81,139,18,0,0
 Kleberg,0016 Precinct 44,Straight Party,,REP,Republican Party,40,11,29,0,0,0
 Kleberg,0016 Precinct 44,Straight Party,,DEM,Democratic Party,70,28,35,7,0,0
 Kleberg,0016 Precinct 44,Straight Party,,LIB,Libertarian Party,2,0,2,0,0,0
@@ -511,8 +511,8 @@ Kleberg,0016 Precinct 44,Railroad Commissioner,,DEM,Roman McAllen,122,40,69,13,0
 Kleberg,0016 Precinct 44,Railroad Commissioner,,LIB,Mike Wright,14,8,6,0,0,0
 Kleberg,0016 Precinct 44,State Representative,43,REP,J.M. Lozano,104,40,60,4,0,0
 Kleberg,0016 Precinct 44,State Representative,43,DEM,Dee Ann Torres Miller,127,39,74,14,0,0
-Kleberg,0017 Precinct 45,,,,Registered Voters,844,,,,,
-Kleberg,0017 Precinct 45,,,,Ballots Cast,339,125,170,41,3,0
+Kleberg,0017 Precinct 45,Registered Voters,,,,844,,,,,
+Kleberg,0017 Precinct 45,Ballots Cast,,,,339,125,170,41,3,0
 Kleberg,0017 Precinct 45,Straight Party,,REP,Republican Party,36,19,17,0,0,0
 Kleberg,0017 Precinct 45,Straight Party,,DEM,Democratic Party,128,47,63,17,1,0
 Kleberg,0017 Precinct 45,Straight Party,,LIB,Libertarian Party,6,0,5,1,0,0

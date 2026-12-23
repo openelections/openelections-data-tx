@@ -222,7 +222,8 @@ def _broaden_cols(cols, header_row):
             continue
         if lu.startswith("COUNT COUNT") and "total" not in cols:
             cols.setdefault("total", ci)
-        elif lu.startswith(("TOTAL", "COUNT OF")) and "TYPE" not in lu and "total" not in cols:
+        elif lu.startswith(("TOTAL", "COUNT OF")) and "TYPE" not in lu \
+                and "PROVISIONAL" not in lu and "total" not in cols:
             cols.setdefault("total", ci)
         elif lu.startswith("EARLY") and "early" not in cols and "DATE" not in lu:
             cols.setdefault("early", ci)
@@ -396,7 +397,10 @@ def run_county(county, out, sources):
                     nA += 1
                 if r["_ed"] == v:
                     nB += 1
-            if nB > nA:
+            # a total can't be smaller than its early component; allow a few
+            # source typos (Hamilton has one, Gonzales over 100)
+            below = sum(_iv(r["early_voting"]) > r["_ed"] for r in summed_rows)
+            if nB > nA and below <= 0.02 * len(summed_rows):
                 for r in summed_rows:
                     r["votes"] = r["_ed"]
                     r["election_day"] = ""

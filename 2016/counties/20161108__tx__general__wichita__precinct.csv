@@ -59,7 +59,7 @@ Wichita,411 WF,Ballots Cast,,,,487
 Wichita,412,Ballots Cast,,,,498
 Wichita,413,Ballots Cast,,,,558
 Wichita,414,Ballots Cast,,,,378
-Wichita,,Ballots Cast,,,,38709
+Wichita,Total,Ballots Cast,,,,38709
 Wichita,101,President,,Rep,Donald Trump,137
 Wichita,102 WF,President,,Rep,Donald Trump,429
 Wichita,103 WF,President,,Rep,Donald Trump,2153
@@ -120,7 +120,7 @@ Wichita,411 WF,President,,Rep,Donald Trump,340
 Wichita,412,President,,Rep,Donald Trump,432
 Wichita,413,President,,Rep,Donald Trump,451
 Wichita,414,President,,Rep,Donald Trump,317
-Wichita,,President,,Rep,Donald Trump,27481
+Wichita,Total,President,,Rep,Donald Trump,27481
 Wichita,101,President,,Dem,Hillary Clinton,21
 Wichita,102 WF,President,,Dem,Hillary Clinton,108
 Wichita,103 WF,President,,Dem,Hillary Clinton,546
@@ -181,7 +181,7 @@ Wichita,411 WF,President,,Dem,Hillary Clinton,118
 Wichita,412,President,,Dem,Hillary Clinton,51
 Wichita,413,President,,Dem,Hillary Clinton,91
 Wichita,414,President,,Dem,Hillary Clinton,47
-Wichita,,President,,Dem,Hillary Clinton,8770
+Wichita,Total,President,,Dem,Hillary Clinton,8770
 Wichita,101,President,,Lbt,Gary Johnson,8
 Wichita,102 WF,President,,Lbt,Gary Johnson,26
 Wichita,103 WF,President,,Lbt,Gary Johnson,102
@@ -242,7 +242,7 @@ Wichita,411 WF,President,,Lbt,Gary Johnson,23
 Wichita,412,President,,Lbt,Gary Johnson,9
 Wichita,413,President,,Lbt,Gary Johnson,11
 Wichita,414,President,,Lbt,Gary Johnson,9
-Wichita,,President,,Lbt,Gary Johnson,1308
+Wichita,Total,President,,Lbt,Gary Johnson,1308
 Wichita,101,President,,Grn,Jill Stein,1
 Wichita,102 WF,President,,Grn,Jill Stein,4
 Wichita,103 WF,President,,Grn,Jill Stein,16
@@ -303,7 +303,7 @@ Wichita,411 WF,President,,Grn,Jill Stein,4
 Wichita,412,President,,Grn,Jill Stein,1
 Wichita,413,President,,Grn,Jill Stein,0
 Wichita,414,President,,Grn,Jill Stein,1
-Wichita,,President,,Grn,Jill Stein,256
+Wichita,Total,President,,Grn,Jill Stein,256
 Wichita,101,President,,,Write-ins,0
 Wichita,102 WF,President,,,Write-ins,0
 Wichita,103 WF,President,,,Evan McMullin,16
@@ -369,7 +369,7 @@ Wichita,411 WF,President,,,Write-ins,0
 Wichita,412,President,,,Write-ins,0
 Wichita,413,President,,,Evan McMullin,1
 Wichita,414,President,,,Write-ins,0
-Wichita,,President,,,Write-ins,154
+Wichita,Total,President,,,Write-ins,154
 Wichita,101,U.S. House,13,REP,Mac Thornberry,140
 Wichita,102 WF,U.S. House,13,REP,Mac Thornberry,485
 Wichita,103 WF,U.S. House,13,REP,Mac Thornberry,2375
@@ -430,7 +430,7 @@ Wichita,411 WF,U.S. House,13,REP,Mac Thornberry,374
 Wichita,412,U.S. House,13,REP,Mac Thornberry,456
 Wichita,413,U.S. House,13,REP,Mac Thornberry,467
 Wichita,414,U.S. House,13,REP,Mac Thornberry,319
-Wichita,,U.S. House,13,REP,Mac Thornberry,30223
+Wichita,Total,U.S. House,13,REP,Mac Thornberry,30223
 Wichita,101,U.S. House,13,LBT,Calvin DeWeese,11
 Wichita,102 WF,U.S. House,13,LBT,Calvin DeWeese,32
 Wichita,103 WF,U.S. House,13,LBT,Calvin DeWeese,191
@@ -491,7 +491,7 @@ Wichita,411 WF,U.S. House,13,LBT,Calvin DeWeese,44
 Wichita,412,U.S. House,13,LBT,Calvin DeWeese,16
 Wichita,413,U.S. House,13,LBT,Calvin DeWeese,19
 Wichita,414,U.S. House,13,LBT,Calvin DeWeese,19
-Wichita,,U.S. House,13,LBT,Calvin DeWeese,2914
+Wichita,Total,U.S. House,13,LBT,Calvin DeWeese,2914
 Wichita,101,U.S. House,13,GRN,Rusty Tomlinson,4
 Wichita,102 WF,U.S. House,13,GRN,Rusty Tomlinson,35
 Wichita,103 WF,U.S. House,13,GRN,Rusty Tomlinson,113
@@ -552,7 +552,7 @@ Wichita,411 WF,U.S. House,13,GRN,Rusty Tomlinson,35
 Wichita,412,U.S. House,13,GRN,Rusty Tomlinson,11
 Wichita,413,U.S. House,13,GRN,Rusty Tomlinson,13
 Wichita,414,U.S. House,13,GRN,Rusty Tomlinson,7
-Wichita,,U.S. House,13,GRN,Rusty Tomlinson,1704
+Wichita,Total,U.S. House,13,GRN,Rusty Tomlinson,1704
 Wichita,101,State House,69,REP,James Frank,137
 Wichita,102 WF,State House,69,REP,James Frank,496
 Wichita,103 WF,State House,69,REP,James Frank,2422
@@ -613,7 +613,7 @@ Wichita,411 WF,State House,69,REP,James Frank,395
 Wichita,412,State House,69,REP,James Frank,453
 Wichita,413,State House,69,REP,James Frank,454
 Wichita,414,State House,69,REP,James Frank,322
-Wichita,,State House,69,REP,James Frank,30940
+Wichita,Total,State House,69,REP,James Frank,30940
 Wichita,101,Railroad Commissioner,,Rep,Wayne Christian,126
 Wichita,102 WF,Railroad Commissioner,,Rep,Wayne Christian,431
 Wichita,103 WF,Railroad Commissioner,,Rep,Wayne Christian,2092
@@ -674,7 +674,7 @@ Wichita,411 WF,Railroad Commissioner,,Rep,Wayne Christian,315
 Wichita,412,Railroad Commissioner,,Rep,Wayne Christian,407
 Wichita,413,Railroad Commissioner,,Rep,Wayne Christian,413
 Wichita,414,Railroad Commissioner,,Rep,Wayne Christian,295
-Wichita,,Railroad Commissioner,,Rep,Wayne Christian,26209
+Wichita,Total,Railroad Commissioner,,Rep,Wayne Christian,26209
 Wichita,101,Railroad Commissioner,,Dem,Grady Yarbrough,22
 Wichita,102 WF,Railroad Commissioner,,Dem,Grady Yarbrough,84
 Wichita,103 WF,Railroad Commissioner,,Dem,Grady Yarbrough,493
@@ -735,7 +735,7 @@ Wichita,411 WF,Railroad Commissioner,,Dem,Grady Yarbrough,103
 Wichita,412,Railroad Commissioner,,Dem,Grady Yarbrough,56
 Wichita,413,Railroad Commissioner,,Dem,Grady Yarbrough,87
 Wichita,414,Railroad Commissioner,,Dem,Grady Yarbrough,56
-Wichita,,Railroad Commissioner,,Dem,Grady Yarbrough,8189
+Wichita,Total,Railroad Commissioner,,Dem,Grady Yarbrough,8189
 Wichita,101,Railroad Commissioner,,Lbt,Mark Miller,3
 Wichita,102 WF,Railroad Commissioner,,Lbt,Mark Miller,34
 Wichita,103 WF,Railroad Commissioner,,Lbt,Mark Miller,113
@@ -796,7 +796,7 @@ Wichita,411 WF,Railroad Commissioner,,Lbt,Mark Miller,32
 Wichita,412,Railroad Commissioner,,Lbt,Mark Miller,15
 Wichita,413,Railroad Commissioner,,Lbt,Mark Miller,17
 Wichita,414,Railroad Commissioner,,Lbt,Mark Miller,11
-Wichita,,Railroad Commissioner,,Lbt,Mark Miller,1747
+Wichita,Total,Railroad Commissioner,,Lbt,Mark Miller,1747
 Wichita,101,Railroad Commissioner,,Grn,Martina Salinas,3
 Wichita,102 WF,Railroad Commissioner,,Grn,Martina Salinas,6
 Wichita,103 WF,Railroad Commissioner,,Grn,Martina Salinas,67
@@ -857,4 +857,4 @@ Wichita,411 WF,Railroad Commissioner,,Grn,Martina Salinas,14
 Wichita,412,Railroad Commissioner,,Grn,Martina Salinas,6
 Wichita,413,Railroad Commissioner,,Grn,Martina Salinas,10
 Wichita,414,Railroad Commissioner,,Grn,Martina Salinas,4
-Wichita,,Railroad Commissioner,,Grn,Martina Salinas,950
+Wichita,Total,Railroad Commissioner,,Grn,Martina Salinas,950

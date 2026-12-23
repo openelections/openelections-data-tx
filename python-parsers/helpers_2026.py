@@ -223,6 +223,9 @@ def write_county_csv(out_path, county, rows, fieldnames):
         for r in rows:
             rec = {k: r.get(k, "") for k in fieldnames}
             rec["county"] = county
+            # source cells often carry runs of spaces or line breaks
+            rec = {k: re.sub(r"\s+", " ", v).strip() if isinstance(v, str) else v
+                   for k, v in rec.items()}
             w.writerow(rec)
 
 

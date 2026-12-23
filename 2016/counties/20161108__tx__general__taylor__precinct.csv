@@ -1,39 +1,39 @@
 county,precinct,office,district,party,candidate,votes
-Taylor,101,,,,Ballots Cast,2322
-Taylor,102,,,,Ballots Cast,1466
-Taylor,103,,,,Ballots Cast,1580
-Taylor,104,,,,Ballots Cast,1841
-Taylor,105,,,,Ballots Cast,1783
-Taylor,106,,,,Ballots Cast,612
-Taylor,107 Tye,,,,Ballots Cast,398
-Taylor,108,,,,Ballots Cast,808
-Taylor,109 out,,,,Ballots Cast,174
-Taylor,110 out,,,,Ballots Cast,70
-Taylor,201,,,,Ballots Cast,809
-Taylor,202,,,,Ballots Cast,1393
-Taylor,203,,,,Ballots Cast,1365
-Taylor,204,,,,Ballots Cast,1086
-Taylor,205,,,,Ballots Cast,1543
-Taylor,206 out,,,,Ballots Cast,1488
-Taylor,207 Trent,,,,Ballots Cast,222
-Taylor,301,,,,Ballots Cast,1478
-Taylor,302,,,,Ballots Cast,1537
-Taylor,303 Tuscola,,,,Ballots Cast,1213
-Taylor,304,,,,Ballots Cast,1796
-Taylor,305,,,,Ballots Cast,2043
-Taylor,306,,,,Ballots Cast,2981
-Taylor,307,,,,Ballots Cast,3469
-Taylor,308 out,,,,Ballots Cast,1120
-Taylor,401,,,,Ballots Cast,636
-Taylor,402,,,,Ballots Cast,1858
-Taylor,403,,,,Ballots Cast,1397
-Taylor,404,,,,Ballots Cast,1267
-Taylor,405,,,,Ballots Cast,1010
-Taylor,406,,,,Ballots Cast,2123
-Taylor,407,,,,Ballots Cast,825
-Taylor,408 out,,,,Ballots Cast,2617
-Taylor,409 out,,,,Ballots Cast,544
-Taylor,,,,,Ballots Cast,46874
+Taylor,101,Ballots Cast,,,,2322
+Taylor,102,Ballots Cast,,,,1466
+Taylor,103,Ballots Cast,,,,1580
+Taylor,104,Ballots Cast,,,,1841
+Taylor,105,Ballots Cast,,,,1783
+Taylor,106,Ballots Cast,,,,612
+Taylor,107 Tye,Ballots Cast,,,,398
+Taylor,108,Ballots Cast,,,,808
+Taylor,109 out,Ballots Cast,,,,174
+Taylor,110 out,Ballots Cast,,,,70
+Taylor,201,Ballots Cast,,,,809
+Taylor,202,Ballots Cast,,,,1393
+Taylor,203,Ballots Cast,,,,1365
+Taylor,204,Ballots Cast,,,,1086
+Taylor,205,Ballots Cast,,,,1543
+Taylor,206 out,Ballots Cast,,,,1488
+Taylor,207 Trent,Ballots Cast,,,,222
+Taylor,301,Ballots Cast,,,,1478
+Taylor,302,Ballots Cast,,,,1537
+Taylor,303 Tuscola,Ballots Cast,,,,1213
+Taylor,304,Ballots Cast,,,,1796
+Taylor,305,Ballots Cast,,,,2043
+Taylor,306,Ballots Cast,,,,2981
+Taylor,307,Ballots Cast,,,,3469
+Taylor,308 out,Ballots Cast,,,,1120
+Taylor,401,Ballots Cast,,,,636
+Taylor,402,Ballots Cast,,,,1858
+Taylor,403,Ballots Cast,,,,1397
+Taylor,404,Ballots Cast,,,,1267
+Taylor,405,Ballots Cast,,,,1010
+Taylor,406,Ballots Cast,,,,2123
+Taylor,407,Ballots Cast,,,,825
+Taylor,408 out,Ballots Cast,,,,2617
+Taylor,409 out,Ballots Cast,,,,544
+Taylor,Total,Ballots Cast,,,,46874
 Taylor,101,President,,Dem,Hillary Clinton,617
 Taylor,102,President,,Dem,Hillary Clinton,366
 Taylor,103,President,,Dem,Hillary Clinton,372
@@ -68,7 +68,7 @@ Taylor,406,President,,Dem,Hillary Clinton,496
 Taylor,407,President,,Dem,Hillary Clinton,155
 Taylor,408 out,President,,Dem,Hillary Clinton,253
 Taylor,409 out,President,,Dem,Hillary Clinton,35
-Taylor,,President,,Dem,Hillary Clinton,10105
+Taylor,Total,President,,Dem,Hillary Clinton,10105
 Taylor,101,President,,Rep,Donald Trump,1512
 Taylor,102,President,,Rep,Donald Trump,990
 Taylor,103,President,,Rep,Donald Trump,1065
@@ -103,7 +103,7 @@ Taylor,406,President,,Rep,Donald Trump,1441
 Taylor,407,President,,Rep,Donald Trump,626
 Taylor,408 out,President,,Rep,Donald Trump,2236
 Taylor,409 out,President,,Rep,Donald Trump,481
-Taylor,,President,,Rep,Donald Trump,33350
+Taylor,Total,President,,Rep,Donald Trump,33350
 Taylor,101,President,,Lbt,Gary Johnson,108
 Taylor,102,President,,Lbt,Gary Johnson,50
 Taylor,103,President,,Lbt,Gary Johnson,64
@@ -138,7 +138,7 @@ Taylor,406,President,,Lbt,Gary Johnson,83
 Taylor,407,President,,Lbt,Gary Johnson,32
 Taylor,408 out,President,,Lbt,Gary Johnson,62
 Taylor,409 out,President,,Lbt,Gary Johnson,14
-Taylor,,President,,Lbt,Gary Johnson,1763
+Taylor,Total,President,,Lbt,Gary Johnson,1763
 Taylor,101,President,,Grn,Jill Stein,16
 Taylor,102,President,,Grn,Jill Stein,14
 Taylor,103,President,,Grn,Jill Stein,11
@@ -173,7 +173,7 @@ Taylor,406,President,,Grn,Jill Stein,13
 Taylor,407,President,,Grn,Jill Stein,2
 Taylor,408 out,President,,Grn,Jill Stein,5
 Taylor,409 out,President,,Grn,Jill Stein,5
-Taylor,,President,,Grn,Jill Stein,289
+Taylor,Total,President,,Grn,Jill Stein,289
 Taylor,101,President,,,Evan McMullin,11
 Taylor,102,President,,,Evan McMullin,11
 Taylor,103,President,,,Evan McMullin,11
@@ -208,7 +208,7 @@ Taylor,406,President,,,Evan McMullin,27
 Taylor,407,President,,,Evan McMullin,1
 Taylor,408 out,President,,,Evan McMullin,24
 Taylor,409 out,President,,,Evan McMullin,1
-Taylor,,President,,,Evan McMullin,315
+Taylor,Total,President,,,Evan McMullin,315
 Taylor,101,President,,,Darrell L. Castle,4
 Taylor,102,President,,,Laurence Kotlikoff,1
 Taylor,103,President,,,Write-ins,0
@@ -243,7 +243,7 @@ Taylor,406,President,,,Write-ins,6
 Taylor,407,President,,,Write-ins,0
 Taylor,408 out,President,,,Darrell L. Castle,1
 Taylor,409 out,President,,,Write-ins,0
-Taylor,,President,,,Write-ins,48
+Taylor,Total,President,,,Write-ins,48
 Taylor,101,U.S. House,19,Rep,Jodey Arrington,1637
 Taylor,102,U.S. House,19,Rep,Jodey Arrington,1080
 Taylor,103,U.S. House,19,Rep,Jodey Arrington,1147
@@ -278,7 +278,7 @@ Taylor,406,U.S. House,19,Rep,Jodey Arrington,1659
 Taylor,407,U.S. House,19,Rep,Jodey Arrington,656
 Taylor,408 out,U.S. House,19,Rep,Jodey Arrington,2281
 Taylor,409 out,U.S. House,19,Rep,Jodey Arrington,481
-Taylor,,U.S. House,19,Rep,Jodey Arrington,35483
+Taylor,Total,U.S. House,19,Rep,Jodey Arrington,35483
 Taylor,101,U.S. House,19,Lbt,Troy Bonar,238
 Taylor,102,U.S. House,19,Lbt,Troy Bonar,128
 Taylor,103,U.S. House,19,Lbt,Troy Bonar,163
@@ -313,7 +313,7 @@ Taylor,406,U.S. House,19,Lbt,Troy Bonar,163
 Taylor,407,U.S. House,19,Lbt,Troy Bonar,79
 Taylor,408 out,U.S. House,19,Lbt,Troy Bonar,145
 Taylor,409 out,U.S. House,19,Lbt,Troy Bonar,21
-Taylor,,U.S. House,19,Lbt,Troy Bonar,3988
+Taylor,Total,U.S. House,19,Lbt,Troy Bonar,3988
 Taylor,101,U.S. House,19,Grn,Mark Lawson,119
 Taylor,102,U.S. House,19,Grn,Mark Lawson,81
 Taylor,103,U.S. House,19,Grn,Mark Lawson,74
@@ -348,7 +348,7 @@ Taylor,406,U.S. House,19,Grn,Mark Lawson,73
 Taylor,407,U.S. House,19,Grn,Mark Lawson,21
 Taylor,408 out,U.S. House,19,Grn,Mark Lawson,50
 Taylor,409 out,U.S. House,19,Grn,Mark Lawson,9
-Taylor,,U.S. House,19,Grn,Mark Lawson,1970
+Taylor,Total,U.S. House,19,Grn,Mark Lawson,1970
 Taylor,101,State Senate,28,Rep,Charles Perry,1764
 Taylor,102,State Senate,24,Rep,Dawn Buckingham,1009
 Taylor,103,State Senate,24,Rep,Dawn Buckingham,1089
@@ -383,8 +383,8 @@ Taylor,406,State Senate,24,Rep,Dawn Buckingham,1516
 Taylor,407,State Senate,24,Rep,Dawn Buckingham,630
 Taylor,408 out,State Senate,24,Rep,Dawn Buckingham,2251
 Taylor,409 out,State Senate,24,Rep,Dawn Buckingham,482
-Taylor,,State Senate,24,Rep,Charles Perry,7760
-Taylor,,State Senate,28,Rep,Dawn Buckingham,27085
+Taylor,Total,State Senate,28,Rep,Charles Perry,7760
+Taylor,Total,State Senate,24,Rep,Dawn Buckingham,27085
 Taylor,102,State Senate,24,Dem,Virginia Leeder,368
 Taylor,103,State Senate,24,Dem,Virginia Leeder,397
 Taylor,104,State Senate,24,Dem,Virginia Leeder,355
@@ -410,7 +410,7 @@ Taylor,406,State Senate,24,Dem,Virginia Leeder,492
 Taylor,407,State Senate,24,Dem,Virginia Leeder,157
 Taylor,408 out,State Senate,24,Dem,Virginia Leeder,267
 Taylor,409 out,State Senate,24,Dem,Virginia Leeder,43
-Taylor,,State Senate,24,Dem,Virginia Leeder,7170
+Taylor,Total,State Senate,24,Dem,Virginia Leeder,7170
 Taylor,101,State House,71,Rep,Stan Lambert,1673
 Taylor,102,State House,71,Rep,Stan Lambert,1081
 Taylor,103,State House,71,Rep,Stan Lambert,1155
@@ -445,7 +445,7 @@ Taylor,406,State House,71,Rep,Stan Lambert,1684
 Taylor,407,State House,71,Rep,Stan Lambert,663
 Taylor,408 out,State House,71,Rep,Stan Lambert,2325
 Taylor,409 out,State House,71,Rep,Stan Lambert,489
-Taylor,,State House,71,Rep,Stan Lambert,35489
+Taylor,Total,State House,71,Rep,Stan Lambert,35489
 Taylor,101,State House,71,Dem,Pierce LoPachin,542
 Taylor,102,State House,71,Dem,Pierce LoPachin,323
 Taylor,103,State House,71,Dem,Pierce LoPachin,345
@@ -480,4 +480,4 @@ Taylor,406,State House,71,Dem,Pierce LoPachin,363
 Taylor,407,State House,71,Dem,Pierce LoPachin,135
 Taylor,408 out,State House,71,Dem,Pierce LoPachin,216
 Taylor,409 out,State House,71,Dem,Pierce LoPachin,38
-Taylor,,State House,71,Dem,Pierce LoPachin,8815
+Taylor,Total,State House,71,Dem,Pierce LoPachin,8815

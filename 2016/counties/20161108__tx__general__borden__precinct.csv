@@ -1,36 +1,36 @@
 county,precinct,office,district,party,candidate,early_voting,election_day,votes
-Borden,1A,,,Republican,Straight Party,16,8,24
-Borden,1B,,,Republican,Straight Party,11,12,23
-Borden,2A,,,Republican,Straight Party,22,12,34
-Borden,2B,,,Republican,Straight Party,6,11,17
-Borden,3A,,,Republican,Straight Party,9,2,11
-Borden,3B,,,Republican,Straight Party,3,16,19
-Borden,4,,,Republican,Straight Party,42,16,58
-Borden,Total,,,Republican,Straight Party,109,77,186
-Borden,1A,,,Democratic,Straight Party,0,0,0
-Borden,1B,,,Democratic,Straight Party,4,2,6
-Borden,2A,,,Democratic,Straight Party,0,0,0
-Borden,2B,,,Democratic,Straight Party,0,0,0
-Borden,3A,,,Democratic,Straight Party,2,0,2
-Borden,3B,,,Democratic,Straight Party,0,1,1
-Borden,4,,,Democratic,Straight Party,0,1,1
-Borden,Total,,,Democratic,Straight Party,6,4,10
-Borden,1A,,,Libertarian,Straight Party,0,0,0
-Borden,1B,,,Libertarian,Straight Party,0,1,1
-Borden,2A,,,Libertarian,Straight Party,1,0,1
-Borden,2B,,,Libertarian,Straight Party,0,0,0
-Borden,3A,,,Libertarian,Straight Party,0,0,0
-Borden,3B,,,Libertarian,Straight Party,0,0,0
-Borden,4,,,Libertarian,Straight Party,0,0,0
-Borden,Total,,,Libertarian,Straight Party,1,1,2
-Borden,1A,,,Green,Straight Party,0,0,0
-Borden,1B,,,Green,Straight Party,0,0,0
-Borden,2A,,,Green,Straight Party,0,0,0
-Borden,2B,,,Green,Straight Party,0,0,0
-Borden,3A,,,Green,Straight Party,0,0,0
-Borden,3B,,,Green,Straight Party,0,0,0
-Borden,4,,,Green,Straight Party,0,0,0
-Borden,Total,,,Green,Straight Party,0,0,0
+Borden,1A,Straight Party,,Republican,,16,8,24
+Borden,1B,Straight Party,,Republican,,11,12,23
+Borden,2A,Straight Party,,Republican,,22,12,34
+Borden,2B,Straight Party,,Republican,,6,11,17
+Borden,3A,Straight Party,,Republican,,9,2,11
+Borden,3B,Straight Party,,Republican,,3,16,19
+Borden,4,Straight Party,,Republican,,42,16,58
+Borden,Total,Straight Party,,Republican,,109,77,186
+Borden,1A,Straight Party,,Democratic,,0,0,0
+Borden,1B,Straight Party,,Democratic,,4,2,6
+Borden,2A,Straight Party,,Democratic,,0,0,0
+Borden,2B,Straight Party,,Democratic,,0,0,0
+Borden,3A,Straight Party,,Democratic,,2,0,2
+Borden,3B,Straight Party,,Democratic,,0,1,1
+Borden,4,Straight Party,,Democratic,,0,1,1
+Borden,Total,Straight Party,,Democratic,,6,4,10
+Borden,1A,Straight Party,,Libertarian,,0,0,0
+Borden,1B,Straight Party,,Libertarian,,0,1,1
+Borden,2A,Straight Party,,Libertarian,,1,0,1
+Borden,2B,Straight Party,,Libertarian,,0,0,0
+Borden,3A,Straight Party,,Libertarian,,0,0,0
+Borden,3B,Straight Party,,Libertarian,,0,0,0
+Borden,4,Straight Party,,Libertarian,,0,0,0
+Borden,Total,Straight Party,,Libertarian,,1,1,2
+Borden,1A,Straight Party,,Green,,0,0,0
+Borden,1B,Straight Party,,Green,,0,0,0
+Borden,2A,Straight Party,,Green,,0,0,0
+Borden,2B,Straight Party,,Green,,0,0,0
+Borden,3A,Straight Party,,Green,,0,0,0
+Borden,3B,Straight Party,,Green,,0,0,0
+Borden,4,Straight Party,,Green,,0,0,0
+Borden,Total,Straight Party,,Green,,0,0,0
 Borden,1A,President,,Republican,Donald J. Trump,34,10,44
 Borden,1B,President,,Republican,Donald J. Trump,15,22,37
 Borden,2A,President,,Republican,Donald J. Trump,43,25,68
@@ -135,11 +135,11 @@ Borden,3A,State Representative,83,Republican,Dustin Barrows,14,4,18
 Borden,3B,State Representative,83,Republican,Dustin Barrows,5,26,31
 Borden,4,State Representative,83,Republican,Dustin Barrows,67,28,95
 Borden,Total,State Representative,83,Republican,Dustin Barrows,180,124,304
-Borden,1A,,,,Ballots Cast,39,12,51
-Borden,1B,,,,Ballots Cast,22,28,50
-Borden,2A,,,,Ballots Cast,45,29,74
-Borden,2B,,,,Ballots Cast,13,18,31
-Borden,3A,,,,Ballots Cast,20,5,25
-Borden,3B,,,,Ballots Cast,6,29,35
-Borden,4,,,,Ballots Cast,71,34,105
-Borden,Total,,,,Ballots Cast,216,155,371
+Borden,1A,Ballots Cast,,,,39,12,51
+Borden,1B,Ballots Cast,,,,22,28,50
+Borden,2A,Ballots Cast,,,,45,29,74
+Borden,2B,Ballots Cast,,,,13,18,31
+Borden,3A,Ballots Cast,,,,20,5,25
+Borden,3B,Ballots Cast,,,,6,29,35
+Borden,4,Ballots Cast,,,,71,34,105
+Borden,Total,Ballots Cast,,,,216,155,371
