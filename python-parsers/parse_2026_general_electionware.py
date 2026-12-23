@@ -30,7 +30,7 @@ from helpers_2026 import precinct_name  # noqa: E402
 
 NUM = r"(?:\d[\d,]*|\d+(?:\.\d+)?%)"
 DATA_RE = re.compile(rf"^(.*?\S)?\s{{2,}}({NUM}(?:\s+{NUM})*)\s*$")
-DATE_RE = re.compile(r"^\s*[^\w\s]*\s*(?:[A-Z][A-Za-z0-9 ]*EL[EI]CT[I1l]ON\s+)?(?:November|NOVEMBER|Nov)[.\s]*0?3\s*[,.]?\s*2026\b")
+DATE_RE = re.compile(r"^\s*[^\w\s]*\s*(?:[A-Z][A-Za-z0-9 ]*EL[EI]CT[I1l]ON\s+)?(?:November|NOVEMBER|Nov)[.\s]*0?[34]\s*[,.]?\s*2026\b")
 VOTE_FOR_RE = re.compile(r"^\s*[^\w\s]*\s*[vy][aeoc]te\W*f[oa0]r[\s.:,]*(?:[\dlI]+|T\b)", re.I)  # OCR: "Vate For", "Vote Far", "Vote For1"
 WATERMARK_RE = re.compile(r"Collin County Seal|Watermark Seal for Collin County\.|Collin County Government")
 FOOTER_RE = re.compile(r"(Last Updated: |Precinct Summary\s*-|Report generated with|Page \d+ of \d+|Electionware)", re.I)

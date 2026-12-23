@@ -167,7 +167,7 @@ _NAME_FIXES = {
 
 
 def clean_candidate(name):
-    name = _NAME_JUNK.sub("", name or "")
+    name = re.sub(r"\s+", " ", _NAME_JUNK.sub("", name or ""))
     fixed = _NAME_FIXES.get(name.strip().upper())
     if fixed:
         name = fixed.title() if name.strip() != name.strip().upper() else fixed

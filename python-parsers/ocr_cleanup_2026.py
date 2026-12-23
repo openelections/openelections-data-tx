@@ -32,6 +32,12 @@ from general_2026 import normalize_office, expand_abbrev  # noqa: E402
 # local-candidate spellings checked against the page images, for OCR variants
 # with no non-OCR county to settle them
 VERIFIED = {("Briscoe", 'Gilbert "Cotton" Ellict'): 'Gilbert "Cotton" Elliot'}
+# method cells OCR misread with no unique arithmetic repair; the race total and the
+# canvass agree with the row's votes: (county, precinct, office, candidate) -> cells
+CELL_FIX = {
+    ("Bailey", "1", "Chief Justice, 15th Court of Appeals District", "Jerry Zimmerer"): {"absentee": "1"},
+    ("Bailey", "4", "U.S. Senate", "Write-ins"): {"election_day": "0"},
+}
 STAT_OFFICES = {"Registered Voters", "Ballots Cast"}
 LABELS = {"overvotes": "Over Votes", "over votes": "Over Votes", "undervotes": "Under Votes",
           "under votes": "Under Votes", "write-in totals": "Write-ins", "write-ins": "Write-ins"}
@@ -451,6 +457,7 @@ def main():
     rows = [r for r in rows if r["candidate"] != "?"]
     seen, dups = set(), 0
     for r in rows:
+        r.update(CELL_FIX.get((r["county"], r["precinct"], r["office"], r["candidate"]), {}))
         k = (r["precinct"], r["office"], r["district"], r["party"], r["candidate"])
         if k in seen:
             dups += 1

@@ -30,40 +30,50 @@ JOBS = [
         "Hays", "Hidalgo", "Hopkins", "Hudspeth", "Jack", "Jim Wells", "Karnes", "Kerr", "Kimble",
         "Liberty", "Lipscomb", "Live Oak", "Lubbock", "Madison", "Matagorda", "McCulloch",
         "McLennan", "Medina", "Nacogdoches", "Potter", "Red River", "Refugio", "Roberts",
-        "Runnels", "Taylor", "Tom Green", "Upshur", "Uvalde", "Wise"], True, [], {}),
+        "Runnels", "Taylor", "Tom Green", "Upshur", "Uvalde", "Wise", "Coryell", "La Salle",
+        "Marion", "Montgomery", "Polk", "San Patricio", "Young"], True, [], {}),
     ("parse_2026_general_hart_canvass.py", [
         "DeWitt", "Gaines", "Llano", "Palo Pinto", "Randall", "San Jacinto", "Van Zandt",
-        "Waller"], True, [], {}),
+        "Waller", "Fannin", "Nueces"], True, [], {}),
     ("parse_2026_general_electionware.py", [
         "Anderson", "Bell", "Bowie", "Calhoun", "Camp", "Clay", "Collin", "Comal", "Cooke",
         "El Paso", "Fayette", "Hemphill", "Henderson", "Houston", "Howard", "Hutchinson", "Jasper",
         "Jeff Davis", "Jones", "Limestone", "Navarro", "Oldham", "Reeves", "Sherman", "Starr",
-        "Sutton", "Walker", "Washington", "Wilson"], True, [], {}),
+        "Sutton", "Walker", "Washington", "Wilson", "Armstrong", "Bexar", "Gonzales",
+        "Pecos"], True, [], {}),
     ("parse_2026_general_electionware.py", ["Atascosa"], True, ["--merge-dups"], {}),
     ("parse_2026_general_electionware.py", ["Smith"], True, [], {"REBUILD_CHARS": "1"}),
     ("parse_2026_general_xlsx_ew.py", [
         "Bastrop", "Fort Bend", "Galveston", "Gregg", "Hood", "Kendall", "Parker", "Rockwall",
-        "Travis"], True, [], {}),
+        "Travis", "Jefferson", "Kaufman", "Midland", "Rusk", "Victoria", "Williamson"], True, [], {}),
     ("parse_2026_general_custom_table_xlsx.py", ["Ellis"], True, [], {}),
     ("parse_2026_general_custom_table_pdf.py", ["Caldwell", "Grayson"], True, [], {}),
     # scanned PDFs: PaddleOCR text (ocr_2026.py, DESKEW=1 ABS_COLS=1 --formfeed), then ocr_cleanup
-    ("parse_2026_general_electionware.py", ["Briscoe", "Ochiltree", "Stonewall", "Blanco", "Edwards", "Somervell", "Fisher", "Mitchell", "Winkler", "Lynn", "Moore", "Parmer", "Nolan", "Scurry", "Kenedy", "Bosque", "Leon", "Kleberg", "Austin", "Colorado"], True, [], {"OCR": "1"}),
+    ("parse_2026_general_electionware.py", ["Briscoe", "Ochiltree", "Stonewall", "Blanco", "Edwards", "Somervell", "Fisher", "Mitchell", "Winkler", "Lynn", "Moore", "Parmer", "Nolan", "Scurry", "Kenedy", "Bosque", "Leon", "Kleberg", "Austin", "Colorado", "Bailey"], True, [], {"OCR": "1"}),
     # scanned Hart 'Precinct Results Report' PDFs, same OCR text + cleanup
     ("parse_2026_general_hart_ocr.py", ["Irion", "Jim Hogg", "Dickens", "Brown"], True, [], {"OCR": "1"}),
     ("parse_2026_general_brewster.py", ["Brewster"], False, [], {}),
     ("parse_2026_general_childress.py", ["Childress"], False, [], {}),
     ("parse_2026_general_collingsworth.py", ["Collingsworth"], False, [], {}),
     ("parse_2026_general_denton.py", ["Denton"], False, [], {}),
+    ("parse_2026_general_denton.py", ["Hunt"], False, [], {"COUNTY_LAST": "1"}),
     ("parse_2026_general_franklin.py", ["Franklin"], False, [], {}),
     ("parse_2026_general_glasscock.py", ["Glasscock"], False, [], {}),
     ("parse_2026_general_newton.py", ["Newton"], False, [], {}),
     ("parse_2026_general_terrell.py", ["Terrell"], False, [], {}),
     ("parse_2026_general_trinity.py", ["Trinity"], False, [], {}),
+    # scanned reports with their own parser, from the OCR text or its boxes (no ocr_cleanup)
+    ("parse_2026_general_loving.py", ["Loving"], False, [], {"OCR_FILE": ".ocr.txt"}),
+    ("parse_2026_general_panola.py", ["Panola"], False, [], {"OCR_FILE": ".items.json"}),
+    # scanned reports transcribed from their page images into vision_txt/
+    ("parse_2026_general_johnson.py", ["Johnson"], False, [], {"VISION": "1"}),
+    ("parse_2026_vision.py", ["Dimmit", "Garza", "Hardeman", "Lampasas", "Lavaca", "Milam", "Mills",
+        "Rains", "Sabine", "Ward"], False, [], {"VISION": "1"}),
 ]
 
 
 # source files whose names misspell the county
-FILE_NAME = {"Matagorda": "Matagoda County", "San Jacinto": "San Jacinto"}
+FILE_NAME = {}
 
 
 def sources(county):
@@ -89,10 +99,21 @@ def run(job):
     script, county, takes_c, extra, env = job
     env = dict(env)
     ocr = env.pop("OCR", None)
+    ocr_file = env.pop("OCR_FILE", None)
+    vision = env.pop("VISION", None)
+    county_last = env.pop("COUNTY_LAST", None)
     cmd = ["uv", "run", "python3", os.path.join(HERE, script)]
     if takes_c:
         cmd += ["-c", county]
-    cmd += extra + (ocr_sources(county) if ocr else sources(county))
+    if ocr:
+        files = ocr_sources(county)
+    elif ocr_file:
+        files = [os.path.join(OCR, os.path.splitext(os.path.basename(f))[0]) + ocr_file for f in sources(county)]
+    elif vision:
+        files = [os.path.join(HERE, "vision_txt", county.lower().replace(" ", "_") + "_general_2026.txt")]
+    else:
+        files = sources(county)
+    cmd += extra + files + ([county] if county_last else [])
     r = subprocess.run(cmd, capture_output=True, text=True, env={**os.environ, **env})
     out = (r.stdout + r.stderr).strip().splitlines()
     if ocr and r.returncode == 0:

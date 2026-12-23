@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Parse the Denton County fixed-width text export (Electionware table layout)
+"""Parse the Denton/Hunt County fixed-width text export (Electionware table layout)
 for the November 3, 2026 Texas general election.
 
 Every field is 30 characters wide. The file is a sequence of blocks separated by
@@ -11,7 +11,7 @@ Choice Total | ... | Total'), precinct rows and a 'Totals:' row. The file has
 no party labels.
 
 Usage:
-  uv run python3 python-parsers/parse_2026_general_denton.py SOURCE.txt
+  uv run python3 python-parsers/parse_2026_general_denton.py SOURCE.txt [COUNTY]
 """
 
 import os
@@ -32,6 +32,7 @@ def fields(line):
 
 
 def main():
+    county = sys.argv[2] if len(sys.argv) > 2 else "Denton"
     lines = open(sys.argv[1], encoding="latin-1").read().replace("\r", "").split("\n")
     blocks, cur = [], []
     for ln in lines:
@@ -94,9 +95,9 @@ def main():
     out_rows = [r for p in by for r in by[p]]
     for kind, s in anomalies[:20]:
         print(f"  ANOMALY {kind}: {s}")
-    bad = check_rows(out_rows, "Denton")
-    out, n = write_rows("Denton", out_rows)
-    print(f"Denton: {n} rows, {len(anomalies)} anomalies, {bad} sum mismatches -> {out}")
+    bad = check_rows(out_rows, county)
+    out, n = write_rows(county, out_rows)
+    print(f"{county}: {n} rows, {len(anomalies)} anomalies, {bad} sum mismatches -> {out}")
 
 
 if __name__ == "__main__":

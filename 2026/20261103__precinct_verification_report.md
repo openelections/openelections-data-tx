@@ -7,12 +7,36 @@ SOS County by County Canvass (`2026/20261103__tx__general__county.csv`), using
 ## Summary
 
 Precinct files summed to county level and compared with the canvass, after the
-name fixes below: 130 precinct files, 8,168 candidate totals compared, 7,818 match
-(95.7%). 24 counties still differ (350 candidate rows). The 124 counties without a
-precinct file are not compared. Missing so far: Foard, Grimes, King and Willbarger
-(rotated canvass scans), Val Verde (Custom Table scan), Borden (hand grid), Angelina
-(OCR Custom Table by polling location). Stephens' source is the March primary, so it
-has no general file.
+name fixes below: 164 precinct files, 10,362 candidate totals compared, 9,999 match
+(96.5%). 32 counties still differ. The 90 counties without a precinct file are not
+compared. Sources on hand but not parsed: Foard, Grimes, King and Wilbarger (rotated
+canvass scans), Val Verde (Custom Table scan), Borden (hand grid), Angelina (OCR
+Custom Table by polling location). Stephens' source is the March primary, so it has
+no general file.
+
+### Added December 23, 2026
+
+34 counties: Armstrong, Bailey, Bexar, Coryell, Dimmit, Fannin, Garza, Gonzales,
+Hardeman, Hunt, Jefferson, Johnson, Kaufman, La Salle, Lampasas, Lavaca, Loving,
+Marion, Midland, Milam, Mills, Montgomery, Nueces, Panola, Pecos, Polk, Rains, Rusk,
+Sabine, San Patricio, Victoria, Ward, Williamson, Young. 26 match the canvass in full. In the
+other 8 the precinct file follows the county's report:
+
+| County | Candidate | Precinct file | Canvass |
+|---|---|---|---|
+| Hunt | Avery Ayers (W) / Edward Earl Giles (W) | 21 / 19 | 7 / 2 |
+| Kaufman | Ken Paxton | 30,176 | 30,177 |
+| Lampasas | Arturo Espinosa (W), Lt. Governor | 1 | 0 |
+| Loving | Pat Dixon / Kyle Hawkins | 2 / 42 | 3 / 52 |
+| Nueces | Zul Mohamed (W) / Jade Simmons (W) | 3 / 12 | 12 / 3 |
+| Panola | April Farris | 6,602 | 6,603 |
+| Sabine | Nate Sheets | 3,639 | 3,667 |
+| Ward | Pat Dixon / Bo French / Chari Kelly | 45 / 1,799 / 623 | 42 / 1,796 / 638 |
+
+Source limits: Milam has totals only (no vote types). Rains' report covers 10 of 11
+polling places, though its totals match the canvass. Rains, Milam, Sabine and Lampasas
+print 0 registered voters. Garza's report lacks absentee votes in many races of
+precincts 1-5, but still matches the canvass.
 
 ## Fixed
 
