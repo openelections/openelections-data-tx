@@ -134,7 +134,7 @@ Tyler,Precinct 2,"Judge, Ct of Crim App",8,REP,Lee Finley,467,24,386,57
 Tyler,Precinct 2,"Judge, Ct of Crim App",8,DEM,Chika Anyiam,179,5,130,44
 Tyler,Precinct 2,"Judge, Ct of Crim App",8,,Over Votes,0,0,0,0
 Tyler,Precinct 2,"Judge, Ct of Crim App",8,,Under Votes,40,2,28,10
-Tyler,Prec Precinct 2,State Representative,9,REP,Trent Ashby,522,24,418,80
+Tyler,Precinct 2,State Representative,9,REP,Trent Ashby,522,24,418,80
 Tyler,Precinct 2,State Representative,9,,Over Votes,0,0,0,0
 Tyler,Precinct 2,State Representative,9,,Under Votes,164,7,126,31
 Tyler,Precinct 2,"Justice, 9th Ct of App Dist",3,REP,Leanne Johnson,502,24,407,71
@@ -165,12 +165,12 @@ Tyler,Precinct 2,Alderman Place 4 City of Woodville,,,Mike Cabaniss,91,4,71,16
 Tyler,Precinct 2,Alderman Place 4 City of Woodville,,,Morgan Hoskins,78,5,55,18
 Tyler,Precinct 2,Alderman Place 4 City of Woodville,,,Over Votes,0,0,0,0
 Tyler,Precinct 2,Alderman Place 4 City of Woodville,,,Under Votes,97,5,67,25
-Tyler,Precinct 2,Proposition 1 Local District Livestock,,Against,Against,494,23,407,64
-Tyler,Precinct 2,Proposition 1 Local District Livestock,,For,For,120,3,85,32
+Tyler,Precinct 2,Proposition 1 Local District Livestock,,,Against,494,23,407,64
+Tyler,Precinct 2,Proposition 1 Local District Livestock,,,For,120,3,85,32
 Tyler,Precinct 2,Proposition 1 Local District Livestock,,,Over Votes,1,0,0,1
 Tyler,Precinct 2,Proposition 1 Local District Livestock,,,Under Votes,60,3,43,14
-Tyler,Precinct 2,Proposition 2 Local District Livestock,,For,For,377,16,307,54
-Tyler,Precinct 2,Proposition 2 Local District Livestock,,Against,Against,163,10,120,33
+Tyler,Precinct 2,Proposition 2 Local District Livestock,,,For,377,16,307,54
+Tyler,Precinct 2,Proposition 2 Local District Livestock,,,Against,163,10,120,33
 Tyler,Precinct 2,Proposition 2 Local District Livestock,,,Over Votes,0,0,0,0
 Tyler,Precinct 2,Proposition 2 Local District Livestock,,,Under Votes,135,3,108,24
 Tyler,Precinct 3,Registered Voters,,,,1585,,,
@@ -630,12 +630,12 @@ Tyler,Precinct 7,County Tax Assessor-Collector,,,Under Votes,70,1,48,21
 Tyler,Precinct 7,Constable,2,REP,Casey R. Whitworth,426,16,267,143
 Tyler,Precinct 7,Constable,2,,Over Votes,0,0,0,0
 Tyler,Precinct 7,Constable,2,,Under Votes,65,2,45,18
-Tyler,Precinct 7,Proposition 1 Local District Livestock,,Against,Against,369,17,228,124
-Tyler,Precinct 7,Proposition 1 Local District Livestock,,For,For,92,0,65,27
+Tyler,Precinct 7,Proposition 1 Local District Livestock,,,Against,369,17,228,124
+Tyler,Precinct 7,Proposition 1 Local District Livestock,,,For,92,0,65,27
 Tyler,Precinct 7,Proposition 1 Local District Livestock,,,Over Votes,1,0,0,1
 Tyler,Precinct 7,Proposition 1 Local District Livestock,,,Under Votes,23,1,13,9
-Tyler,Precinct 7,Proposition 2 Local District Livestock,,For,For,317,15,196,106
-Tyler,Precinct 7,Proposition 2 Local District Livestock,,Against,Against,101,2,62,37
+Tyler,Precinct 7,Proposition 2 Local District Livestock,,,For,317,15,196,106
+Tyler,Precinct 7,Proposition 2 Local District Livestock,,,Against,101,2,62,37
 Tyler,Precinct 7,Proposition 2 Local District Livestock,,,Over Votes,0,0,0,0
 Tyler,Precinct 7,Proposition 2 Local District Livestock,,,Under Votes,67,1,48,18
 Tyler,Precinct 8,Registered Voters,,,,208,,,
@@ -718,12 +718,12 @@ Tyler,Precinct 8,Board of Trustees Colmesneil ISD,,,Donna Davis Lee,7,0,2,5
 Tyler,Precinct 8,Board of Trustees Colmesneil ISD,,,Nicholas Young,2,0,0,2
 Tyler,Precinct 8,Board of Trustees Colmesneil ISD,,,Over Votes,2,2,0,0
 Tyler,Precinct 8,Board of Trustees Colmesneil ISD,,,Under Votes,59,1,48,10
-Tyler,Precinct 8,Proposition 1 Local District Livestock,,Against,Against,120,4,81,35
-Tyler,Precinct 8,Proposition 1 Local District Livestock,,For,For,31,0,21,10
+Tyler,Precinct 8,Proposition 1 Local District Livestock,,,Against,120,4,81,35
+Tyler,Precinct 8,Proposition 1 Local District Livestock,,,For,31,0,21,10
 Tyler,Precinct 8,Proposition 1 Local District Livestock,,,Over Votes,0,0,0,0
 Tyler,Precinct 8,Proposition 1 Local District Livestock,,,Under Votes,10,1,6,3
-Tyler,Precinct 8,Proposition 2 Local District Livestock,,For,For,92,3,57,32
-Tyler,Precinct 8,Proposition 2 Local District Livestock,,Against,Against,35,0,23,12
+Tyler,Precinct 8,Proposition 2 Local District Livestock,,,For,92,3,57,32
+Tyler,Precinct 8,Proposition 2 Local District Livestock,,,Against,35,0,23,12
 Tyler,Precinct 8,Proposition 2 Local District Livestock,,,Over Votes,0,0,0,0
 Tyler,Precinct 8,Proposition 2 Local District Livestock,,,Under Votes,34,2,28,4
 Tyler,Precinct 9,Registered Voters,,,,518,,,
@@ -1026,7 +1026,7 @@ Tyler,Precinct 13,"Judge, Ct of Crim App",7,,Under Votes,24,0,12,12
 Tyler,Precinct 13,"Judge, Ct of Crim App",8,REP,Lee Finley,346,12,210,124
 Tyler,Precinct 13,"Judge, Ct of Crim App",8,DEM,Chika Anyiam,43,3,30,10
 Tyler,Precinct 13,"Judge, Ct of Crim App",8,,Over Votes,0,0,0,0
-Tyler,Precinct 13,"Judge, Ct of Crim App",8,,Under Votes,18,0,18,10
+Tyler,Precinct 13,"Judge, Ct of Crim App",8,,Under Votes,18,0,8,10
 Tyler,Precinct 13,State Representative,9,REP,Trent Ashby,352,13,212,127
 Tyler,Precinct 13,State Representative,9,,Over Votes,0,0,0,0
 Tyler,Precinct 13,State Representative,9,,Under Votes,55,2,36,17
@@ -1102,7 +1102,7 @@ Tyler,Precinct 14,"Judge, Ct of Crim App",7,,Under Votes,74,3,38,33
 Tyler,Precinct 14,"Judge, Ct of Crim App",8,REP,Lee Finley,1062,17,643,402
 Tyler,Precinct 14,"Judge, Ct of Crim App",8,DEM,Chika Anyiam,82,5,51,26
 Tyler,Precinct 14,"Judge, Ct of Crim App",8,,Over Votes,0,0,0,0
-Tyler,Precinct 14,"Judge, Ct of Crim App",8,,Under Votes,60,2,25,25
+Tyler,Precinct 14,"Judge, Ct of Crim App",8,,Under Votes,60,2,33,25
 Tyler,Precinct 14,State Representative,9,REP,Trent Ashby,1086,19,657,410
 Tyler,Precinct 14,State Representative,9,,Over Votes,0,0,0,0
 Tyler,Precinct 14,State Representative,9,,Under Votes,118,5,70,43
@@ -1227,8 +1227,8 @@ Tyler,Precinct 15,Board of Trustees Warren ISD,5,,Mitch Flowers,102,2,37,63
 Tyler,Precinct 15,Board of Trustees Warren ISD,5,,Wayne Pratt,98,2,40,56
 Tyler,Precinct 15,Board of Trustees Warren ISD,5,,Over Votes,2,0,0,2
 Tyler,Precinct 15,Board of Trustees Warren ISD,5,,Under Votes,237,8,83,146
-Tyler,Precinct 15,Proposition 1 Local District Livestock,,Against,Against,544,18,429,97
-Tyler,Precinct 15,Proposition 1 Local District Livestock,,For,For,163,0,125,38
+Tyler,Precinct 15,Proposition 1 Local District Livestock,,,Against,544,18,429,97
+Tyler,Precinct 15,Proposition 1 Local District Livestock,,,For,163,0,125,38
 Tyler,Precinct 15,Proposition 1 Local District Livestock,,,Over Votes,1,0,1,0
 Tyler,Precinct 15,Proposition 1 Local District Livestock,,,Under Votes,62,1,51,10
 Tyler,Precinct 16,Registered Voters,,,,724,,,
@@ -1316,7 +1316,7 @@ Tyler,Precinct 16,Board of Trustees Warren ISD,5,,Wayne Pratt,66,0,45,21
 Tyler,Precinct 16,Board of Trustees Warren ISD,5,,Over Votes,0,0,0,0
 Tyler,Precinct 16,Board of Trustees Warren ISD,5,,Under Votes,103,7,60,36
 Tyler,Precinct 17,Registered Voters,,,,735,,,
-Tyler,Precinct 17,Ballots Cast,,,,479,21,372,84
+Tyler,Precinct 17,Ballots Cast,,,,477,21,372,84
 Tyler,Precinct 17,Ballots Cast Blank,,,,0,0,0,0
 Tyler,Precinct 17,President,,REP,Donald J. Trump,378,10,304,64
 Tyler,Precinct 17,President,,DEM,Kamala D. Harris,93,11,62,20

@@ -2,10 +2,10 @@ county,precinct,office,district,party,candidate,votes,absentee,early_voting,elec
 Bowie,1A,Registered Voters,,,,1279,,,,,
 Bowie,1A,Ballots Cast,,,,259,27,151,80,0,1
 Bowie,1A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,1A,U.S. House,,REP,Nathaniel Moran,48,4,27,17,0,0
-Bowie,1A,U.S. House,,DEM,Jrmar (JJ) Jefferson,204,23,121,59,0,1
-Bowie,1A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,1A,U.S. House,,,Under Votes,7,0,3,4,0,0
+Bowie,1A,U.S. House,1,REP,Nathaniel Moran,48,4,27,17,0,0
+Bowie,1A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,204,23,121,59,0,1
+Bowie,1A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,1A,U.S. House,1,,Under Votes,7,0,3,4,0,0
 Bowie,1A,Governor,,REP,Greg Abbott,55,5,28,22,0,0
 Bowie,1A,Governor,,DEM,Beto O'Rourke,193,20,118,54,0,1
 Bowie,1A,Governor,,LIB,Mark Tippetts,1,0,1,0,0,0
@@ -82,10 +82,10 @@ Bowie,1A,PROPOSITION B TISD,,,Under Votes,16,0,12,4,0,0
 Bowie,1B,Registered Voters,,,,1308,,,,,
 Bowie,1B,Ballots Cast,,,,374,17,218,135,1,3
 Bowie,1B,Ballots Cast - Blank,,,,1,0,1,0,0,0
-Bowie,1B,U.S. House,,REP,Nathaniel Moran,120,1,64,55,0,0
-Bowie,1B,U.S. House,,DEM,Jrmar (JJ) Jefferson,244,15,148,78,1,2
-Bowie,1B,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,1B,U.S. House,,,Under Votes,10,1,6,2,0,1
+Bowie,1B,U.S. House,1,REP,Nathaniel Moran,120,1,64,55,0,0
+Bowie,1B,U.S. House,1,DEM,Jrmar (JJ) Jefferson,244,15,148,78,1,2
+Bowie,1B,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,1B,U.S. House,1,,Under Votes,10,1,6,2,0,1
 Bowie,1B,Governor,,REP,Greg Abbott,128,2,68,58,0,0
 Bowie,1B,Governor,,DEM,Beto O'Rourke,233,14,142,76,1,0
 Bowie,1B,Governor,,LIB,Mark Tippetts,3,0,2,0,0,1
@@ -162,10 +162,10 @@ Bowie,1B,PROPOSITION B TISD,,,Under Votes,2,0,0,2,0,0
 Bowie,2A,Registered Voters,,,,1237,,,,,
 Bowie,2A,Ballots Cast,,,,385,41,211,132,0,1
 Bowie,2A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,2A,U.S. House,,REP,Nathaniel Moran,111,7,59,45,0,0
-Bowie,2A,U.S. House,,DEM,Jrmar (JJ) Jefferson,269,34,148,86,0,1
-Bowie,2A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,2A,U.S. House,,,Under Votes,5,0,4,1,0,0
+Bowie,2A,U.S. House,1,REP,Nathaniel Moran,111,7,59,45,0,0
+Bowie,2A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,269,34,148,86,0,1
+Bowie,2A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,2A,U.S. House,1,,Under Votes,5,0,4,1,0,0
 Bowie,2A,Governor,,REP,Greg Abbott,115,7,59,49,0,0
 Bowie,2A,Governor,,DEM,Beto O'Rourke,264,33,148,82,0,1
 Bowie,2A,Governor,,LIB,Mark Tippetts,2,0,1,1,0,0
@@ -234,10 +234,10 @@ Bowie,2A,"Member, State Board of Education",,,Under Votes,9,3,5,1,0,0
 Bowie,2B,Registered Voters,,,,500,,,,,
 Bowie,2B,Ballots Cast,,,,142,4,95,41,1,1
 Bowie,2B,Ballots Cast - Blank,,,,1,0,1,0,0,0
-Bowie,2B,U.S. House,,REP,Nathaniel Moran,45,0,32,12,0,1
-Bowie,2B,U.S. House,,DEM,Jrmar (JJ) Jefferson,95,4,62,28,1,0
-Bowie,2B,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,2B,U.S. House,,,Under Votes,2,0,1,1,0,0
+Bowie,2B,U.S. House,1,REP,Nathaniel Moran,45,0,32,12,0,1
+Bowie,2B,U.S. House,1,DEM,Jrmar (JJ) Jefferson,95,4,62,28,1,0
+Bowie,2B,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,2B,U.S. House,1,,Under Votes,2,0,1,1,0,0
 Bowie,2B,Governor,,REP,Greg Abbott,49,1,34,14,0,0
 Bowie,2B,Governor,,DEM,Beto O'Rourke,91,3,59,27,1,1
 Bowie,2B,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -314,10 +314,10 @@ Bowie,2B,PROPOSITION B TISD,,,Under Votes,4,1,1,2,0,0
 Bowie,2C,Registered Voters,,,,1445,,,,,
 Bowie,2C,Ballots Cast,,,,291,33,179,79,0,0
 Bowie,2C,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,2C,U.S. House,,REP,Nathaniel Moran,37,1,25,11,0,0
-Bowie,2C,U.S. House,,DEM,Jrmar (JJ) Jefferson,249,31,152,66,0,0
-Bowie,2C,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,2C,U.S. House,,,Under Votes,5,1,2,2,0,0
+Bowie,2C,U.S. House,1,REP,Nathaniel Moran,37,1,25,11,0,0
+Bowie,2C,U.S. House,1,DEM,Jrmar (JJ) Jefferson,249,31,152,66,0,0
+Bowie,2C,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,2C,U.S. House,1,,Under Votes,5,1,2,2,0,0
 Bowie,2C,Governor,,REP,Greg Abbott,44,2,33,9,0,0
 Bowie,2C,Governor,,DEM,Beto O'Rourke,233,29,137,67,0,0
 Bowie,2C,Governor,,LIB,Mark Tippetts,4,1,2,1,0,0
@@ -394,10 +394,10 @@ Bowie,2C,PROPOSITION B TISD,,,Under Votes,18,3,13,2,0,0
 Bowie,2D,Registered Voters,,,,101,,,,,
 Bowie,2D,Ballots Cast,,,,17,2,4,11,0,0
 Bowie,2D,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,2D,U.S. House,,REP,Nathaniel Moran,7,0,2,5,0,0
-Bowie,2D,U.S. House,,DEM,Jrmar (JJ) Jefferson,10,2,2,6,0,0
-Bowie,2D,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,2D,U.S. House,,,Under Votes,0,0,0,0,0,0
+Bowie,2D,U.S. House,1,REP,Nathaniel Moran,7,0,2,5,0,0
+Bowie,2D,U.S. House,1,DEM,Jrmar (JJ) Jefferson,10,2,2,6,0,0
+Bowie,2D,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,2D,U.S. House,1,,Under Votes,0,0,0,0,0,0
 Bowie,2D,Governor,,REP,Greg Abbott,8,0,2,6,0,0
 Bowie,2D,Governor,,DEM,Beto O'Rourke,9,2,2,5,0,0
 Bowie,2D,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -474,10 +474,10 @@ Bowie,2D,PROPOSITION B TISD,,,Under Votes,2,0,0,2,0,0
 Bowie,3A,Registered Voters,,,,1417,,,,,
 Bowie,3A,Ballots Cast,,,,596,20,318,258,0,0
 Bowie,3A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,3A,U.S. House,,REP,Nathaniel Moran,398,10,200,188,0,0
-Bowie,3A,U.S. House,,DEM,Jrmar (JJ) Jefferson,188,9,115,64,0,0
-Bowie,3A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,3A,U.S. House,,,Under Votes,10,1,3,6,0,0
+Bowie,3A,U.S. House,1,REP,Nathaniel Moran,398,10,200,188,0,0
+Bowie,3A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,188,9,115,64,0,0
+Bowie,3A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,3A,U.S. House,1,,Under Votes,10,1,3,6,0,0
 Bowie,3A,Governor,,REP,Greg Abbott,401,9,203,189,0,0
 Bowie,3A,Governor,,DEM,Beto O'Rourke,182,10,108,64,0,0
 Bowie,3A,Governor,,LIB,Mark Tippetts,8,0,5,3,0,0
@@ -554,10 +554,10 @@ Bowie,3A,PROPOSITION B TISD,,,Under Votes,10,1,5,4,0,0
 Bowie,3B,Registered Voters,,,,1616,,,,,
 Bowie,3B,Ballots Cast,,,,343,19,174,150,0,0
 Bowie,3B,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,3B,U.S. House,,REP,Nathaniel Moran,173,4,89,80,0,0
-Bowie,3B,U.S. House,,DEM,Jrmar (JJ) Jefferson,163,14,82,67,0,0
-Bowie,3B,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,3B,U.S. House,,,Under Votes,7,1,3,3,0,0
+Bowie,3B,U.S. House,1,REP,Nathaniel Moran,173,4,89,80,0,0
+Bowie,3B,U.S. House,1,DEM,Jrmar (JJ) Jefferson,163,14,82,67,0,0
+Bowie,3B,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,3B,U.S. House,1,,Under Votes,7,1,3,3,0,0
 Bowie,3B,Governor,,REP,Greg Abbott,175,5,87,83,0,0
 Bowie,3B,Governor,,DEM,Beto O'Rourke,161,14,83,64,0,0
 Bowie,3B,Governor,,LIB,Mark Tippetts,1,0,1,0,0,0
@@ -634,10 +634,10 @@ Bowie,3B,PROPOSITION B TISD,,,Under Votes,10,1,6,3,0,0
 Bowie,4A,Registered Voters,,,,1116,,,,,
 Bowie,4A,Ballots Cast,,,,325,19,192,114,0,0
 Bowie,4A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,4A,U.S. House,,REP,Nathaniel Moran,149,4,87,58,0,0
-Bowie,4A,U.S. House,,DEM,Jrmar (JJ) Jefferson,173,15,102,56,0,0
-Bowie,4A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,4A,U.S. House,,,Under Votes,3,0,3,0,0,0
+Bowie,4A,U.S. House,1,REP,Nathaniel Moran,149,4,87,58,0,0
+Bowie,4A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,173,15,102,56,0,0
+Bowie,4A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,4A,U.S. House,1,,Under Votes,3,0,3,0,0,0
 Bowie,4A,Governor,,REP,Greg Abbott,149,3,85,61,0,0
 Bowie,4A,Governor,,DEM,Beto O'Rourke,166,16,102,48,0,0
 Bowie,4A,Governor,,LIB,Mark Tippetts,7,0,4,3,0,0
@@ -714,10 +714,10 @@ Bowie,4A,PROPOSITION B TISD,,,Under Votes,10,3,3,4,0,0
 Bowie,4B,Registered Voters,,,,1300,,,,,
 Bowie,4B,Ballots Cast,,,,648,31,402,212,0,3
 Bowie,4B,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,4B,U.S. House,,REP,Nathaniel Moran,444,19,275,149,0,1
-Bowie,4B,U.S. House,,DEM,Jrmar (JJ) Jefferson,195,12,121,60,0,2
-Bowie,4B,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,4B,U.S. House,,,Under Votes,9,0,6,3,0,0
+Bowie,4B,U.S. House,1,REP,Nathaniel Moran,444,19,275,149,0,1
+Bowie,4B,U.S. House,1,DEM,Jrmar (JJ) Jefferson,195,12,121,60,0,2
+Bowie,4B,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,4B,U.S. House,1,,Under Votes,9,0,6,3,0,0
 Bowie,4B,Governor,,REP,Greg Abbott,445,20,278,146,0,1
 Bowie,4B,Governor,,DEM,Beto O'Rourke,194,11,121,60,0,2
 Bowie,4B,Governor,,LIB,Mark Tippetts,6,0,2,4,0,0
@@ -794,10 +794,10 @@ Bowie,4B,PROPOSITION B TISD,,,Under Votes,21,2,15,4,0,0
 Bowie,4C,Registered Voters,,,,1014,,,,,
 Bowie,4C,Ballots Cast,,,,328,24,191,113,0,0
 Bowie,4C,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,4C,U.S. House,,REP,Nathaniel Moran,159,14,101,44,0,0
-Bowie,4C,U.S. House,,DEM,Jrmar (JJ) Jefferson,165,9,89,67,0,0
-Bowie,4C,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,4C,U.S. House,,,Under Votes,4,1,1,2,0,0
+Bowie,4C,U.S. House,1,REP,Nathaniel Moran,159,14,101,44,0,0
+Bowie,4C,U.S. House,1,DEM,Jrmar (JJ) Jefferson,165,9,89,67,0,0
+Bowie,4C,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,4C,U.S. House,1,,Under Votes,4,1,1,2,0,0
 Bowie,4C,Governor,,REP,Greg Abbott,160,14,102,44,0,0
 Bowie,4C,Governor,,DEM,Beto O'Rourke,159,9,85,65,0,0
 Bowie,4C,Governor,,LIB,Mark Tippetts,3,1,0,2,0,0
@@ -874,10 +874,10 @@ Bowie,4C,PROPOSITION B TISD,,,Under Votes,10,2,5,3,0,0
 Bowie,4D,Registered Voters,,,,44,,,,,
 Bowie,4D,Ballots Cast,,,,16,0,7,9,0,0
 Bowie,4D,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,4D,U.S. House,,REP,Nathaniel Moran,11,0,7,4,0,0
-Bowie,4D,U.S. House,,DEM,Jrmar (JJ) Jefferson,5,0,0,5,0,0
-Bowie,4D,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,4D,U.S. House,,,Under Votes,0,0,0,0,0,0
+Bowie,4D,U.S. House,1,REP,Nathaniel Moran,11,0,7,4,0,0
+Bowie,4D,U.S. House,1,DEM,Jrmar (JJ) Jefferson,5,0,0,5,0,0
+Bowie,4D,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,4D,U.S. House,1,,Under Votes,0,0,0,0,0,0
 Bowie,4D,Governor,,REP,Greg Abbott,12,0,7,5,0,0
 Bowie,4D,Governor,,DEM,Beto O'Rourke,4,0,0,4,0,0
 Bowie,4D,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -954,10 +954,10 @@ Bowie,4D,PROPOSITION B TISD,,,Under Votes,0,0,0,0,0,0
 Bowie,5A,Registered Voters,,,,275,,,,,
 Bowie,5A,Ballots Cast,,,,98,3,60,35,0,0
 Bowie,5A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,5A,U.S. House,,REP,Nathaniel Moran,56,2,34,20,0,0
-Bowie,5A,U.S. House,,DEM,Jrmar (JJ) Jefferson,40,1,25,14,0,0
-Bowie,5A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,5A,U.S. House,,,Under Votes,2,0,1,1,0,0
+Bowie,5A,U.S. House,1,REP,Nathaniel Moran,56,2,34,20,0,0
+Bowie,5A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,40,1,25,14,0,0
+Bowie,5A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,5A,U.S. House,1,,Under Votes,2,0,1,1,0,0
 Bowie,5A,Governor,,REP,Greg Abbott,60,1,36,23,0,0
 Bowie,5A,Governor,,DEM,Beto O'Rourke,36,0,24,12,0,0
 Bowie,5A,Governor,,LIB,Mark Tippetts,1,1,0,0,0,0
@@ -1034,10 +1034,10 @@ Bowie,5A,PROPOSITION B TISD,,,Under Votes,4,0,2,2,0,0
 Bowie,5B,Registered Voters,,,,2,,,,,
 Bowie,5B,Ballots Cast,,,,0,0,0,0,0,0
 Bowie,5B,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,5B,U.S. House,,REP,Nathaniel Moran,0,0,0,0,0,0
-Bowie,5B,U.S. House,,DEM,Jrmar (JJ) Jefferson,0,0,0,0,0,0
-Bowie,5B,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,5B,U.S. House,,,Under Votes,0,0,0,0,0,0
+Bowie,5B,U.S. House,1,REP,Nathaniel Moran,0,0,0,0,0,0
+Bowie,5B,U.S. House,1,DEM,Jrmar (JJ) Jefferson,0,0,0,0,0,0
+Bowie,5B,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,5B,U.S. House,1,,Under Votes,0,0,0,0,0,0
 Bowie,5B,Governor,,REP,Greg Abbott,0,0,0,0,0,0
 Bowie,5B,Governor,,DEM,Beto O'Rourke,0,0,0,0,0,0
 Bowie,5B,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -1114,10 +1114,10 @@ Bowie,5B,PROPOSITION B TISD,,,Under Votes,0,0,0,0,0,0
 Bowie,5C,Registered Voters,,,,5011,,,,,
 Bowie,5C,Ballots Cast,,,,2397,113,"1,458",822,2,2
 Bowie,5C,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,5C,U.S. House,,REP,Nathaniel Moran,1895,71,"1,148",673,2,1
-Bowie,5C,U.S. House,,DEM,Jrmar (JJ) Jefferson,475,38,298,138,0,1
-Bowie,5C,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,5C,U.S. House,,,Under Votes,27,4,12,11,0,0
+Bowie,5C,U.S. House,1,REP,Nathaniel Moran,1895,71,"1,148",673,2,1
+Bowie,5C,U.S. House,1,DEM,Jrmar (JJ) Jefferson,475,38,298,138,0,1
+Bowie,5C,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,5C,U.S. House,1,,Under Votes,27,4,12,11,0,0
 Bowie,5C,Governor,,REP,Greg Abbott,1883,72,"1,136",673,1,1
 Bowie,5C,Governor,,DEM,Beto O'Rourke,480,40,305,134,0,1
 Bowie,5C,Governor,,LIB,Mark Tippetts,19,1,10,8,0,0
@@ -1194,10 +1194,10 @@ Bowie,5C,PROPOSITION B TISD,,,Under Votes,10,2,7,1,0,0
 Bowie,6A,Registered Voters,,,,2431,,,,,
 Bowie,6A,Ballots Cast,,,,1146,62,694,387,0,3
 Bowie,6A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,6A,U.S. House,,REP,Nathaniel Moran,836,38,509,287,0,2
-Bowie,6A,U.S. House,,DEM,Jrmar (JJ) Jefferson,293,20,178,94,0,1
-Bowie,6A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,6A,U.S. House,,,Under Votes,17,4,7,6,0,0
+Bowie,6A,U.S. House,1,REP,Nathaniel Moran,836,38,509,287,0,2
+Bowie,6A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,293,20,178,94,0,1
+Bowie,6A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,6A,U.S. House,1,,Under Votes,17,4,7,6,0,0
 Bowie,6A,Governor,,REP,Greg Abbott,831,41,501,287,0,2
 Bowie,6A,Governor,,DEM,Beto O'Rourke,296,21,187,87,0,1
 Bowie,6A,Governor,,LIB,Mark Tippetts,8,0,3,5,0,0
@@ -1274,10 +1274,10 @@ Bowie,6A,PROPOSITION B TISD,,,Under Votes,21,1,10,10,0,0
 Bowie,6B,Registered Voters,,,,2246,,,,,
 Bowie,6B,Ballots Cast,,,,1186,41,768,372,4,1
 Bowie,6B,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,6B,U.S. House,,REP,Nathaniel Moran,923,21,617,283,1,1
-Bowie,6B,U.S. House,,DEM,Jrmar (JJ) Jefferson,249,18,142,86,3,0
-Bowie,6B,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,6B,U.S. House,,,Under Votes,14,2,9,3,0,0
+Bowie,6B,U.S. House,1,REP,Nathaniel Moran,923,21,617,283,1,1
+Bowie,6B,U.S. House,1,DEM,Jrmar (JJ) Jefferson,249,18,142,86,3,0
+Bowie,6B,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,6B,U.S. House,1,,Under Votes,14,2,9,3,0,0
 Bowie,6B,Governor,,REP,Greg Abbott,913,22,608,281,1,1
 Bowie,6B,Governor,,DEM,Beto O'Rourke,255,18,152,82,3,0
 Bowie,6B,Governor,,LIB,Mark Tippetts,9,0,4,5,0,0
@@ -1346,10 +1346,10 @@ Bowie,6B,"Member, State Board of Education",,,Under Votes,27,2,18,7,0,0
 Bowie,7,Registered Voters,,,,4022,,,,,
 Bowie,7,Ballots Cast,,,,1764,93,977,691,3,0
 Bowie,7,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,7,U.S. House,,REP,Nathaniel Moran,1154,40,627,486,1,0
-Bowie,7,U.S. House,,DEM,Jrmar (JJ) Jefferson,585,53,337,193,2,0
-Bowie,7,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,7,U.S. House,,,Under Votes,25,0,13,12,0,0
+Bowie,7,U.S. House,1,REP,Nathaniel Moran,1154,40,627,486,1,0
+Bowie,7,U.S. House,1,DEM,Jrmar (JJ) Jefferson,585,53,337,193,2,0
+Bowie,7,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,7,U.S. House,1,,Under Votes,25,0,13,12,0,0
 Bowie,7,Governor,,REP,Greg Abbott,1169,42,630,496,1,0
 Bowie,7,Governor,,DEM,Beto O'Rourke,554,48,330,174,2,0
 Bowie,7,Governor,,LIB,Mark Tippetts,22,2,7,13,0,0
@@ -1426,10 +1426,10 @@ Bowie,7,PROPOSITION B TISD,,,Under Votes,47,6,26,15,0,0
 Bowie,8A,Registered Voters,,,,871,,,,,
 Bowie,8A,Ballots Cast,,,,324,24,169,130,1,0
 Bowie,8A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,8A,U.S. House,,REP,Nathaniel Moran,115,5,61,49,0,0
-Bowie,8A,U.S. House,,DEM,Jrmar (JJ) Jefferson,203,19,104,79,1,0
-Bowie,8A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,8A,U.S. House,,,Under Votes,6,0,4,2,0,0
+Bowie,8A,U.S. House,1,REP,Nathaniel Moran,115,5,61,49,0,0
+Bowie,8A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,203,19,104,79,1,0
+Bowie,8A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,8A,U.S. House,1,,Under Votes,6,0,4,2,0,0
 Bowie,8A,Governor,,REP,Greg Abbott,118,5,62,51,0,0
 Bowie,8A,Governor,,DEM,Beto O'Rourke,197,19,102,75,1,0
 Bowie,8A,Governor,,LIB,Mark Tippetts,4,0,3,1,0,0
@@ -1498,10 +1498,10 @@ Bowie,8A,"Member, State Board of Education",,,Under Votes,6,0,2,4,0,0
 Bowie,8B,Registered Voters,,,,3401,,,,,
 Bowie,8B,Ballots Cast,,,,1504,54,808,641,1,0
 Bowie,8B,Ballots Cast - Blank,,,,1,0,0,1,0,0
-Bowie,8B,U.S. House,,REP,Nathaniel Moran,1155,30,592,532,1,0
-Bowie,8B,U.S. House,,DEM,Jrmar (JJ) Jefferson,336,24,213,99,0,0
-Bowie,8B,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,8B,U.S. House,,,Under Votes,13,0,3,10,0,0
+Bowie,8B,U.S. House,1,REP,Nathaniel Moran,1155,30,592,532,1,0
+Bowie,8B,U.S. House,1,DEM,Jrmar (JJ) Jefferson,336,24,213,99,0,0
+Bowie,8B,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,8B,U.S. House,1,,Under Votes,13,0,3,10,0,0
 Bowie,8B,Governor,,REP,Greg Abbott,1175,31,595,548,1,0
 Bowie,8B,Governor,,DEM,Beto O'Rourke,312,23,205,84,0,0
 Bowie,8B,Governor,,LIB,Mark Tippetts,13,0,5,8,0,0
@@ -1570,10 +1570,10 @@ Bowie,8B,"Member, State Board of Education",,,Under Votes,26,1,11,14,0,0
 Bowie,8C,Registered Voters,,,,1490,,,,,
 Bowie,8C,Ballots Cast,,,,630,15,303,311,1,0
 Bowie,8C,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,8C,U.S. House,,REP,Nathaniel Moran,523,11,242,269,1,0
-Bowie,8C,U.S. House,,DEM,Jrmar (JJ) Jefferson,95,4,57,34,0,0
-Bowie,8C,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,8C,U.S. House,,,Under Votes,12,0,4,8,0,0
+Bowie,8C,U.S. House,1,REP,Nathaniel Moran,523,11,242,269,1,0
+Bowie,8C,U.S. House,1,DEM,Jrmar (JJ) Jefferson,95,4,57,34,0,0
+Bowie,8C,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,8C,U.S. House,1,,Under Votes,12,0,4,8,0,0
 Bowie,8C,Governor,,REP,Greg Abbott,533,10,244,278,1,0
 Bowie,8C,Governor,,DEM,Beto O'Rourke,91,4,55,32,0,0
 Bowie,8C,Governor,,LIB,Mark Tippetts,4,1,3,0,0,0
@@ -1642,10 +1642,10 @@ Bowie,8C,"Member, State Board of Education",,,Under Votes,10,0,5,5,0,0
 Bowie,9,Registered Voters,,,,3021,,,,,
 Bowie,9,Ballots Cast,,,,1201,62,666,473,0,0
 Bowie,9,Ballots Cast - Blank,,,,1,1,0,0,0,0
-Bowie,9,U.S. House,,REP,Nathaniel Moran,802,19,447,336,0,0
-Bowie,9,U.S. House,,DEM,Jrmar (JJ) Jefferson,384,41,216,127,0,0
-Bowie,9,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,9,U.S. House,,,Under Votes,15,2,3,10,0,0
+Bowie,9,U.S. House,1,REP,Nathaniel Moran,802,19,447,336,0,0
+Bowie,9,U.S. House,1,DEM,Jrmar (JJ) Jefferson,384,41,216,127,0,0
+Bowie,9,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,9,U.S. House,1,,Under Votes,15,2,3,10,0,0
 Bowie,9,Governor,,REP,Greg Abbott,811,20,455,336,0,0
 Bowie,9,Governor,,DEM,Beto O'Rourke,363,39,203,121,0,0
 Bowie,9,Governor,,LIB,Mark Tippetts,14,0,6,8,0,0
@@ -1722,11 +1722,11 @@ Bowie,9,PROPOSITION B TISD,,,Under Votes,29,6,12,11,0,0
 Bowie,9A,Registered Voters,,,,274,,,,,
 Bowie,9A,Ballots Cast,,,,145,6,92,47,0,0
 Bowie,9A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,9A,U.S. House,,REP,Pat Fallon,127,2,86,39,0,0
-Bowie,9A,U.S. House,,DEM,Iro Omere,17,4,6,7,0,0
-Bowie,9A,U.S. House,,LIB,John Simmons,1,0,0,1,0,0
-Bowie,9A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,9A,U.S. House,,,Under Votes,0,0,0,0,0,0
+Bowie,9A,U.S. House,4,REP,Pat Fallon,127,2,86,39,0,0
+Bowie,9A,U.S. House,4,DEM,Iro Omere,17,4,6,7,0,0
+Bowie,9A,U.S. House,4,LIB,John Simmons,1,0,0,1,0,0
+Bowie,9A,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,9A,U.S. House,4,,Under Votes,0,0,0,0,0,0
 Bowie,9A,Governor,,REP,Greg Abbott,129,2,87,40,0,0
 Bowie,9A,Governor,,DEM,Beto O'Rourke,14,4,5,5,0,0
 Bowie,9A,Governor,,LIB,Mark Tippetts,1,0,0,1,0,0
@@ -1795,10 +1795,10 @@ Bowie,9A,"Member, State Board of Education",,,Under Votes,2,0,1,1,0,0
 Bowie,10,Registered Voters,,,,1955,,,,,
 Bowie,10,Ballots Cast,,,,1100,40,688,371,1,0
 Bowie,10,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,10,U.S. House,,REP,Nathaniel Moran,916,20,579,316,1,0
-Bowie,10,U.S. House,,DEM,Jrmar (JJ) Jefferson,172,18,100,54,0,0
-Bowie,10,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,10,U.S. House,,,Under Votes,12,2,9,1,0,0
+Bowie,10,U.S. House,1,REP,Nathaniel Moran,916,20,579,316,1,0
+Bowie,10,U.S. House,1,DEM,Jrmar (JJ) Jefferson,172,18,100,54,0,0
+Bowie,10,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,10,U.S. House,1,,Under Votes,12,2,9,1,0,0
 Bowie,10,Governor,,REP,Greg Abbott,925,21,586,317,1,0
 Bowie,10,Governor,,DEM,Beto O'Rourke,166,18,98,50,0,0
 Bowie,10,Governor,,LIB,Mark Tippetts,4,0,2,2,0,0
@@ -1875,11 +1875,11 @@ Bowie,10,PROPOSITION B TISD,,,Under Votes,0,0,0,0,0,0
 Bowie,11,Registered Voters,,,,1090,,,,,
 Bowie,11,Ballots Cast,,,,549,26,250,273,0,0
 Bowie,11,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,11,U.S. House,,REP,Pat Fallon,494,14,228,252,0,0
-Bowie,11,U.S. House,,DEM,Iro Omere,48,11,21,16,0,0
-Bowie,11,U.S. House,,LIB,John Simmons,4,1,0,3,0,0
-Bowie,11,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,11,U.S. House,,,Under Votes,3,0,1,2,0,0
+Bowie,11,U.S. House,4,REP,Pat Fallon,494,14,228,252,0,0
+Bowie,11,U.S. House,4,DEM,Iro Omere,48,11,21,16,0,0
+Bowie,11,U.S. House,4,LIB,John Simmons,4,1,0,3,0,0
+Bowie,11,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,11,U.S. House,4,,Under Votes,3,0,1,2,0,0
 Bowie,11,Governor,,REP,Greg Abbott,498,15,228,255,0,0
 Bowie,11,Governor,,DEM,Beto O'Rourke,48,10,22,16,0,0
 Bowie,11,Governor,,LIB,Mark Tippetts,1,0,0,1,0,0
@@ -1956,10 +1956,10 @@ Bowie,11,PROPOSITION B TISD,,,Under Votes,0,0,0,0,0,0
 Bowie,11A,Registered Voters,,,,1831,,,,,
 Bowie,11A,Ballots Cast,,,,1049,25,625,398,1,0
 Bowie,11A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,11A,U.S. House,,REP,Nathaniel Moran,917,20,545,351,1,0
-Bowie,11A,U.S. House,,DEM,Jrmar (JJ) Jefferson,122,5,71,46,0,0
-Bowie,11A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,11A,U.S. House,,,Under Votes,10,0,9,1,0,0
+Bowie,11A,U.S. House,1,REP,Nathaniel Moran,917,20,545,351,1,0
+Bowie,11A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,122,5,71,46,0,0
+Bowie,11A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,11A,U.S. House,1,,Under Votes,10,0,9,1,0,0
 Bowie,11A,Governor,,REP,Greg Abbott,918,19,552,346,1,0
 Bowie,11A,Governor,,DEM,Beto O'Rourke,119,6,69,44,0,0
 Bowie,11A,Governor,,LIB,Mark Tippetts,9,0,2,7,0,0
@@ -2036,10 +2036,10 @@ Bowie,11A,PROPOSITION B TISD,,,Under Votes,0,0,0,0,0,0
 Bowie,12,Registered Voters,,,,2662,,,,,
 Bowie,12,Ballots Cast,,,,1390,38,652,699,1,0
 Bowie,12,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,12,U.S. House,,REP,Nathaniel Moran,1216,25,557,633,1,0
-Bowie,12,U.S. House,,DEM,Jrmar (JJ) Jefferson,161,13,90,58,0,0
-Bowie,12,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,12,U.S. House,,,Under Votes,13,0,5,8,0,0
+Bowie,12,U.S. House,1,REP,Nathaniel Moran,1216,25,557,633,1,0
+Bowie,12,U.S. House,1,DEM,Jrmar (JJ) Jefferson,161,13,90,58,0,0
+Bowie,12,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,12,U.S. House,1,,Under Votes,13,0,5,8,0,0
 Bowie,12,Governor,,REP,Greg Abbott,1218,24,557,636,1,0
 Bowie,12,Governor,,DEM,Beto O'Rourke,157,13,92,52,0,0
 Bowie,12,Governor,,LIB,Mark Tippetts,8,0,2,6,0,0
@@ -2116,11 +2116,11 @@ Bowie,12,PROPOSITION B TISD,,,Under Votes,0,0,0,0,0,0
 Bowie,12A,Registered Voters,,,,59,,,,,
 Bowie,12A,Ballots Cast,,,,40,0,14,26,0,0
 Bowie,12A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,12A,U.S. House,,REP,Pat Fallon,40,0,14,26,0,0
-Bowie,12A,U.S. House,,DEM,Iro Omere,0,0,0,0,0,0
-Bowie,12A,U.S. House,,LIB,John Simmons,0,0,0,0,0,0
-Bowie,12A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,12A,U.S. House,,,Under Votes,0,0,0,0,0,0
+Bowie,12A,U.S. House,4,REP,Pat Fallon,40,0,14,26,0,0
+Bowie,12A,U.S. House,4,DEM,Iro Omere,0,0,0,0,0,0
+Bowie,12A,U.S. House,4,LIB,John Simmons,0,0,0,0,0,0
+Bowie,12A,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,12A,U.S. House,4,,Under Votes,0,0,0,0,0,0
 Bowie,12A,Governor,,REP,Greg Abbott,39,0,14,25,0,0
 Bowie,12A,Governor,,DEM,Beto O'Rourke,0,0,0,0,0,0
 Bowie,12A,Governor,,LIB,Mark Tippetts,1,0,0,1,0,0
@@ -2189,11 +2189,11 @@ Bowie,12A,"Member, State Board of Education",,,Under Votes,0,0,0,0,0,0
 Bowie,13,Registered Voters,,,,2,,,,,
 Bowie,13,Ballots Cast,,,,2,0,2,0,0,0
 Bowie,13,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,13,U.S. House,,REP,Pat Fallon,2,0,2,0,0,0
-Bowie,13,U.S. House,,DEM,Iro Omere,0,0,0,0,0,0
-Bowie,13,U.S. House,,LIB,John Simmons,0,0,0,0,0,0
-Bowie,13,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,13,U.S. House,,,Under Votes,0,0,0,0,0,0
+Bowie,13,U.S. House,4,REP,Pat Fallon,2,0,2,0,0,0
+Bowie,13,U.S. House,4,DEM,Iro Omere,0,0,0,0,0,0
+Bowie,13,U.S. House,4,LIB,John Simmons,0,0,0,0,0,0
+Bowie,13,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,13,U.S. House,4,,Under Votes,0,0,0,0,0,0
 Bowie,13,Governor,,REP,Greg Abbott,2,0,2,0,0,0
 Bowie,13,Governor,,DEM,Beto O'Rourke,0,0,0,0,0,0
 Bowie,13,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -2262,11 +2262,11 @@ Bowie,13,"Member, State Board of Education",,,Under Votes,0,0,0,0,0,0
 Bowie,14,Registered Voters,,,,1191,,,,,
 Bowie,14,Ballots Cast,,,,581,25,387,169,0,0
 Bowie,14,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,14,U.S. House,,REP,Pat Fallon,493,14,333,146,0,0
-Bowie,14,U.S. House,,DEM,Iro Omere,72,11,43,18,0,0
-Bowie,14,U.S. House,,LIB,John Simmons,10,0,6,4,0,0
-Bowie,14,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,14,U.S. House,,,Under Votes,6,0,5,1,0,0
+Bowie,14,U.S. House,4,REP,Pat Fallon,493,14,333,146,0,0
+Bowie,14,U.S. House,4,DEM,Iro Omere,72,11,43,18,0,0
+Bowie,14,U.S. House,4,LIB,John Simmons,10,0,6,4,0,0
+Bowie,14,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,14,U.S. House,4,,Under Votes,6,0,5,1,0,0
 Bowie,14,Governor,,REP,Greg Abbott,492,14,332,146,0,0
 Bowie,14,Governor,,DEM,Beto O'Rourke,75,11,47,17,0,0
 Bowie,14,Governor,,LIB,Mark Tippetts,10,0,4,6,0,0
@@ -2335,10 +2335,10 @@ Bowie,14,"Member, State Board of Education",,,Under Votes,8,0,5,3,0,0
 Bowie,14A,Registered Voters,,,,1382,,,,,
 Bowie,14A,Ballots Cast,,,,478,19,312,147,0,0
 Bowie,14A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,14A,U.S. House,,REP,Nathaniel Moran,299,9,192,98,0,0
-Bowie,14A,U.S. House,,DEM,Jrmar (JJ) Jefferson,173,8,116,49,0,0
-Bowie,14A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,14A,U.S. House,,,Under Votes,6,2,4,0,0,0
+Bowie,14A,U.S. House,1,REP,Nathaniel Moran,299,9,192,98,0,0
+Bowie,14A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,173,8,116,49,0,0
+Bowie,14A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,14A,U.S. House,1,,Under Votes,6,2,4,0,0,0
 Bowie,14A,Governor,,REP,Greg Abbott,303,11,193,99,0,0
 Bowie,14A,Governor,,DEM,Beto O'Rourke,164,8,113,43,0,0
 Bowie,14A,Governor,,LIB,Mark Tippetts,4,0,2,2,0,0
@@ -2407,11 +2407,11 @@ Bowie,14A,"Member, State Board of Education",,,Under Votes,10,0,8,2,0,0
 Bowie,15,Registered Voters,,,,598,,,,,
 Bowie,15,Ballots Cast,,,,338,15,213,110,0,0
 Bowie,15,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,15,U.S. House,,REP,Pat Fallon,304,11,195,98,0,0
-Bowie,15,U.S. House,,DEM,Iro Omere,28,3,16,9,0,0
-Bowie,15,U.S. House,,LIB,John Simmons,4,1,1,2,0,0
-Bowie,15,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,15,U.S. House,,,Under Votes,2,0,1,1,0,0
+Bowie,15,U.S. House,4,REP,Pat Fallon,304,11,195,98,0,0
+Bowie,15,U.S. House,4,DEM,Iro Omere,28,3,16,9,0,0
+Bowie,15,U.S. House,4,LIB,John Simmons,4,1,1,2,0,0
+Bowie,15,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,15,U.S. House,4,,Under Votes,2,0,1,1,0,0
 Bowie,15,Governor,,REP,Greg Abbott,310,12,197,101,0,0
 Bowie,15,Governor,,DEM,Beto O'Rourke,26,2,16,8,0,0
 Bowie,15,Governor,,LIB,Mark Tippetts,1,0,0,1,0,0
@@ -2480,10 +2480,10 @@ Bowie,15,"Member, State Board of Education",,,Under Votes,6,0,4,2,0,0
 Bowie,16,Registered Voters,,,,1396,,,,,
 Bowie,16,Ballots Cast,,,,647,9,260,378,0,0
 Bowie,16,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,16,U.S. House,,REP,Nathaniel Moran,593,6,232,355,0,0
-Bowie,16,U.S. House,,DEM,Jrmar (JJ) Jefferson,49,3,27,19,0,0
-Bowie,16,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,16,U.S. House,,,Under Votes,5,0,1,4,0,0
+Bowie,16,U.S. House,1,REP,Nathaniel Moran,593,6,232,355,0,0
+Bowie,16,U.S. House,1,DEM,Jrmar (JJ) Jefferson,49,3,27,19,0,0
+Bowie,16,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,16,U.S. House,1,,Under Votes,5,0,1,4,0,0
 Bowie,16,Governor,,REP,Greg Abbott,598,6,234,358,0,0
 Bowie,16,Governor,,DEM,Beto O'Rourke,42,3,26,13,0,0
 Bowie,16,Governor,,LIB,Mark Tippetts,5,0,0,5,0,0
@@ -2552,11 +2552,11 @@ Bowie,16,"Member, State Board of Education",,,Under Votes,8,0,2,6,0,0
 Bowie,16A,Registered Voters,,,,75,,,,,
 Bowie,16A,Ballots Cast,,,,37,0,18,19,0,0
 Bowie,16A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,16A,U.S. House,,REP,Pat Fallon,32,0,16,16,0,0
-Bowie,16A,U.S. House,,DEM,Iro Omere,4,0,1,3,0,0
-Bowie,16A,U.S. House,,LIB,John Simmons,0,0,0,0,0,0
-Bowie,16A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,16A,U.S. House,,,Under Votes,1,0,1,0,0,0
+Bowie,16A,U.S. House,4,REP,Pat Fallon,32,0,16,16,0,0
+Bowie,16A,U.S. House,4,DEM,Iro Omere,4,0,1,3,0,0
+Bowie,16A,U.S. House,4,LIB,John Simmons,0,0,0,0,0,0
+Bowie,16A,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,16A,U.S. House,4,,Under Votes,1,0,1,0,0,0
 Bowie,16A,Governor,,REP,Greg Abbott,32,0,17,15,0,0
 Bowie,16A,Governor,,DEM,Beto O'Rourke,3,0,1,2,0,0
 Bowie,16A,Governor,,LIB,Mark Tippetts,1,0,0,1,0,0
@@ -2625,10 +2625,10 @@ Bowie,16A,"Member, State Board of Education",,,Under Votes,1,0,1,0,0,0
 Bowie,17,Registered Voters,,,,1905,,,,,
 Bowie,17,Ballots Cast,,,,901,15,328,558,0,0
 Bowie,17,Ballots Cast - Blank,,,,2,0,0,2,0,0
-Bowie,17,U.S. House,,REP,Nathaniel Moran,791,9,270,512,0,0
-Bowie,17,U.S. House,,DEM,Jrmar (JJ) Jefferson,99,6,52,41,0,0
-Bowie,17,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,17,U.S. House,,,Under Votes,11,0,6,5,0,0
+Bowie,17,U.S. House,1,REP,Nathaniel Moran,791,9,270,512,0,0
+Bowie,17,U.S. House,1,DEM,Jrmar (JJ) Jefferson,99,6,52,41,0,0
+Bowie,17,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,17,U.S. House,1,,Under Votes,11,0,6,5,0,0
 Bowie,17,Governor,,REP,Greg Abbott,792,9,270,513,0,0
 Bowie,17,Governor,,DEM,Beto O'Rourke,95,6,55,34,0,0
 Bowie,17,Governor,,LIB,Mark Tippetts,5,0,1,4,0,0
@@ -2694,26 +2694,26 @@ Bowie,17,"Member, State Board of Education",,LIB,Christy Mowrey,11,0,3,8,0,0
 Bowie,17,"Member, State Board of Education",,,Write-ins,0,0,0,0,0,0
 Bowie,17,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
 Bowie,17,"Member, State Board of Education",,,Under Votes,12,0,6,6,0,0
-Bowie,17,"Member, State Board of Education",,,Christopher Butler,5,0,3,2,0,0
-Bowie,17,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
-Bowie,17,"Member, State Board of Education",,,Under Votes,1,0,0,1,0,0
+Bowie,17,Trustee Place I SISD,,,Christopher Butler,5,0,3,2,0,0
+Bowie,17,Trustee Place I SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,17,Trustee Place I SISD,,,Under Votes,1,0,0,1,0,0
 Bowie,17,Trustee Place II SISD,,,Russell Meadows,5,0,3,2,0,0
 Bowie,17,Trustee Place II SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,17,Trustee Place II SISD,,,Under Votes,1,0,0,1,0,0
 Bowie,17,Trustee Place VI SISD,,,Michael Daniel,6,0,3,3,0,0
 Bowie,17,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,17,Trustee Place VI SISD,,,Under Votes,0,0,0,0,0,0
-Bowie,17,Trustee Place VI SISD,,,Kaysi King,4,0,2,2,0,0
-Bowie,17,Trustee Place VI SISD,,,Brad Adams,2,0,1,1,0,0
-Bowie,17,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
-Bowie,17,Trustee Place VI SISD,,,Under Votes,0,0,0,0,0,0
+Bowie,17,Trustee Place VII SISD,,,Kaysi King,4,0,2,2,0,0
+Bowie,17,Trustee Place VII SISD,,,Brad Adams,2,0,1,1,0,0
+Bowie,17,Trustee Place VII SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,17,Trustee Place VII SISD,,,Under Votes,0,0,0,0,0,0
 Bowie,18,Registered Voters,,,,2382,,,,,
 Bowie,18,Ballots Cast,,,,1113,29,723,361,0,0
 Bowie,18,Ballots Cast - Blank,,,,1,1,0,0,0,0
-Bowie,18,U.S. House,,REP,Nathaniel Moran,936,19,619,298,0,0
-Bowie,18,U.S. House,,DEM,Jrmar (JJ) Jefferson,163,9,94,60,0,0
-Bowie,18,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,18,U.S. House,,,Under Votes,14,1,10,3,0,0
+Bowie,18,U.S. House,1,REP,Nathaniel Moran,936,19,619,298,0,0
+Bowie,18,U.S. House,1,DEM,Jrmar (JJ) Jefferson,163,9,94,60,0,0
+Bowie,18,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,18,U.S. House,1,,Under Votes,14,1,10,3,0,0
 Bowie,18,Governor,,REP,Greg Abbott,942,19,627,296,0,0
 Bowie,18,Governor,,DEM,Beto O'Rourke,159,9,90,60,0,0
 Bowie,18,Governor,,LIB,Mark Tippetts,6,0,4,2,0,0
@@ -2779,27 +2779,27 @@ Bowie,18,"Member, State Board of Education",,LIB,Christy Mowrey,22,0,14,8,0,0
 Bowie,18,"Member, State Board of Education",,,Write-ins,1,0,1,0,0,0
 Bowie,18,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
 Bowie,18,"Member, State Board of Education",,,Under Votes,25,1,13,11,0,0
-Bowie,18,"Member, State Board of Education",,,Christopher Butler,52,4,26,22,0,0
-Bowie,18,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
-Bowie,18,"Member, State Board of Education",,,Under Votes,15,1,7,7,0,0
+Bowie,18,Trustee Place I SISD,,,Christopher Butler,52,4,26,22,0,0
+Bowie,18,Trustee Place I SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,18,Trustee Place I SISD,,,Under Votes,15,1,7,7,0,0
 Bowie,18,Trustee Place II SISD,,,Russell Meadows,54,4,26,24,0,0
 Bowie,18,Trustee Place II SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,18,Trustee Place II SISD,,,Under Votes,13,1,7,5,0,0
 Bowie,18,Trustee Place VI SISD,,,Michael Daniel,53,5,26,22,0,0
 Bowie,18,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,18,Trustee Place VI SISD,,,Under Votes,14,0,7,7,0,0
-Bowie,18,Trustee Place VI SISD,,,Kaysi King,21,3,7,11,0,0
-Bowie,18,Trustee Place VI SISD,,,Brad Adams,31,1,19,11,0,0
-Bowie,18,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
-Bowie,18,Trustee Place VI SISD,,,Under Votes,15,1,7,7,0,0
+Bowie,18,Trustee Place VII SISD,,,Kaysi King,21,3,7,11,0,0
+Bowie,18,Trustee Place VII SISD,,,Brad Adams,31,1,19,11,0,0
+Bowie,18,Trustee Place VII SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,18,Trustee Place VII SISD,,,Under Votes,15,1,7,7,0,0
 Bowie,18A,Registered Voters,,,,102,,,,,
 Bowie,18A,Ballots Cast,,,,49,2,28,19,0,0
 Bowie,18A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,18A,U.S. House,,REP,Pat Fallon,43,2,26,15,0,0
-Bowie,18A,U.S. House,,DEM,Iro Omere,6,0,2,4,0,0
-Bowie,18A,U.S. House,,LIB,John Simmons,0,0,0,0,0,0
-Bowie,18A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,18A,U.S. House,,,Under Votes,0,0,0,0,0,0
+Bowie,18A,U.S. House,4,REP,Pat Fallon,43,2,26,15,0,0
+Bowie,18A,U.S. House,4,DEM,Iro Omere,6,0,2,4,0,0
+Bowie,18A,U.S. House,4,LIB,John Simmons,0,0,0,0,0,0
+Bowie,18A,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,18A,U.S. House,4,,Under Votes,0,0,0,0,0,0
 Bowie,18A,Governor,,REP,Greg Abbott,42,2,26,14,0,0
 Bowie,18A,Governor,,DEM,Beto O'Rourke,6,0,2,4,0,0
 Bowie,18A,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -2868,10 +2868,10 @@ Bowie,18A,"Member, State Board of Education",,,Under Votes,0,0,0,0,0,0
 Bowie,19,Registered Voters,,,,872,,,,,
 Bowie,19,Ballots Cast,,,,478,9,239,230,0,0
 Bowie,19,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,19,U.S. House,,REP,Nathaniel Moran,451,8,224,219,0,0
-Bowie,19,U.S. House,,DEM,Jrmar (JJ) Jefferson,20,1,11,8,0,0
-Bowie,19,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,19,U.S. House,,,Under Votes,7,0,4,3,0,0
+Bowie,19,U.S. House,1,REP,Nathaniel Moran,451,8,224,219,0,0
+Bowie,19,U.S. House,1,DEM,Jrmar (JJ) Jefferson,20,1,11,8,0,0
+Bowie,19,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,19,U.S. House,1,,Under Votes,7,0,4,3,0,0
 Bowie,19,Governor,,REP,Greg Abbott,454,8,228,218,0,0
 Bowie,19,Governor,,DEM,Beto O'Rourke,20,1,11,8,0,0
 Bowie,19,Governor,,LIB,Mark Tippetts,3,0,0,3,0,0
@@ -2937,27 +2937,27 @@ Bowie,19,"Member, State Board of Education",,LIB,Christy Mowrey,7,0,3,4,0,0
 Bowie,19,"Member, State Board of Education",,,Write-ins,0,0,0,0,0,0
 Bowie,19,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
 Bowie,19,"Member, State Board of Education",,,Under Votes,11,1,6,4,0,0
-Bowie,19,"Member, State Board of Education",,,Christopher Butler,146,3,56,87,0,0
-Bowie,19,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
-Bowie,19,"Member, State Board of Education",,,Under Votes,45,1,21,23,0,0
+Bowie,19,Trustee Place I SISD,,,Christopher Butler,146,3,56,87,0,0
+Bowie,19,Trustee Place I SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,19,Trustee Place I SISD,,,Under Votes,45,1,21,23,0,0
 Bowie,19,Trustee Place II SISD,,,Russell Meadows,151,3,60,88,0,0
 Bowie,19,Trustee Place II SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,19,Trustee Place II SISD,,,Under Votes,40,1,17,22,0,0
 Bowie,19,Trustee Place VI SISD,,,Michael Daniel,149,3,56,90,0,0
 Bowie,19,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,19,Trustee Place VI SISD,,,Under Votes,42,1,21,20,0,0
-Bowie,19,Trustee Place VI SISD,,,Kaysi King,66,3,25,38,0,0
-Bowie,19,Trustee Place VI SISD,,,Brad Adams,88,0,36,52,0,0
-Bowie,19,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
-Bowie,19,Trustee Place VI SISD,,,Under Votes,37,1,16,20,0,0
+Bowie,19,Trustee Place VII SISD,,,Kaysi King,66,3,25,38,0,0
+Bowie,19,Trustee Place VII SISD,,,Brad Adams,88,0,36,52,0,0
+Bowie,19,Trustee Place VII SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,19,Trustee Place VII SISD,,,Under Votes,37,1,16,20,0,0
 Bowie,20,Registered Voters,,,,346,,,,,
 Bowie,20,Ballots Cast,,,,176,10,79,87,0,0
 Bowie,20,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,20,U.S. House,,REP,Pat Fallon,146,8,60,78,0,0
-Bowie,20,U.S. House,,DEM,Iro Omere,25,2,18,5,0,0
-Bowie,20,U.S. House,,LIB,John Simmons,1,0,0,1,0,0
-Bowie,20,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,20,U.S. House,,,Under Votes,4,0,1,3,0,0
+Bowie,20,U.S. House,4,REP,Pat Fallon,146,8,60,78,0,0
+Bowie,20,U.S. House,4,DEM,Iro Omere,25,2,18,5,0,0
+Bowie,20,U.S. House,4,LIB,John Simmons,1,0,0,1,0,0
+Bowie,20,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,20,U.S. House,4,,Under Votes,4,0,1,3,0,0
 Bowie,20,Governor,,REP,Greg Abbott,148,8,61,79,0,0
 Bowie,20,Governor,,DEM,Beto O'Rourke,26,2,16,8,0,0
 Bowie,20,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -3026,10 +3026,10 @@ Bowie,20,"Member, State Board of Education",,,Under Votes,5,0,2,3,0,0
 Bowie,20A,Registered Voters,,,,320,,,,,
 Bowie,20A,Ballots Cast,,,,103,6,42,55,0,0
 Bowie,20A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,20A,U.S. House,,REP,Nathaniel Moran,55,0,20,35,0,0
-Bowie,20A,U.S. House,,DEM,Jrmar (JJ) Jefferson,48,6,22,20,0,0
-Bowie,20A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,20A,U.S. House,,,Under Votes,0,0,0,0,0,0
+Bowie,20A,U.S. House,1,REP,Nathaniel Moran,55,0,20,35,0,0
+Bowie,20A,U.S. House,1,DEM,Jrmar (JJ) Jefferson,48,6,22,20,0,0
+Bowie,20A,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,20A,U.S. House,1,,Under Votes,0,0,0,0,0,0
 Bowie,20A,Governor,,REP,Greg Abbott,56,0,20,36,0,0
 Bowie,20A,Governor,,DEM,Beto O'Rourke,46,6,21,19,0,0
 Bowie,20A,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -3098,11 +3098,11 @@ Bowie,20A,"Member, State Board of Education",,,Under Votes,0,0,0,0,0,0
 Bowie,21,Registered Voters,,,,300,,,,,
 Bowie,21,Ballots Cast,,,,145,4,75,66,0,0
 Bowie,21,Ballots Cast - Blank,,,,1,0,1,0,0,0
-Bowie,21,U.S. House,,REP,Pat Fallon,120,1,63,56,0,0
-Bowie,21,U.S. House,,DEM,Iro Omere,21,3,8,10,0,0
-Bowie,21,U.S. House,,LIB,John Simmons,1,0,1,0,0,0
-Bowie,21,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,21,U.S. House,,,Under Votes,3,0,3,0,0,0
+Bowie,21,U.S. House,4,REP,Pat Fallon,120,1,63,56,0,0
+Bowie,21,U.S. House,4,DEM,Iro Omere,21,3,8,10,0,0
+Bowie,21,U.S. House,4,LIB,John Simmons,1,0,1,0,0,0
+Bowie,21,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,21,U.S. House,4,,Under Votes,3,0,3,0,0,0
 Bowie,21,Governor,,REP,Greg Abbott,118,1,64,53,0,0
 Bowie,21,Governor,,DEM,Beto O'Rourke,24,3,9,12,0,0
 Bowie,21,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -3171,10 +3171,10 @@ Bowie,21,"Member, State Board of Education",,,Under Votes,3,0,1,2,0,0
 Bowie,22,Registered Voters,,,,239,,,,,
 Bowie,22,Ballots Cast,,,,118,2,51,65,0,0
 Bowie,22,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,22,U.S. House,,REP,Nathaniel Moran,101,2,42,57,0,0
-Bowie,22,U.S. House,,DEM,Jrmar (JJ) Jefferson,17,0,9,8,0,0
-Bowie,22,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,22,U.S. House,,,Under Votes,0,0,0,0,0,0
+Bowie,22,U.S. House,1,REP,Nathaniel Moran,101,2,42,57,0,0
+Bowie,22,U.S. House,1,DEM,Jrmar (JJ) Jefferson,17,0,9,8,0,0
+Bowie,22,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,22,U.S. House,1,,Under Votes,0,0,0,0,0,0
 Bowie,22,Governor,,REP,Greg Abbott,101,2,43,56,0,0
 Bowie,22,Governor,,DEM,Beto O'Rourke,16,0,8,8,0,0
 Bowie,22,Governor,,LIB,Mark Tippetts,1,0,0,1,0,0
@@ -3243,11 +3243,11 @@ Bowie,22,"Member, State Board of Education",,,Under Votes,1,0,0,1,0,0
 Bowie,22A,Registered Voters,,,,132,,,,,
 Bowie,22A,Ballots Cast,,,,76,3,32,41,0,0
 Bowie,22A,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,22A,U.S. House,,REP,Pat Fallon,69,3,27,39,0,0
-Bowie,22A,U.S. House,,DEM,Iro Omere,5,0,5,0,0,0
-Bowie,22A,U.S. House,,LIB,John Simmons,0,0,0,0,0,0
-Bowie,22A,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,22A,U.S. House,,,Under Votes,2,0,0,2,0,0
+Bowie,22A,U.S. House,4,REP,Pat Fallon,69,3,27,39,0,0
+Bowie,22A,U.S. House,4,DEM,Iro Omere,5,0,5,0,0,0
+Bowie,22A,U.S. House,4,LIB,John Simmons,0,0,0,0,0,0
+Bowie,22A,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,22A,U.S. House,4,,Under Votes,2,0,0,2,0,0
 Bowie,22A,Governor,,REP,Greg Abbott,70,3,27,40,0,0
 Bowie,22A,Governor,,DEM,Beto O'Rourke,4,0,4,0,0,0
 Bowie,22A,Governor,,LIB,Mark Tippetts,1,0,1,0,0,0
@@ -3316,10 +3316,10 @@ Bowie,22A,"Member, State Board of Education",,,Under Votes,1,0,0,1,0,0
 Bowie,24,Registered Voters,,,,607,,,,,
 Bowie,24,Ballots Cast,,,,322,10,168,144,0,0
 Bowie,24,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,24,U.S. House,,REP,Nathaniel Moran,305,10,160,135,0,0
-Bowie,24,U.S. House,,DEM,Jrmar (JJ) Jefferson,12,0,6,6,0,0
-Bowie,24,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,24,U.S. House,,,Under Votes,5,0,2,3,0,0
+Bowie,24,U.S. House,1,REP,Nathaniel Moran,305,10,160,135,0,0
+Bowie,24,U.S. House,1,DEM,Jrmar (JJ) Jefferson,12,0,6,6,0,0
+Bowie,24,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,24,U.S. House,1,,Under Votes,5,0,2,3,0,0
 Bowie,24,Governor,,REP,Greg Abbott,306,10,158,138,0,0
 Bowie,24,Governor,,DEM,Beto O'Rourke,15,0,9,6,0,0
 Bowie,24,Governor,,LIB,Mark Tippetts,0,0,0,0,0,0
@@ -3388,10 +3388,10 @@ Bowie,24,"Member, State Board of Education",,,Under Votes,5,0,1,4,0,0
 Bowie,25,Registered Voters,,,,1307,,,,,
 Bowie,25,Ballots Cast,,,,628,22,298,308,0,0
 Bowie,25,Ballots Cast - Blank,,,,1,0,0,1,0,0
-Bowie,25,U.S. House,,REP,Nathaniel Moran,533,14,252,267,0,0
-Bowie,25,U.S. House,,DEM,Jrmar (JJ) Jefferson,81,8,38,35,0,0
-Bowie,25,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,25,U.S. House,,,Under Votes,14,0,8,6,0,0
+Bowie,25,U.S. House,1,REP,Nathaniel Moran,533,14,252,267,0,0
+Bowie,25,U.S. House,1,DEM,Jrmar (JJ) Jefferson,81,8,38,35,0,0
+Bowie,25,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,25,U.S. House,1,,Under Votes,14,0,8,6,0,0
 Bowie,25,Governor,,REP,Greg Abbott,535,14,257,264,0,0
 Bowie,25,Governor,,DEM,Beto O'Rourke,80,8,37,35,0,0
 Bowie,25,Governor,,LIB,Mark Tippetts,5,0,3,2,0,0
@@ -3457,26 +3457,26 @@ Bowie,25,"Member, State Board of Education",,LIB,Christy Mowrey,8,0,2,6,0,0
 Bowie,25,"Member, State Board of Education",,,Write-ins,0,0,0,0,0,0
 Bowie,25,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
 Bowie,25,"Member, State Board of Education",,,Under Votes,14,1,7,6,0,0
-Bowie,25,"Member, State Board of Education",,,Christopher Butler,36,3,20,13,0,0
-Bowie,25,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
-Bowie,25,"Member, State Board of Education",,,Under Votes,11,0,6,5,0,0
+Bowie,25,Trustee Place I SISD,,,Christopher Butler,36,3,20,13,0,0
+Bowie,25,Trustee Place I SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,25,Trustee Place I SISD,,,Under Votes,11,0,6,5,0,0
 Bowie,25,Trustee Place II SISD,,,Russell Meadows,39,3,21,15,0,0
 Bowie,25,Trustee Place II SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,25,Trustee Place II SISD,,,Under Votes,8,0,5,3,0,0
 Bowie,25,Trustee Place VI SISD,,,Michael Daniel,39,3,21,15,0,0
 Bowie,25,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,25,Trustee Place VI SISD,,,Under Votes,8,0,5,3,0,0
-Bowie,25,Trustee Place VI SISD,,,Kaysi King,17,1,8,8,0,0
-Bowie,25,Trustee Place VI SISD,,,Brad Adams,20,2,12,6,0,0
-Bowie,25,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
-Bowie,25,Trustee Place VI SISD,,,Under Votes,10,0,6,4,0,0
+Bowie,25,Trustee Place VII SISD,,,Kaysi King,17,1,8,8,0,0
+Bowie,25,Trustee Place VII SISD,,,Brad Adams,20,2,12,6,0,0
+Bowie,25,Trustee Place VII SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,25,Trustee Place VII SISD,,,Under Votes,10,0,6,4,0,0
 Bowie,27,Registered Voters,,,,747,,,,,
 Bowie,27,Ballots Cast,,,,381,8,131,242,0,0
 Bowie,27,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,27,U.S. House,,REP,Nathaniel Moran,366,6,127,233,0,0
-Bowie,27,U.S. House,,DEM,Jrmar (JJ) Jefferson,13,2,4,7,0,0
-Bowie,27,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,27,U.S. House,,,Under Votes,2,0,0,2,0,0
+Bowie,27,U.S. House,1,REP,Nathaniel Moran,366,6,127,233,0,0
+Bowie,27,U.S. House,1,DEM,Jrmar (JJ) Jefferson,13,2,4,7,0,0
+Bowie,27,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,27,U.S. House,1,,Under Votes,2,0,0,2,0,0
 Bowie,27,Governor,,REP,Greg Abbott,364,6,127,231,0,0
 Bowie,27,Governor,,DEM,Beto O'Rourke,14,2,4,8,0,0
 Bowie,27,Governor,,LIB,Mark Tippetts,2,0,0,2,0,0
@@ -3542,26 +3542,26 @@ Bowie,27,"Member, State Board of Education",,LIB,Christy Mowrey,4,0,0,4,0,0
 Bowie,27,"Member, State Board of Education",,,Write-ins,0,0,0,0,0,0
 Bowie,27,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
 Bowie,27,"Member, State Board of Education",,,Under Votes,5,0,0,5,0,0
-Bowie,27,"Member, State Board of Education",,,Christopher Butler,330,7,115,208,0,0
-Bowie,27,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
-Bowie,27,"Member, State Board of Education",,,Under Votes,51,1,16,34,0,0
+Bowie,27,Trustee Place I SISD,,,Christopher Butler,330,7,115,208,0,0
+Bowie,27,Trustee Place I SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,27,Trustee Place I SISD,,,Under Votes,51,1,16,34,0,0
 Bowie,27,Trustee Place II SISD,,,Russell Meadows,322,6,113,203,0,0
 Bowie,27,Trustee Place II SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,27,Trustee Place II SISD,,,Under Votes,59,2,18,39,0,0
 Bowie,27,Trustee Place VI SISD,,,Michael Daniel,333,7,114,212,0,0
 Bowie,27,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,27,Trustee Place VI SISD,,,Under Votes,48,1,17,30,0,0
-Bowie,27,Trustee Place VI SISD,,,Kaysi King,217,6,77,134,0,0
-Bowie,27,Trustee Place VI SISD,,,Brad Adams,135,0,48,87,0,0
-Bowie,27,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
-Bowie,27,Trustee Place VI SISD,,,Under Votes,29,2,6,21,0,0
+Bowie,27,Trustee Place VII SISD,,,Kaysi King,217,6,77,134,0,0
+Bowie,27,Trustee Place VII SISD,,,Brad Adams,135,0,48,87,0,0
+Bowie,27,Trustee Place VII SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,27,Trustee Place VII SISD,,,Under Votes,29,2,6,21,0,0
 Bowie,28,Registered Voters,,,,848,,,,,
 Bowie,28,Ballots Cast,,,,444,6,190,248,0,0
 Bowie,28,Ballots Cast - Blank,,,,1,0,1,0,0,0
-Bowie,28,U.S. House,,REP,Nathaniel Moran,414,6,179,229,0,0
-Bowie,28,U.S. House,,DEM,Jrmar (JJ) Jefferson,21,0,8,13,0,0
-Bowie,28,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,28,U.S. House,,,Under Votes,9,0,3,6,0,0
+Bowie,28,U.S. House,1,REP,Nathaniel Moran,414,6,179,229,0,0
+Bowie,28,U.S. House,1,DEM,Jrmar (JJ) Jefferson,21,0,8,13,0,0
+Bowie,28,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,28,U.S. House,1,,Under Votes,9,0,3,6,0,0
 Bowie,28,Governor,,REP,Greg Abbott,418,6,181,231,0,0
 Bowie,28,Governor,,DEM,Beto O'Rourke,18,0,7,11,0,0
 Bowie,28,Governor,,LIB,Mark Tippetts,4,0,0,4,0,0
@@ -3627,26 +3627,26 @@ Bowie,28,"Member, State Board of Education",,LIB,Christy Mowrey,7,0,2,5,0,0
 Bowie,28,"Member, State Board of Education",,,Write-ins,0,0,0,0,0,0
 Bowie,28,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
 Bowie,28,"Member, State Board of Education",,,Under Votes,9,0,6,3,0,0
-Bowie,28,"Member, State Board of Education",,,Christopher Butler,349,5,144,200,0,0
-Bowie,28,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
-Bowie,28,"Member, State Board of Education",,,Under Votes,95,1,46,48,0,0
+Bowie,28,Trustee Place I SISD,,,Christopher Butler,349,5,144,200,0,0
+Bowie,28,Trustee Place I SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,28,Trustee Place I SISD,,,Under Votes,95,1,46,48,0,0
 Bowie,28,Trustee Place II SISD,,,Russell Meadows,363,5,154,204,0,0
 Bowie,28,Trustee Place II SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,28,Trustee Place II SISD,,,Under Votes,81,1,36,44,0,0
 Bowie,28,Trustee Place VI SISD,,,Michael Daniel,354,5,148,201,0,0
 Bowie,28,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,28,Trustee Place VI SISD,,,Under Votes,90,1,42,47,0,0
-Bowie,28,Trustee Place VI SISD,,,Kaysi King,209,5,82,122,0,0
-Bowie,28,Trustee Place VI SISD,,,Brad Adams,173,1,77,95,0,0
-Bowie,28,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
-Bowie,28,Trustee Place VI SISD,,,Under Votes,62,0,31,31,0,0
+Bowie,28,Trustee Place VII SISD,,,Kaysi King,209,5,82,122,0,0
+Bowie,28,Trustee Place VII SISD,,,Brad Adams,173,1,77,95,0,0
+Bowie,28,Trustee Place VII SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,28,Trustee Place VII SISD,,,Under Votes,62,0,31,31,0,0
 Bowie,29,Registered Voters,,,,391,,,,,
 Bowie,29,Ballots Cast,,,,188,9,91,88,0,0
 Bowie,29,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,29,U.S. House,,REP,Nathaniel Moran,175,8,88,79,0,0
-Bowie,29,U.S. House,,DEM,Jrmar (JJ) Jefferson,12,1,3,8,0,0
-Bowie,29,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,29,U.S. House,,,Under Votes,1,0,0,1,0,0
+Bowie,29,U.S. House,1,REP,Nathaniel Moran,175,8,88,79,0,0
+Bowie,29,U.S. House,1,DEM,Jrmar (JJ) Jefferson,12,1,3,8,0,0
+Bowie,29,U.S. House,1,,Over Votes,0,0,0,0,0,0
+Bowie,29,U.S. House,1,,Under Votes,1,0,0,1,0,0
 Bowie,29,Governor,,REP,Greg Abbott,176,8,88,80,0,0
 Bowie,29,Governor,,DEM,Beto O'Rourke,11,1,2,8,0,0
 Bowie,29,Governor,,LIB,Mark Tippetts,1,0,1,0,0,0
@@ -3712,27 +3712,27 @@ Bowie,29,"Member, State Board of Education",,LIB,Christy Mowrey,3,0,2,1,0,0
 Bowie,29,"Member, State Board of Education",,,Write-ins,0,0,0,0,0,0
 Bowie,29,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
 Bowie,29,"Member, State Board of Education",,,Under Votes,5,0,4,1,0,0
-Bowie,29,"Member, State Board of Education",,,Christopher Butler,92,4,46,42,0,0
-Bowie,29,"Member, State Board of Education",,,Over Votes,0,0,0,0,0,0
-Bowie,29,"Member, State Board of Education",,,Under Votes,23,0,10,13,0,0
+Bowie,29,Trustee Place I SISD,,,Christopher Butler,92,4,46,42,0,0
+Bowie,29,Trustee Place I SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,29,Trustee Place I SISD,,,Under Votes,23,0,10,13,0,0
 Bowie,29,Trustee Place II SISD,,,Russell Meadows,100,4,48,48,0,0
 Bowie,29,Trustee Place II SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,29,Trustee Place II SISD,,,Under Votes,15,0,8,7,0,0
 Bowie,29,Trustee Place VI SISD,,,Michael Daniel,95,4,47,44,0,0
 Bowie,29,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
 Bowie,29,Trustee Place VI SISD,,,Under Votes,20,0,9,11,0,0
-Bowie,29,Trustee Place VI SISD,,,Kaysi King,51,3,25,23,0,0
-Bowie,29,Trustee Place VI SISD,,,Brad Adams,50,1,25,24,0,0
-Bowie,29,Trustee Place VI SISD,,,Over Votes,0,0,0,0,0,0
-Bowie,29,Trustee Place VI SISD,,,Under Votes,14,0,6,8,0,0
+Bowie,29,Trustee Place VII SISD,,,Kaysi King,51,3,25,23,0,0
+Bowie,29,Trustee Place VII SISD,,,Brad Adams,50,1,25,24,0,0
+Bowie,29,Trustee Place VII SISD,,,Over Votes,0,0,0,0,0,0
+Bowie,29,Trustee Place VII SISD,,,Under Votes,14,0,6,8,0,0
 Bowie,30,Registered Voters,,,,2752,,,,,
 Bowie,30,Ballots Cast,,,,1239,55,608,576,0,0
 Bowie,30,Ballots Cast - Blank,,,,0,0,0,0,0,0
-Bowie,30,U.S. House,,REP,Pat Fallon,969,18,477,474,0,0
-Bowie,30,U.S. House,,DEM,Iro Omere,246,35,126,85,0,0
-Bowie,30,U.S. House,,LIB,John Simmons,14,1,0,13,0,0
-Bowie,30,U.S. House,,,Over Votes,0,0,0,0,0,0
-Bowie,30,U.S. House,,,Under Votes,10,1,5,4,0,0
+Bowie,30,U.S. House,4,REP,Pat Fallon,969,18,477,474,0,0
+Bowie,30,U.S. House,4,DEM,Iro Omere,246,35,126,85,0,0
+Bowie,30,U.S. House,4,LIB,John Simmons,14,1,0,13,0,0
+Bowie,30,U.S. House,4,,Over Votes,0,0,0,0,0,0
+Bowie,30,U.S. House,4,,Under Votes,10,1,5,4,0,0
 Bowie,30,Governor,,REP,Greg Abbott,986,22,482,482,0,0
 Bowie,30,Governor,,DEM,Beto O'Rourke,239,32,121,86,0,0
 Bowie,30,Governor,,LIB,Mark Tippetts,7,0,1,6,0,0
