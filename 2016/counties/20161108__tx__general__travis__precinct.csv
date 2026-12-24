@@ -485,7 +485,7 @@ Travis,460 B Austin,Registered Voters,,,,575
 Travis,461 A Austin,Registered Voters,,,,4922
 Travis,463 A Austin,Registered Voters,,,,1251
 Travis,463 B Austin,Registered Voters,,,,2267
-Travis,TRAVIS TX,Registered Voters,,,,732030
+Travis,Total,Registered Voters,,,,732030
 Travis,101 A,Ballots Cast,,,,2486
 Travis,101 B,Ballots Cast,,,,315
 Travis,101 C Austin,Ballots Cast,,,,2
@@ -972,7 +972,7 @@ Travis,460 B Austin,Ballots Cast,,,,390
 Travis,461 A Austin,Ballots Cast,,,,3283
 Travis,463 A Austin,Ballots Cast,,,,867
 Travis,463 B Austin,Ballots Cast,,,,1434
-Travis,TRAVIS TX,Ballots Cast,,,,477588
+Travis,Total,Ballots Cast,,,,477588
 Travis,101 A,President,,Dem,Hillary Clinton,1898
 Travis,101 B,President,,Dem,Hillary Clinton,241
 Travis,101 C Austin,President,,Dem,Hillary Clinton,2
@@ -1459,7 +1459,7 @@ Travis,460 B Austin,President,,Dem,Hillary Clinton,287
 Travis,461 A Austin,President,,Dem,Hillary Clinton,2536
 Travis,463 A Austin,President,,Dem,Hillary Clinton,602
 Travis,463 B Austin,President,,Dem,Hillary Clinton,1026
-Travis,TRAVIS TX,President,,Dem,Hillary Clinton,308260
+Travis,Total,President,,Dem,Hillary Clinton,308260
 Travis,101 A,President,,Rep,Donald Trump,412
 Travis,101 B,President,,Rep,Donald Trump,55
 Travis,101 C Austin,President,,Rep,Donald Trump,0
@@ -1946,7 +1946,7 @@ Travis,460 B Austin,President,,Rep,Donald Trump,64
 Travis,461 A Austin,President,,Rep,Donald Trump,404
 Travis,463 A Austin,President,,Rep,Donald Trump,180
 Travis,463 B Austin,President,,Rep,Donald Trump,266
-Travis,TRAVIS TX,President,,Rep,Donald Trump,127209
+Travis,Total,President,,Rep,Donald Trump,127209
 Travis,101 A,President,,Lbt,Gary Johnson,86
 Travis,101 B,President,,Lbt,Gary Johnson,8
 Travis,101 C Austin,President,,Lbt,Gary Johnson,0
@@ -2433,7 +2433,7 @@ Travis,460 B Austin,President,,Lbt,Gary Johnson,16
 Travis,461 A Austin,President,,Lbt,Gary Johnson,182
 Travis,463 A Austin,President,,Lbt,Gary Johnson,50
 Travis,463 B Austin,President,,Lbt,Gary Johnson,73
-Travis,TRAVIS TX,President,,Lbt,Gary Johnson,21958
+Travis,Total,President,,Lbt,Gary Johnson,21958
 Travis,101 A,President,,Grn,Jill Stein,40
 Travis,101 B,President,,Grn,Jill Stein,5
 Travis,101 C Austin,President,,Grn,Jill Stein,0
@@ -2920,7 +2920,7 @@ Travis,460 B Austin,President,,Grn,Jill Stein,13
 Travis,461 A Austin,President,,Grn,Jill Stein,86
 Travis,463 A Austin,President,,Grn,Jill Stein,14
 Travis,463 B Austin,President,,Grn,Jill Stein,40
-Travis,TRAVIS TX,President,,Grn,Jill Stein,7462
+Travis,Total,President,,Grn,Jill Stein,7462
 Travis,101 A,President,,,Evan McMullin,4
 Travis,101 B,President,,,Evan McMullin,0
 Travis,101 C Austin,President,,,Evan McMullin,0
@@ -3407,7 +3407,7 @@ Travis,460 B Austin,President,,,Evan McMullin,4
 Travis,461 A Austin,President,,,Evan McMullin,14
 Travis,463 A Austin,President,,,Evan McMullin,1
 Travis,463 B Austin,President,,,Evan McMullin,3
-Travis,TRAVIS TX,President,,,Evan McMullin,3341
+Travis,Total,President,,,Evan McMullin,3341
 Travis,101 A,President,,,Write-ins,0
 Travis,101 B,President,,,Write-ins,0
 Travis,101 C Austin,President,,,Write-ins,0
@@ -3894,7 +3894,7 @@ Travis,460 B Austin,President,,,Write-ins,1
 Travis,461 A Austin,President,,,Write-ins,3
 Travis,463 A Austin,President,,,Write-ins,1
 Travis,463 B Austin,President,,,Write-ins,0
-Travis,TRAVIS TX,President,,,Write-ins,490
+Travis,Total,President,,,Write-ins,490
 Travis,101 A,U.S. House,35,DEM,Lloyd Doggett,1932
 Travis,101 B,U.S. House,35,DEM,Lloyd Doggett,242
 Travis,101 C Austin,U.S. House,35,DEM,Lloyd Doggett,2
@@ -6823,38 +6823,38 @@ Travis,450 A,State House,51,GRN,Katja Gruene,0
 Travis,450 B Austin,State House,51,GRN,Katja Gruene,54
 Travis,450 C Austin,State House,51,GRN,Katja Gruene,164
 Travis,452 A Austin,State House,51,GRN,Katja Gruene,97
-Travis,TRAVIS TX,U.S. House,10,REP,Michael McCaul,38657
-Travis,TRAVIS TX,U.S. House,10,DEM,Tawana Cadien,66124
-Travis,TRAVIS TX,U.S. House,10,LBT,Bill Kelsey,6659
-Travis,TRAVIS TX,U.S. House,17,REP,Bill Flores,17670
-Travis,TRAVIS TX,U.S. House,17,DEM,William Matta,31752
-Travis,TRAVIS TX,U.S. House,17,LBT,Clark Patterson,3336
-Travis,TRAVIS TX,U.S. House,21,REP,Lamar Smith,28245
-Travis,TRAVIS TX,U.S. House,21,DEM,Tom Wakely,60488
-Travis,TRAVIS TX,U.S. House,21,LBT,Mark Loewe,5480
-Travis,TRAVIS TX,U.S. House,21,GRN,Tony Diaz,3690
-Travis,TRAVIS TX,U.S. House,25,REP,Roger Williams,55785
-Travis,TRAVIS TX,U.S. House,25,DEM,Kathi Thomas,76336
-Travis,TRAVIS TX,U.S. House,25,LBT,Loren Schneiderman,6666
-Travis,TRAVIS TX,U.S. House,35,REP,Susan Narvaiz,9606
-Travis,TRAVIS TX,U.S. House,35,DEM,Lloyd Doggett,45102
-Travis,TRAVIS TX,U.S. House,35,LBT,Rhett Smith,2473
-Travis,TRAVIS TX,U.S. House,35,GRN,Scott Trimble,1653
-Travis,TRAVIS TX,State Senate,21,DEM,Judith Zaffrini,34024
-Travis,TRAVIS TX,State Senate,24,REP,Dawn Buckingham,20466
-Travis,TRAVIS TX,State Senate,24,DEM,Virginia Leeder,11427
-Travis,TRAVIS TX,State House,46,REP,Gabriel Nila,10209
-Travis,TRAVIS TX,State House,46,DEM,Dawnna Dukes,37457
-Travis,TRAVIS TX,State House,46,LBT,Kevin Ludlow,3445
-Travis,TRAVIS TX,State House,46,GRN,Adam Greeley,2178
-Travis,TRAVIS TX,State House,47,REP,Paul Workman,54785
-Travis,TRAVIS TX,State House,47,DEM,Ana Jordan,42635
-Travis,TRAVIS TX,State House,47,LBT,Scott McKinley,4838
-Travis,TRAVIS TX,State House,48,DEM,Donna Howard,60512
-Travis,TRAVIS TX,State House,48,LBT,Ben Easton,15702
-Travis,TRAVIS TX,State House,49,DEM,Gina Hinojosa,68398
-Travis,TRAVIS TX,State House,49,LBT,Rick Perkins,12631
-Travis,TRAVIS TX,State House,50,REP,Ceasar Ruiz,24882
-Travis,TRAVIS TX,State House,50,DEM,Celia Israel,43637
-Travis,TRAVIS TX,State House,51,DEM,Eddie Rodriguez,42082
-Travis,TRAVIS TX,State House,51,GRN,Katja Gruene,6162
+Travis,Total,U.S. House,10,REP,Michael McCaul,38657
+Travis,Total,U.S. House,10,DEM,Tawana Cadien,66124
+Travis,Total,U.S. House,10,LBT,Bill Kelsey,6659
+Travis,Total,U.S. House,17,REP,Bill Flores,17670
+Travis,Total,U.S. House,17,DEM,William Matta,31752
+Travis,Total,U.S. House,17,LBT,Clark Patterson,3336
+Travis,Total,U.S. House,21,REP,Lamar Smith,28245
+Travis,Total,U.S. House,21,DEM,Tom Wakely,60488
+Travis,Total,U.S. House,21,LBT,Mark Loewe,5480
+Travis,Total,U.S. House,21,GRN,Tony Diaz,3690
+Travis,Total,U.S. House,25,REP,Roger Williams,55785
+Travis,Total,U.S. House,25,DEM,Kathi Thomas,76336
+Travis,Total,U.S. House,25,LBT,Loren Schneiderman,6666
+Travis,Total,U.S. House,35,REP,Susan Narvaiz,9606
+Travis,Total,U.S. House,35,DEM,Lloyd Doggett,45102
+Travis,Total,U.S. House,35,LBT,Rhett Smith,2473
+Travis,Total,U.S. House,35,GRN,Scott Trimble,1653
+Travis,Total,State Senate,21,DEM,Judith Zaffrini,34024
+Travis,Total,State Senate,24,REP,Dawn Buckingham,20466
+Travis,Total,State Senate,24,DEM,Virginia Leeder,11427
+Travis,Total,State House,46,REP,Gabriel Nila,10209
+Travis,Total,State House,46,DEM,Dawnna Dukes,37457
+Travis,Total,State House,46,LBT,Kevin Ludlow,3445
+Travis,Total,State House,46,GRN,Adam Greeley,2178
+Travis,Total,State House,47,REP,Paul Workman,54785
+Travis,Total,State House,47,DEM,Ana Jordan,42635
+Travis,Total,State House,47,LBT,Scott McKinley,4838
+Travis,Total,State House,48,DEM,Donna Howard,60512
+Travis,Total,State House,48,LBT,Ben Easton,15702
+Travis,Total,State House,49,DEM,Gina Hinojosa,68398
+Travis,Total,State House,49,LBT,Rick Perkins,12631
+Travis,Total,State House,50,REP,Ceasar Ruiz,24882
+Travis,Total,State House,50,DEM,Celia Israel,43637
+Travis,Total,State House,51,DEM,Eddie Rodriguez,42082
+Travis,Total,State House,51,GRN,Katja Gruene,6162
