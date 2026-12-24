@@ -45,14 +45,14 @@ Rains,407,Straight Party,,Undervotes,,4,77,44,125
 Rains,408,Straight Party,,Undervotes,,5,61,49,115
 Rains,Total,Straight Party,,Undervotes,,86,618,310,1014
 Rains,101,Straight Party,,Overvotes,,0,0,0,0
-Rains,102,Straight Party,,Overvotes,,0,0,1,0
+Rains,102,Straight Party,,Overvotes,,0,0,0,0
 Rains,203,Straight Party,,Overvotes,,0,0,0,0
 Rains,204,Straight Party,,Overvotes,,0,0,0,0
 Rains,305,Straight Party,,Overvotes,,0,0,0,0
 Rains,306,Straight Party,,Overvotes,,0,0,0,0
 Rains,407,Straight Party,,Overvotes,,0,0,0,0
 Rains,408,Straight Party,,Overvotes,,0,0,0,0
-Rains,Total,Straight Party,,Overvotes,,0,0,1,0
+Rains,Total,Straight Party,,Overvotes,,0,0,0,0
 Rains,101,U.S. Senate,,Ted Cruz,REP,32,401,187,620
 Rains,102,U.S. Senate,,Ted Cruz,REP,23,165,127,315
 Rains,203,U.S. Senate,,Ted Cruz,REP,47,497,193,737
@@ -95,9 +95,9 @@ Rains,203,U.S. Senate,,Undervotes,,0,2,1,3
 Rains,204,U.S. Senate,,Undervotes,,0,0,1,1
 Rains,305,U.S. Senate,,Undervotes,,0,0,0,0
 Rains,306,U.S. Senate,,Undervotes,,0,2,0,2
-Rains,407,U.S. Senate,,Undervotes,,0,2,0,0
+Rains,407,U.S. Senate,,Undervotes,,0,2,0,2
 Rains,408,U.S. Senate,,Undervotes,,0,0,0,0
-Rains,Total,U.S. Senate,,Undervotes,,0,11,4,13
+Rains,Total,U.S. Senate,,Undervotes,,0,11,4,15
 Rains,101,U.S. Senate,,Overvotes,,0,0,0,0
 Rains,102,U.S. Senate,,Overvotes,,0,0,0,0
 Rains,203,U.S. Senate,,Overvotes,,0,0,0,0
@@ -107,7 +107,7 @@ Rains,306,U.S. Senate,,Overvotes,,0,0,0,0
 Rains,407,U.S. Senate,,Overvotes,,0,0,0,0
 Rains,408,U.S. Senate,,Overvotes,,0,0,0,0
 Rains,Total,U.S. Senate,,Overvotes,,0,0,0,0
-Rains,101,U.S. House,4,John Ratcliffe,REP,31,34,183,608
+Rains,101,U.S. House,4,John Ratcliffe,REP,31,394,183,608
 Rains,102,U.S. House,4,John Ratcliffe,REP,24,166,126,316
 Rains,203,U.S. House,4,John Ratcliffe,REP,45,487,190,722
 Rains,204,U.S. House,4,John Ratcliffe,REP,29,216,56,301
@@ -115,7 +115,7 @@ Rains,305,U.S. House,4,John Ratcliffe,REP,43,285,114,442
 Rains,306,U.S. House,4,John Ratcliffe,REP,24,276,111,411
 Rains,407,U.S. House,4,John Ratcliffe,REP,22,307,138,467
 Rains,408,U.S. House,4,John Ratcliffe,REP,28,199,161,388
-Rains,Total,U.S. House,4,John Ratcliffe,REP,246,1970,1079,3655
+Rains,Total,U.S. House,4,John Ratcliffe,REP,246,2330,1079,3655
 Rains,101,U.S. House,4,Catherine Krantz,DEM,10,44,21,75
 Rains,102,U.S. House,4,Catherine Krantz,DEM,15,32,24,71
 Rains,203,U.S. House,4,Catherine Krantz,DEM,14,78,18,110
@@ -140,9 +140,9 @@ Rains,203,U.S. House,4,Cast Votes,,62,566,211,839
 Rains,204,U.S. House,4,Cast Votes,,35,248,64,347
 Rains,305,U.S. House,4,Cast Votes,,55,331,141,527
 Rains,306,U.S. House,4,Cast Votes,,40,356,159,555
-Rains,407,U.S. House,4,Cast Votes,,28,351,164,553
+Rains,407,U.S. House,4,Cast Votes,,28,361,164,553
 Rains,408,U.S. House,4,Cast Votes,,37,243,190,470
-Rains,Total,U.S. House,4,Cast Votes,,337,2735,1289,4371
+Rains,Total,U.S. House,4,Cast Votes,,337,2745,1289,4371
 Rains,101,U.S. House,4,Undervotes,,0,4,4,8
 Rains,102,U.S. House,4,Undervotes,,0,3,2,5
 Rains,203,U.S. House,4,Undervotes,,0,5,1,6
@@ -176,9 +176,9 @@ Rains,203,Governor,,Lupe Valdez,DEM,8,63,11,82
 Rains,204,Governor,,Lupe Valdez,DEM,5,29,4,38
 Rains,305,Governor,,Lupe Valdez,DEM,10,35,20,65
 Rains,306,Governor,,Lupe Valdez,DEM,15,73,42,130
-Rains,407,Governor,,Lupe Valdez,DEM,5,39,21,55
+Rains,407,Governor,,Lupe Valdez,DEM,5,39,21,65
 Rains,408,Governor,,Lupe Valdez,DEM,8,35,21,64
-Rains,Total,Governor,,Lupe Valdez,DEM,70,333,163,556
+Rains,Total,Governor,,Lupe Valdez,DEM,70,333,163,566
 Rains,101,Governor,,Mark Jay Tippetts,LIB,0,1,2,3
 Rains,102,Governor,,Mark Jay Tippetts,LIB,0,2,1,3
 Rains,203,Governor,,Mark Jay Tippetts,LIB,0,2,1,3
@@ -201,20 +201,20 @@ Rains,101,Governor,,Undervotes,,0,4,0,4
 Rains,102,Governor,,Undervotes,,0,0,1,1
 Rains,203,Governor,,Undervotes,,0,0,1,1
 Rains,204,Governor,,Undervotes,,0,0,0,0
-Rains,305,Governor,,Undervotes,,1,0,2,0
+Rains,305,Governor,,Undervotes,,1,1,0,2
 Rains,306,Governor,,Undervotes,,0,0,1,1
 Rains,407,Governor,,Undervotes,,0,0,0,0
-Rains,408,Governor,,Undervotes,,1,0,1,0
-Rains,Total,Governor,,Undervotes,,2,4,6,7
+Rains,408,Governor,,Undervotes,,0,1,0,1
+Rains,Total,Governor,,Undervotes,,1,6,3,10
 Rains,101,Governor,,Overvotes,,0,0,0,0
 Rains,102,Governor,,Overvotes,,0,0,0,0
-Rains,203,Governor,,Overvotes,,1,2,1,0
+Rains,203,Governor,,Overvotes,,0,0,0,0
 Rains,204,Governor,,Overvotes,,0,0,0,0
 Rains,305,Governor,,Overvotes,,0,0,0,0
-Rains,306,Governor,,Overvotes,,1,1,2,0
+Rains,306,Governor,,Overvotes,,0,0,0,0
 Rains,407,Governor,,Overvotes,,0,0,0,0
 Rains,408,Governor,,Overvotes,,0,0,0,0
-Rains,Total,Governor,,Overvotes,,2,3,3,0
+Rains,Total,Governor,,Overvotes,,0,0,0,0
 Rains,101,Lieutenant Governor,,Dan Patrick,REP,29,389,179,597
 Rains,102,Lieutenant Governor,,Dan Patrick,REP,26,168,120,314
 Rains,203,Lieutenant Governor,,Dan Patrick,REP,45,493,193,731
@@ -252,14 +252,14 @@ Rains,407,Lieutenant Governor,,Cast Votes,,28,362,167,557
 Rains,408,Lieutenant Governor,,Cast Votes,,37,249,188,474
 Rains,Total,Lieutenant Governor,,Cast Votes,,336,2765,1292,4393
 Rains,101,Lieutenant Governor,,Undervotes,,0,7,3,10
-Rains,102,Lieutenant Governor,,Undervotes,,0,0,7,2
-Rains,203,Lieutenant Governor,,Undervotes,,1,3,1,0
+Rains,102,Lieutenant Governor,,Undervotes,,0,0,2,2
+Rains,203,Lieutenant Governor,,Undervotes,,1,3,1,5
 Rains,204,Lieutenant Governor,,Undervotes,,0,0,0,0
-Rains,305,Lieutenant Governor,,Undervotes,,1,1,2,0
+Rains,305,Lieutenant Governor,,Undervotes,,1,1,0,2
 Rains,306,Lieutenant Governor,,Undervotes,,0,2,2,4
-Rains,407,Lieutenant Governor,,Undervotes,,2,0,2,0
+Rains,407,Lieutenant Governor,,Undervotes,,0,2,0,2
 Rains,408,Lieutenant Governor,,Undervotes,,0,0,3,3
-Rains,Total,Lieutenant Governor,,Undervotes,,4,13,20,19
+Rains,Total,Lieutenant Governor,,Undervotes,,2,15,11,28
 Rains,101,Lieutenant Governor,,Overvotes,,0,0,0,0
 Rains,102,Lieutenant Governor,,Overvotes,,0,0,0,0
 Rains,203,Lieutenant Governor,,Overvotes,,0,0,0,0
@@ -309,11 +309,11 @@ Rains,101,Attorney General,,Undervotes,,0,6,3,9
 Rains,102,Attorney General,,Undervotes,,0,1,1,2
 Rains,203,Attorney General,,Undervotes,,1,4,1,6
 Rains,204,Attorney General,,Undervotes,,0,1,0,1
-Rains,305,Attorney General,,Undervotes,,1,3,0,0
+Rains,305,Attorney General,,Undervotes,,1,1,1,3
 Rains,306,Attorney General,,Undervotes,,0,3,1,4
 Rains,407,Attorney General,,Undervotes,,0,3,2,5
 Rains,408,Attorney General,,Undervotes,,0,2,2,4
-Rains,Total,Attorney General,,Undervotes,,2,23,10,31
+Rains,Total,Attorney General,,Undervotes,,2,21,11,34
 Rains,101,Attorney General,,Overvotes,,0,0,0,0
 Rains,102,Attorney General,,Overvotes,,0,0,0,0
 Rains,203,Attorney General,,Overvotes,,0,0,0,0
@@ -360,14 +360,14 @@ Rains,407,Comptroller of Public Accounts,,Cast Votes,,28,359,161,548
 Rains,408,Comptroller of Public Accounts,,Cast Votes,,37,189,474,700
 Rains,Total,Comptroller of Public Accounts,,Cast Votes,,336,2692,1568,4596
 Rains,101,Comptroller of Public Accounts,,Undervotes,,0,9,5,14
-Rains,102,Comptroller of Public Accounts,,Undervotes,,4,2,2,4
+Rains,102,Comptroller of Public Accounts,,Undervotes,,0,2,2,4
 Rains,203,Comptroller of Public Accounts,,Undervotes,,0,0,0,0
 Rains,204,Comptroller of Public Accounts,,Undervotes,,0,1,0,1
 Rains,305,Comptroller of Public Accounts,,Undervotes,,1,4,3,8
 Rains,306,Comptroller of Public Accounts,,Undervotes,,0,4,2,6
 Rains,407,Comptroller of Public Accounts,,Undervotes,,0,0,0,0
 Rains,408,Comptroller of Public Accounts,,Undervotes,,0,1,2,3
-Rains,Total,Comptroller of Public Accounts,,Undervotes,,5,21,14,36
+Rains,Total,Comptroller of Public Accounts,,Undervotes,,1,21,14,36
 Rains,101,Comptroller of Public Accounts,,Overvotes,,0,0,0,0
 Rains,102,Comptroller of Public Accounts,,Overvotes,,0,0,0,0
 Rains,203,Comptroller of Public Accounts,,Overvotes,,1,3,0,4
@@ -549,15 +549,15 @@ Rains,407,State Senate,2,Bob Hall,REP,22,313,137,472
 Rains,408,State Senate,2,Bob Hall,REP,28,204,161,393
 Rains,Total,State Senate,2,Bob Hall,REP,250,2348,1085,3683
 Rains,101,State Senate,2,Kendall Scudder,DEM,9,45,23,77
-Rains,102,State Senate,2,Kendall Scudder,DEM,33,27,75,0
+Rains,102,State Senate,2,Kendall Scudder,DEM,15,33,27,75
 Rains,203,State Senate,2,Kendall Scudder,DEM,14,73,18,105
 Rains,204,State Senate,2,Kendall Scudder,DEM,6,30,7,43
 Rains,305,State Senate,2,Kendall Scudder,DEM,10,49,26,85
 Rains,306,State Senate,2,Kendall Scudder,DEM,16,77,46,139
 Rains,407,State Senate,2,Kendall Scudder,DEM,6,48,25,79
 Rains,408,State Senate,2,Kendall Scudder,DEM,9,42,29,80
-Rains,Total,State Senate,2,Kendall Scudder,DEM,103,391,249,608
-Rains,101,State Senate,2,Cast Votes,,41,438,207,586
+Rains,Total,State Senate,2,Kendall Scudder,DEM,85,397,201,683
+Rains,101,State Senate,2,Cast Votes,,41,438,207,686
 Rains,102,State Senate,2,Cast Votes,,39,199,153,391
 Rains,203,State Senate,2,Cast Votes,,60,567,210,837
 Rains,204,State Senate,2,Cast Votes,,35,249,65,349
@@ -565,16 +565,16 @@ Rains,305,State Senate,2,Cast Votes,,55,330,141,526
 Rains,306,State Senate,2,Cast Votes,,40,355,158,553
 Rains,407,State Senate,2,Cast Votes,,28,361,162,551
 Rains,408,State Senate,2,Cast Votes,,37,246,190,473
-Rains,Total,State Senate,2,Cast Votes,,335,2745,1286,4266
+Rains,Total,State Senate,2,Cast Votes,,335,2745,1286,4366
 Rains,101,State Senate,2,Undervotes,,0,7,5,12
 Rains,102,State Senate,2,Undervotes,,0,3,1,4
 Rains,203,State Senate,2,Undervotes,,2,4,2,8
 Rains,204,State Senate,2,Undervotes,,0,2,0,2
-Rains,305,State Senate,2,Undervotes,,1,6,8,0
-Rains,306,State Senate,2,Undervotes,,7,2,9,0
-Rains,407,State Senate,2,Undervotes,,0,5,0,0
+Rains,305,State Senate,2,Undervotes,,1,6,1,8
+Rains,306,State Senate,2,Undervotes,,0,7,2,9
+Rains,407,State Senate,2,Undervotes,,0,3,5,8
 Rains,408,State Senate,2,Undervotes,,0,3,1,4
-Rains,Total,State Senate,2,Undervotes,,10,32,26,30
+Rains,Total,State Senate,2,Undervotes,,3,35,17,55
 Rains,101,State Senate,2,Overvotes,,0,0,0,0
 Rains,102,State Senate,2,Overvotes,,0,0,0,0
 Rains,203,State Senate,2,Overvotes,,0,0,0,0
@@ -611,7 +611,7 @@ Rains,306,State Representative,5,Cast Votes,,39,358,158,555
 Rains,407,State Representative,5,Cast Votes,,28,356,164,548
 Rains,408,State Representative,5,Cast Votes,,37,240,190,467
 Rains,Total,State Representative,5,Cast Votes,,334,2729,1287,4350
-Rains,101,State Representative,5,Undervotes,,0,7,12,0
+Rains,101,State Representative,5,Undervotes,,0,7,5,12
 Rains,102,State Representative,5,Undervotes,,0,7,1,8
 Rains,203,State Representative,5,Undervotes,,2,8,0,10
 Rains,204,State Representative,5,Undervotes,,0,3,0,3
@@ -619,7 +619,7 @@ Rains,305,State Representative,5,Undervotes,,1,5,4,10
 Rains,306,State Representative,5,Undervotes,,1,4,2,7
 Rains,407,State Representative,5,Undervotes,,0,8,3,11
 Rains,408,State Representative,5,Undervotes,,0,0,0,0
-Rains,Total,State Representative,5,Undervotes,,4,42,22,49
+Rains,Total,State Representative,5,Undervotes,,4,42,15,61
 Rains,101,State Representative,5,Overvotes,,0,0,0,0
 Rains,102,State Representative,5,Overvotes,,0,0,0,0
 Rains,203,State Representative,5,Overvotes,,0,0,0,0

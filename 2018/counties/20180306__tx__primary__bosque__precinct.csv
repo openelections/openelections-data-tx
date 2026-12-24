@@ -1,28 +1,28 @@
 county,precinct,office,district,candidate,party,votes,early_voting,election_day
-Bosque,1,Ballots Cast,,,REP,246,29,117
+Bosque,1,Ballots Cast,,,REP,146,29,117
 Bosque,2,Ballots Cast,,,REP,171,39,132
-Bosque,3,Ballots Cast,,,REP,269,112,156
+Bosque,3,Ballots Cast,,,REP,268,112,156
 Bosque,4,Ballots Cast,,,REP,111,49,62
 Bosque,5,Ballots Cast,,,REP,245,95,150
-Bosque,6,Ballots Cast,,,REP,199,61,137
+Bosque,6,Ballots Cast,,,REP,198,61,137
 Bosque,7,Ballots Cast,,,REP,202,65,137
 Bosque,8,Ballots Cast,,,REP,592,251,341
 Bosque,9,Ballots Cast,,,REP,269,92,177
 Bosque,10,Ballots Cast,,,REP,221,19,202
 Bosque,11,Ballots Cast,,,REP,148,38,110
-Bosque,Total,Ballots Cast,,,REP,2673,850,1721
+Bosque,Total,Ballots Cast,,,REP,2571,850,1721
 Bosque,1,Ballots Cast,,,DEM,20,2,18
 Bosque,2,Ballots Cast,,,DEM,40,13,27
-Bosque,3,Ballots Cast,,,DEM,25,7,19
+Bosque,3,Ballots Cast,,,DEM,25,7,18
 Bosque,4,Ballots Cast,,,DEM,9,1,8
 Bosque,5,Ballots Cast,,,DEM,60,35,25
 Bosque,6,Ballots Cast,,,DEM,42,11,31
-Bosque,7,Ballots Cast,,,DEM,20,12,9
+Bosque,7,Ballots Cast,,,DEM,20,12,8
 Bosque,8,Ballots Cast,,,DEM,73,26,47
 Bosque,9,Ballots Cast,,,DEM,31,13,18
 Bosque,10,Ballots Cast,,,DEM,43,10,33
 Bosque,11,Ballots Cast,,,DEM,29,14,15
-Bosque,Total,Ballots Cast,,,DEM,392,144,250
+Bosque,Total,Ballots Cast,,,DEM,392,144,248
 Bosque,1,U.S. Senate,,Ted Cruz,REP,130,24,106
 Bosque,2,U.S. Senate,,Ted Cruz,REP,149,35,114
 Bosque,3,U.S. Senate,,Ted Cruz,REP,230,94,136
@@ -110,7 +110,7 @@ Bosque,Total,U.S. Senate,,Under Votes,REP,110,44,66
 Bosque,1,U.S. House,25,Roger Williams,REP,113,22,91
 Bosque,2,U.S. House,25,Roger Williams,REP,137,37,100
 Bosque,3,U.S. House,25,Roger Williams,REP,204,83,121
-Bosque,4,U.S. House,25,Roger Williams,REP,99,33,55
+Bosque,4,U.S. House,25,Roger Williams,REP,88,33,55
 Bosque,5,U.S. House,25,Roger Williams,REP,197,77,120
 Bosque,6,U.S. House,25,Roger Williams,REP,163,52,111
 Bosque,7,U.S. House,25,Roger Williams,REP,158,49,109
@@ -118,7 +118,7 @@ Bosque,8,U.S. House,25,Roger Williams,REP,460,194,266
 Bosque,9,U.S. House,25,Roger Williams,REP,209,76,133
 Bosque,10,U.S. House,25,Roger Williams,REP,168,14,154
 Bosque,11,U.S. House,25,Roger Williams,REP,110,27,83
-Bosque,Total,U.S. House,25,Roger Williams,REP,2018,664,1343
+Bosque,Total,U.S. House,25,Roger Williams,REP,2007,664,1343
 Bosque,1,U.S. House,25,Over Votes,REP,0,0,
 Bosque,2,U.S. House,25,Over Votes,REP,0,0,0
 Bosque,3,U.S. House,25,Over Votes,REP,0,0,0
@@ -146,15 +146,15 @@ Bosque,Total,U.S. House,25,Under Votes,REP,564,186,378
 Bosque,1,Governor,,Greg Abbott,REP,123,22,101
 Bosque,2,Governor,,Greg Abbott,REP,156,37,119
 Bosque,3,Governor,,Greg Abbott,REP,241,101,140
-Bosque,4,Governor,,Greg Abbott,REP,99,90,59
+Bosque,4,Governor,,Greg Abbott,REP,99,40,59
 Bosque,5,Governor,,Greg Abbott,REP,225,89,136
 Bosque,6,Governor,,Greg Abbott,REP,176,58,118
-Bosque,7,Governor,,Greg Abbott,REP,180,59,122
+Bosque,7,Governor,,Greg Abbott,REP,180,58,122
 Bosque,8,Governor,,Greg Abbott,REP,509,211,298
 Bosque,9,Governor,,Greg Abbott,REP,237,76,161
-Bosque,10,Governor,,Greg Abbott,REP,196,14,102
+Bosque,10,Governor,,Greg Abbott,REP,196,14,182
 Bosque,11,Governor,,Greg Abbott,REP,130,28,102
-Bosque,Total,Governor,,Greg Abbott,REP,2272,785,1458
+Bosque,Total,Governor,,Greg Abbott,REP,2272,734,1538
 Bosque,1,Governor,,Barbara Krueger,REP,11,2,9
 Bosque,2,Governor,,Barbara Krueger,REP,5,0,5
 Bosque,3,Governor,,Barbara Krueger,REP,15,8,7
@@ -221,12 +221,12 @@ Bosque,3,Lieutenant Governor,,Scott Milder,REP,56,23,33
 Bosque,4,Lieutenant Governor,,Scott Milder,REP,21,12,9
 Bosque,5,Lieutenant Governor,,Scott Milder,REP,43,13,30
 Bosque,6,Lieutenant Governor,,Scott Milder,REP,39,9,30
-Bosque,7,Lieutenant Governor,,Scott Milder,REP,49,15,33
+Bosque,7,Lieutenant Governor,,Scott Milder,REP,48,15,33
 Bosque,8,Lieutenant Governor,,Scott Milder,REP,179,83,96
 Bosque,9,Lieutenant Governor,,Scott Milder,REP,65,25,40
 Bosque,10,Lieutenant Governor,,Scott Milder,REP,64,7,57
 Bosque,11,Lieutenant Governor,,Scott Milder,REP,36,12,24
-Bosque,Total,Lieutenant Governor,,Scott Milder,REP,617,210,406
+Bosque,Total,Lieutenant Governor,,Scott Milder,REP,616,210,406
 Bosque,1,Lieutenant Governor,,Over Votes,REP,3,0,3
 Bosque,2,Lieutenant Governor,,Over Votes,REP,0,0,0
 Bosque,3,Lieutenant Governor,,Over Votes,REP,0,0,0
@@ -281,15 +281,15 @@ Bosque,3,Attorney General,,Under Votes,REP,74,31,43
 Bosque,4,Attorney General,,Under Votes,REP,26,16,10
 Bosque,5,Attorney General,,Under Votes,REP,42,18,24
 Bosque,6,Attorney General,,Under Votes,REP,31,11,20
-Bosque,7,Attorney General,,Under Votes,REP,39,13,25
+Bosque,7,Attorney General,,Under Votes,REP,38,13,25
 Bosque,8,Attorney General,,Under Votes,REP,137,55,82
 Bosque,9,Attorney General,,Under Votes,REP,59,19,40
 Bosque,10,Attorney General,,Under Votes,REP,41,5,36
 Bosque,11,Attorney General,,Under Votes,REP,38,13,25
-Bosque,Total,Attorney General,,Under Votes,REP,554,192,361
+Bosque,Total,Attorney General,,Under Votes,REP,553,192,361
 Bosque,1,Comptroller of Public Accounts,,Glenn Heger,REP,112,24,88
 Bosque,2,Comptroller of Public Accounts,,Glenn Heger,REP,131,34,97
-Bosque,3,Comptroller of Public Accounts,,Glenn Heger,REP,104,79,105
+Bosque,3,Comptroller of Public Accounts,,Glenn Heger,REP,184,79,105
 Bosque,4,Comptroller of Public Accounts,,Glenn Heger,REP,82,31,51
 Bosque,5,Comptroller of Public Accounts,,Glenn Heger,REP,198,75,123
 Bosque,6,Comptroller of Public Accounts,,Glenn Heger,REP,162,51,111
@@ -298,7 +298,7 @@ Bosque,8,Comptroller of Public Accounts,,Glenn Heger,REP,446,185,261
 Bosque,9,Comptroller of Public Accounts,,Glenn Heger,REP,200,70,130
 Bosque,10,Comptroller of Public Accounts,,Glenn Heger,REP,170,12,158
 Bosque,11,Comptroller of Public Accounts,,Glenn Heger,REP,108,27,81
-Bosque,Total,Comptroller of Public Accounts,,Glenn Heger,REP,1862,634,1308
+Bosque,Total,Comptroller of Public Accounts,,Glenn Heger,REP,1942,634,1308
 Bosque,1,Comptroller of Public Accounts,,Over Votes,REP,0,0,
 Bosque,2,Comptroller of Public Accounts,,Over Votes,REP,0,0,0
 Bosque,3,Comptroller of Public Accounts,,Over Votes,REP,0,0,0
@@ -313,7 +313,7 @@ Bosque,11,Comptroller of Public Accounts,,Over Votes,REP,0,0,0
 Bosque,Total,Comptroller of Public Accounts,,Over Votes,REP,0,0,0
 Bosque,1,Comptroller of Public Accounts,,Under Votes,REP,34,5,29
 Bosque,2,Comptroller of Public Accounts,,Under Votes,REP,40,5,35
-Bosque,3,Comptroller of Public Accounts,,Under Votes,REP,94,33,51
+Bosque,3,Comptroller of Public Accounts,,Under Votes,REP,84,33,51
 Bosque,4,Comptroller of Public Accounts,,Under Votes,REP,29,18,11
 Bosque,5,Comptroller of Public Accounts,,Under Votes,REP,47,20,27
 Bosque,6,Comptroller of Public Accounts,,Under Votes,REP,36,10,26
@@ -322,10 +322,10 @@ Bosque,8,Comptroller of Public Accounts,,Under Votes,REP,146,66,80
 Bosque,9,Comptroller of Public Accounts,,Under Votes,REP,69,22,47
 Bosque,10,Comptroller of Public Accounts,,Under Votes,REP,51,7,44
 Bosque,11,Comptroller of Public Accounts,,Under Votes,REP,40,11,29
-Bosque,Total,Comptroller of Public Accounts,,Under Votes,REP,639,216,413
+Bosque,Total,Comptroller of Public Accounts,,Under Votes,REP,629,216,413
 Bosque,1,Commissioner of the General Land Office,,Davey Edwards,REP,19,3,16
 Bosque,2,Commissioner of the General Land Office,,Davey Edwards,REP,14,2,12
-Bosque,3,Commissioner of the General Land Office,,Davey Edwards,REP,19,9,11
+Bosque,3,Commissioner of the General Land Office,,Davey Edwards,REP,19,8,11
 Bosque,4,Commissioner of the General Land Office,,Davey Edwards,REP,15,6,9
 Bosque,5,Commissioner of the General Land Office,,Davey Edwards,REP,46,19,27
 Bosque,6,Commissioner of the General Land Office,,Davey Edwards,REP,28,6,22
@@ -334,7 +334,7 @@ Bosque,8,Commissioner of the General Land Office,,Davey Edwards,REP,50,20,30
 Bosque,9,Commissioner of the General Land Office,,Davey Edwards,REP,27,12,15
 Bosque,10,Commissioner of the General Land Office,,Davey Edwards,REP,16,4,12
 Bosque,11,Commissioner of the General Land Office,,Davey Edwards,REP,15,4,11
-Bosque,Total,Commissioner of the General Land Office,,Davey Edwards,REP,257,87,171
+Bosque,Total,Commissioner of the General Land Office,,Davey Edwards,REP,257,86,171
 Bosque,1,Commissioner of the General Land Office,,Jerry Patterson,REP,20,7,13
 Bosque,2,Commissioner of the General Land Office,,Jerry Patterson,REP,31,8,23
 Bosque,3,Commissioner of the General Land Office,,Jerry Patterson,REP,57,19,38
@@ -358,7 +358,7 @@ Bosque,8,Commissioner of the General Land Office,,Rick Range,REP,25,13,12
 Bosque,9,Commissioner of the General Land Office,,Rick Range,REP,11,3,8
 Bosque,10,Commissioner of the General Land Office,,Rick Range,REP,4,0,4
 Bosque,11,Commissioner of the General Land Office,,Rick Range,REP,12,4,8
-Bosque,Total,Commissioner of the General Land Office,,Rick Range,REP,122,49,65
+Bosque,Total,Commissioner of the General Land Office,,Rick Range,REP,122,49,73
 Bosque,1,Commissioner of the General Land Office,,George P. Bush,REP,91,17,74
 Bosque,2,Commissioner of the General Land Office,,George P. Bush,REP,106,25,81
 Bosque,3,Commissioner of the General Land Office,,George P. Bush,REP,145,61,84
@@ -424,13 +424,13 @@ Bosque,2,Commissioner of Agriculture,,Sid Miller,REP,105,29,76
 Bosque,3,Commissioner of Agriculture,,Sid Miller,REP,136,54,82
 Bosque,4,Commissioner of Agriculture,,Sid Miller,REP,67,28,39
 Bosque,5,Commissioner of Agriculture,,Sid Miller,REP,106,41,65
-Bosque,6,Commissioner of Agriculture,,Sid Miller,REP,80,26,62
+Bosque,6,Commissioner of Agriculture,,Sid Miller,REP,88,26,62
 Bosque,7,Commissioner of Agriculture,,Sid Miller,REP,108,31,77
 Bosque,8,Commissioner of Agriculture,,Sid Miller,REP,299,115,184
-Bosque,9,Commissioner of Agriculture,,Sid Miller,REP,143,49,95
+Bosque,9,Commissioner of Agriculture,,Sid Miller,REP,143,48,95
 Bosque,10,Commissioner of Agriculture,,Sid Miller,REP,109,12,97
 Bosque,11,Commissioner of Agriculture,,Sid Miller,REP,77,16,61
-Bosque,Total,Commissioner of Agriculture,,Sid Miller,REP,1312,415,906
+Bosque,Total,Commissioner of Agriculture,,Sid Miller,REP,1320,414,906
 Bosque,1,Commissioner of Agriculture,,Over Votes,REP,0,0,0
 Bosque,2,Commissioner of Agriculture,,Over Votes,REP,0,0,0
 Bosque,3,Commissioner of Agriculture,,Over Votes,REP,0,0,0
@@ -460,13 +460,13 @@ Bosque,2,Railroad Commissioner,,Christi Craddick,REP,114,30,84
 Bosque,3,Railroad Commissioner,,Christi Craddick,REP,162,70,92
 Bosque,4,Railroad Commissioner,,Christi Craddick,REP,78,30,48
 Bosque,5,Railroad Commissioner,,Christi Craddick,REP,170,59,111
-Bosque,6,Railroad Commissioner,,Christi Craddick,REP,146,46,200
+Bosque,6,Railroad Commissioner,,Christi Craddick,REP,146,46,100
 Bosque,7,Railroad Commissioner,,Christi Craddick,REP,126,36,90
 Bosque,8,Railroad Commissioner,,Christi Craddick,REP,394,162,232
 Bosque,9,Railroad Commissioner,,Christi Craddick,REP,169,57,112
 Bosque,10,Railroad Commissioner,,Christi Craddick,REP,161,15,146
 Bosque,11,Railroad Commissioner,,Christi Craddick,REP,91,20,71
-Bosque,Total,Railroad Commissioner,,Christi Craddick,REP,1712,546,1266
+Bosque,Total,Railroad Commissioner,,Christi Craddick,REP,1712,546,1166
 Bosque,1,Railroad Commissioner,,Weston Martinez,REP,24,5,19
 Bosque,2,Railroad Commissioner,,Weston Martinez,REP,30,6,24
 Bosque,3,Railroad Commissioner,,Weston Martinez,REP,42,17,25
@@ -495,26 +495,26 @@ Bosque,1,Railroad Commissioner,,Under Votes,REP,21,3,18
 Bosque,2,Railroad Commissioner,,Under Votes,REP,27,3,24
 Bosque,3,Railroad Commissioner,,Under Votes,REP,64,25,39
 Bosque,4,Railroad Commissioner,,Under Votes,REP,18,12,6
-Bosque,5,Railroad Commissioner,,Under Votes,REP,25,10,25
+Bosque,5,Railroad Commissioner,,Under Votes,REP,25,10,15
 Bosque,6,Railroad Commissioner,,Under Votes,REP,23,7,16
 Bosque,7,Railroad Commissioner,,Under Votes,REP,37,13,24
 Bosque,8,Railroad Commissioner,,Under Votes,REP,103,46,57
 Bosque,9,Railroad Commissioner,,Under Votes,REP,54,15,39
 Bosque,10,Railroad Commissioner,,Under Votes,REP,34,3,31
 Bosque,11,Railroad Commissioner,,Under Votes,REP,22,10,12
-Bosque,Total,Railroad Commissioner,,Under Votes,REP,428,147,291
+Bosque,Total,Railroad Commissioner,,Under Votes,REP,428,147,281
 Bosque,1,State Representative�,58,DeWayne Burns,REP,120,27,93
 Bosque,2,State Representative�,58,DeWayne Burns,REP,134,35,99
 Bosque,3,State Representative�,58,DeWayne Burns,REP,191,77,114
 Bosque,4,State Representative�,58,DeWayne Burns,REP,93,38,55
 Bosque,5,State Representative�,58,DeWayne Burns,REP,200,71,129
 Bosque,6,State Representative�,58,DeWayne Burns,REP,158,51,107
-Bosque,7,State Representative�,58,DeWayne Burns,REP,258,50,108
+Bosque,7,State Representative�,58,DeWayne Burns,REP,158,50,108
 Bosque,8,State Representative�,58,DeWayne Burns,REP,455,189,266
 Bosque,9,State Representative�,58,DeWayne Burns,REP,195,67,128
 Bosque,10,State Representative�,58,DeWayne Burns,REP,162,15,147
-Bosque,11,State Representative�,58,DeWayne Burns,REP,113,28,95
-Bosque,Total,State Representative�,58,DeWayne Burns,REP,2079,648,1341
+Bosque,11,State Representative�,58,DeWayne Burns,REP,113,28,85
+Bosque,Total,State Representative�,58,DeWayne Burns,REP,1979,648,1331
 Bosque,1,State Representative�,58,Over Votes,REP,0,0,0
 Bosque,2,State Representative�,58,Over Votes,REP,0,0,0
 Bosque,3,State Representative�,58,Over Votes,REP,0,0,0
@@ -544,13 +544,13 @@ Bosque,2,U.S. Senate,,Beto O'Rourke,DEM,21,8,13
 Bosque,3,U.S. Senate,,Beto O'Rourke,DEM,19,5,14
 Bosque,4,U.S. Senate,,Beto O'Rourke,DEM,5,1,4
 Bosque,5,U.S. Senate,,Beto O'Rourke,DEM,33,23,10
-Bosque,6,U.S. Senate,,Beto O'Rourke,DEM,24,9,16
+Bosque,6,U.S. Senate,,Beto O'Rourke,DEM,24,8,16
 Bosque,7,U.S. Senate,,Beto O'Rourke,DEM,15,9,6
 Bosque,8,U.S. Senate,,Beto O'Rourke,DEM,39,15,24
 Bosque,9,U.S. Senate,,Beto O'Rourke,DEM,16,7,9
 Bosque,10,U.S. Senate,,Beto O'Rourke,DEM,24,7,17
 Bosque,11,U.S. Senate,,Beto O'Rourke,DEM,22,9,13
-Bosque,Total,U.S. Senate,,Beto O'Rourke,DEM,231,95,137
+Bosque,Total,U.S. Senate,,Beto O'Rourke,DEM,231,94,137
 Bosque,1,U.S. Senate,,Edward Kimbrough,DEM,5,0,5
 Bosque,2,U.S. Senate,,Edward Kimbrough,DEM,7,0,7
 Bosque,3,U.S. Senate,,Edward Kimbrough,DEM,2,2,0
@@ -612,7 +612,7 @@ Bosque,10,U.S. House,25,Chetan Panda,DEM,4,1,3
 Bosque,11,U.S. House,25,Chetan Panda,DEM,3,1,2
 Bosque,Total,U.S. House,25,Chetan Panda,DEM,38,17,21
 Bosque,1,U.S. House,25,Julie Oliver,DEM,7,0,7
-Bosque,2,U.S. House,25,Julie Oliver,DEM,12,4,9
+Bosque,2,U.S. House,25,Julie Oliver,DEM,12,4,8
 Bosque,3,U.S. House,25,Julie Oliver,DEM,6,0,6
 Bosque,4,U.S. House,25,Julie Oliver,DEM,4,0,4
 Bosque,5,U.S. House,25,Julie Oliver,DEM,27,14,13
@@ -622,7 +622,7 @@ Bosque,8,U.S. House,25,Julie Oliver,DEM,20,7,13
 Bosque,9,U.S. House,25,Julie Oliver,DEM,9,3,6
 Bosque,10,U.S. House,25,Julie Oliver,DEM,25,6,19
 Bosque,11,U.S. House,25,Julie Oliver,DEM,11,4,7
-Bosque,Total,U.S. House,25,Julie Oliver,DEM,138,44,95
+Bosque,Total,U.S. House,25,Julie Oliver,DEM,138,44,94
 Bosque,1,U.S. House,25,West Hansen,DEM,4,0,4
 Bosque,2,U.S. House,25,West Hansen,DEM,11,4,7
 Bosque,3,U.S. House,25,West Hansen,DEM,4,4,0
@@ -653,12 +653,12 @@ Bosque,3,U.S. House,25,Chris Perri,DEM,4,1,3
 Bosque,4,U.S. House,25,Chris Perri,DEM,0,0,0
 Bosque,5,U.S. House,25,Chris Perri,DEM,9,6,3
 Bosque,6,U.S. House,25,Chris Perri,DEM,12,4,8
-Bosque,7,U.S. House,25,Chris Perri,DEM,9,1,3
+Bosque,7,U.S. House,25,Chris Perri,DEM,4,1,3
 Bosque,8,U.S. House,25,Chris Perri,DEM,8,2,6
 Bosque,9,U.S. House,25,Chris Perri,DEM,1,0,1
 Bosque,10,U.S. House,25,Chris Perri,DEM,2,2,0
 Bosque,11,U.S. House,25,Chris Perri,DEM,10,8,2
-Bosque,Total,U.S. House,25,Chris Perri,DEM,66,28,33
+Bosque,Total,U.S. House,25,Chris Perri,DEM,61,28,33
 Bosque,1,U.S. House,25,Over Votes,DEM,0,0,0
 Bosque,2,U.S. House,25,Over Votes,DEM,0,0,0
 Bosque,3,U.S. House,25,Over Votes,DEM,0,0,0
@@ -671,7 +671,7 @@ Bosque,9,U.S. House,25,Over Votes,DEM,0,0,0
 Bosque,10,U.S. House,25,Over Votes,DEM,0,0,0
 Bosque,11,U.S. House,25,Over Votes,DEM,0,0,0
 Bosque,Total,U.S. House,25,Over Votes,DEM,0,0,0
-Bosque,1,U.S. House,25,Under Votes,DEM,2,1,0
+Bosque,1,U.S. House,25,Under Votes,DEM,1,1,0
 Bosque,2,U.S. House,25,Under Votes,DEM,2,0,2
 Bosque,3,U.S. House,25,Under Votes,DEM,5,1,4
 Bosque,4,U.S. House,25,Under Votes,DEM,0,0,0
@@ -682,19 +682,19 @@ Bosque,8,U.S. House,25,Under Votes,DEM,6,1,5
 Bosque,9,U.S. House,25,Under Votes,DEM,1,0,1
 Bosque,10,U.S. House,25,Under Votes,DEM,4,0,4
 Bosque,11,U.S. House,25,Under Votes,DEM,0,0,0
-Bosque,Total,U.S. House,25,Under Votes,DEM,23,5,17
+Bosque,Total,U.S. House,25,Under Votes,DEM,22,5,17
 Bosque,1,Governor,,James Jolly Clark,DEM,2,0,2
 Bosque,2,Governor,,James Jolly Clark,DEM,2,1,1
 Bosque,3,Governor,,James Jolly Clark,DEM,1,0,1
 Bosque,4,Governor,,James Jolly Clark,DEM,1,0,1
 Bosque,5,Governor,,James Jolly Clark,DEM,5,3,2
-Bosque,6,Governor,,James Jolly Clark,DEM,2,1,2
+Bosque,6,Governor,,James Jolly Clark,DEM,2,1,1
 Bosque,7,Governor,,James Jolly Clark,DEM,0,0,0
 Bosque,8,Governor,,James Jolly Clark,DEM,5,1,4
 Bosque,9,Governor,,James Jolly Clark,DEM,0,0,0
 Bosque,10,Governor,,James Jolly Clark,DEM,3,0,3
 Bosque,11,Governor,,James Jolly Clark,DEM,2,0,2
-Bosque,Total,Governor,,James Jolly Clark,DEM,23,6,18
+Bosque,Total,Governor,,James Jolly Clark,DEM,23,6,17
 Bosque,1,Governor,,Jeffrey Payne,DEM,2,0,2
 Bosque,2,Governor,,Jeffrey Payne,DEM,1,0,1
 Bosque,3,Governor,,Jeffrey Payne,DEM,0,0,0
@@ -743,7 +743,7 @@ Bosque,9,Governor,,Adrian Ocegueda,DEM,4,0,4
 Bosque,10,Governor,,Adrian Ocegueda,DEM,1,1,0
 Bosque,11,Governor,,Adrian Ocegueda,DEM,0,0,0
 Bosque,Total,Governor,,Adrian Ocegueda,DEM,14,5,9
-Bosque,1,Governor,,Joe Mumbach,DEM,2,0,1
+Bosque,1,Governor,,Joe Mumbach,DEM,1,0,1
 Bosque,2,Governor,,Joe Mumbach,DEM,0,0,0
 Bosque,3,Governor,,Joe Mumbach,DEM,0,0,0
 Bosque,4,Governor,,Joe Mumbach,DEM,0,0,0
@@ -754,7 +754,7 @@ Bosque,8,Governor,,Joe Mumbach,DEM,1,1,0
 Bosque,9,Governor,,Joe Mumbach,DEM,1,1,0
 Bosque,10,Governor,,Joe Mumbach,DEM,0,0,0
 Bosque,11,Governor,,Joe Mumbach,DEM,1,0,1
-Bosque,Total,Governor,,Joe Mumbach,DEM,5,2,2
+Bosque,Total,Governor,,Joe Mumbach,DEM,4,2,2
 Bosque,1,Governor,,Grady Yarbrough,DEM,0,0,0
 Bosque,2,Governor,,Grady Yarbrough,DEM,2,0,2
 Bosque,3,Governor,,Grady Yarbrough,DEM,2,1,1
@@ -820,13 +820,13 @@ Bosque,2,Lieutenant Governor,,Michael Cooper,DEM,19,7,12
 Bosque,3,Lieutenant Governor,,Michael Cooper,DEM,13,2,11
 Bosque,4,Lieutenant Governor,,Michael Cooper,DEM,5,1,4
 Bosque,5,Lieutenant Governor,,Michael Cooper,DEM,28,14,14
-Bosque,6,Lieutenant Governor,,Michael Cooper,DEM,10,5,13
+Bosque,6,Lieutenant Governor,,Michael Cooper,DEM,18,5,13
 Bosque,7,Lieutenant Governor,,Michael Cooper,DEM,2,1,1
 Bosque,8,Lieutenant Governor,,Michael Cooper,DEM,24,13,11
 Bosque,9,Lieutenant Governor,,Michael Cooper,DEM,7,2,5
 Bosque,10,Lieutenant Governor,,Michael Cooper,DEM,18,1,17
 Bosque,11,Lieutenant Governor,,Michael Cooper,DEM,11,5,6
-Bosque,Total,Lieutenant Governor,,Michael Cooper,DEM,144,51,101
+Bosque,Total,Lieutenant Governor,,Michael Cooper,DEM,152,51,101
 Bosque,1,Lieutenant Governor,,Mike Collier,DEM,13,2,11
 Bosque,2,Lieutenant Governor,,Mike Collier,DEM,15,6,9
 Bosque,3,Lieutenant Governor,,Mike Collier,DEM,7,4,3
@@ -869,12 +869,12 @@ Bosque,3,Attorney General,,Justin Nelson,DEM,18,5,13
 Bosque,4,Attorney General,,Justin Nelson,DEM,7,0,7
 Bosque,5,Attorney General,,Justin Nelson,DEM,50,28,22
 Bosque,6,Attorney General,,Justin Nelson,DEM,35,11,24
-Bosque,7,Attorney General,,Justin Nelson,DEM,14,1,11
+Bosque,7,Attorney General,,Justin Nelson,DEM,14,11,3
 Bosque,8,Attorney General,,Justin Nelson,DEM,58,21,37
 Bosque,9,Attorney General,,Justin Nelson,DEM,28,12,16
 Bosque,10,Attorney General,,Justin Nelson,DEM,38,10,28
 Bosque,11,Attorney General,,Justin Nelson,DEM,25,12,13
-Bosque,Total,Attorney General,,Justin Nelson,DEM,325,113,210
+Bosque,Total,Attorney General,,Justin Nelson,DEM,325,123,202
 Bosque,1,Attorney General,,Over Votes,DEM,0,0,0
 Bosque,2,Attorney General,,Over Votes,DEM,0,0,0
 Bosque,3,Attorney General,,Over Votes,DEM,0,0,
@@ -919,10 +919,10 @@ Bosque,5,Comptroller of Public Accounts,,Joi Chevalier,DEM,32,19,13
 Bosque,6,Comptroller of Public Accounts,,Joi Chevalier,DEM,19,5,14
 Bosque,7,Comptroller of Public Accounts,,Joi Chevalier,DEM,9,6,3
 Bosque,8,Comptroller of Public Accounts,,Joi Chevalier,DEM,20,7,13
-Bosque,9,Comptroller of Public Accounts,,Joi Chevalier,DEM,17,6,21
+Bosque,9,Comptroller of Public Accounts,,Joi Chevalier,DEM,17,6,11
 Bosque,10,Comptroller of Public Accounts,,Joi Chevalier,DEM,16,5,11
 Bosque,11,Comptroller of Public Accounts,,Joi Chevalier,DEM,14,8,6
-Bosque,Total,Comptroller of Public Accounts,,Joi Chevalier,DEM,150,64,96
+Bosque,Total,Comptroller of Public Accounts,,Joi Chevalier,DEM,150,64,86
 Bosque,1,Comptroller of Public Accounts,,Over Votes,DEM,0,0,0
 Bosque,2,Comptroller of Public Accounts,,Over Votes,DEM,0,0,0
 Bosque,3,Comptroller of Public Accounts,,Over Votes,DEM,0,0,0
@@ -960,7 +960,7 @@ Bosque,10,Commissioner of the General Land Office,,Miguel Suezo,DEM,14,5,9
 Bosque,11,Commissioner of the General Land Office,,Miguel Suezo,DEM,18,10,8
 Bosque,Total,Commissioner of the General Land Office,,Miguel Suezo,DEM,185,76,109
 Bosque,1,Commissioner of the General Land Office,,Tex Morgan,DEM,14,0,14
-Bosque,2,Commissioner of the General Land Office,,Tex Morgan,DEM,10,2,9
+Bosque,2,Commissioner of the General Land Office,,Tex Morgan,DEM,10,2,8
 Bosque,3,Commissioner of the General Land Office,,Tex Morgan,DEM,6,3,3
 Bosque,4,Commissioner of the General Land Office,,Tex Morgan,DEM,4,0,4
 Bosque,5,Commissioner of the General Land Office,,Tex Morgan,DEM,36,20,16
@@ -970,7 +970,7 @@ Bosque,8,Commissioner of the General Land Office,,Tex Morgan,DEM,32,11,21
 Bosque,9,Commissioner of the General Land Office,,Tex Morgan,DEM,11,3,8
 Bosque,10,Commissioner of the General Land Office,,Tex Morgan,DEM,23,4,19
 Bosque,11,Commissioner of the General Land Office,,Tex Morgan,DEM,9,3,6
-Bosque,Total,Commissioner of the General Land Office,,Tex Morgan,DEM,167,57,111
+Bosque,Total,Commissioner of the General Land Office,,Tex Morgan,DEM,167,57,110
 Bosque,1,Commissioner of the General Land Office,,Over Votes,DEM,0,0,0
 Bosque,2,Commissioner of the General Land Office,,Over Votes,DEM,0,0,0
 Bosque,3,Commissioner of the General Land Office,,Over Votes,DEM,0,0,0
@@ -998,7 +998,7 @@ Bosque,Total,Commissioner of the General Land Office,,Under Votes,DEM,40,11,29
 Bosque,1,Commissioner of Agriculture,,Kim Olson,DEM,19,1,18
 Bosque,2,Commissioner of Agriculture,,Kim Olson,DEM,33,12,21
 Bosque,3,Commissioner of Agriculture,,Kim Olson,DEM,14,4,10
-Bosque,4,Commissioner of Agriculture,,Kim Olson,DEM,9,,
+Bosque,4,Commissioner of Agriculture,,Kim Olson,DEM,9,1,8
 Bosque,5,Commissioner of Agriculture,,Kim Olson,DEM,50,29,21
 Bosque,6,Commissioner of Agriculture,,Kim Olson,DEM,34,9,25
 Bosque,7,Commissioner of Agriculture,,Kim Olson,DEM,12,8,4
@@ -1006,7 +1006,7 @@ Bosque,8,Commissioner of Agriculture,,Kim Olson,DEM,55,20,35
 Bosque,9,Commissioner of Agriculture,,Kim Olson,DEM,25,11,14
 Bosque,10,Commissioner of Agriculture,,Kim Olson,DEM,38,9,29
 Bosque,11,Commissioner of Agriculture,,Kim Olson,DEM,25,12,13
-Bosque,Total,Commissioner of Agriculture,,Kim Olson,DEM,314,115,190
+Bosque,Total,Commissioner of Agriculture,,Kim Olson,DEM,314,116,198
 Bosque,1,Commissioner of Agriculture,,Over Votes,DEM,0,0,0
 Bosque,2,Commissioner of Agriculture,,Over Votes,DEM,0,0,0
 Bosque,3,Commissioner of Agriculture,,Over Votes,DEM,0,0,0
@@ -1021,16 +1021,16 @@ Bosque,11,Commissioner of Agriculture,,Over Votes,DEM,0,0,0
 Bosque,Total,Commissioner of Agriculture,,Over Votes,DEM,0,0,0
 Bosque,1,Commissioner of Agriculture,,Under Votes,DEM,1,1,0
 Bosque,2,Commissioner of Agriculture,,Under Votes,DEM,7,1,6
-Bosque,3,Commissioner of Agriculture,,Under Votes,DEM,11,3,
+Bosque,3,Commissioner of Agriculture,,Under Votes,DEM,11,3,8
 Bosque,4,Commissioner of Agriculture,,Under Votes,DEM,0,0,0
 Bosque,5,Commissioner of Agriculture,,Under Votes,DEM,10,6,4
-Bosque,6,Commissioner of Agriculture,,Under Votes,DEM,6,2,6
+Bosque,6,Commissioner of Agriculture,,Under Votes,DEM,8,2,6
 Bosque,7,Commissioner of Agriculture,,Under Votes,DEM,8,4,4
 Bosque,8,Commissioner of Agriculture,,Under Votes,DEM,18,6,12
 Bosque,9,Commissioner of Agriculture,,Under Votes,DEM,6,2,4
 Bosque,10,Commissioner of Agriculture,,Under Votes,DEM,5,1,4
 Bosque,11,Commissioner of Agriculture,,Under Votes,DEM,4,2,2
-Bosque,Total,Commissioner of Agriculture,,Under Votes,DEM,76,28,42
+Bosque,Total,Commissioner of Agriculture,,Under Votes,DEM,78,28,50
 Bosque,1,Railroad Commissioner,,Roman McAllen,DEM,10,1,9
 Bosque,2,Railroad Commissioner,,Roman McAllen,DEM,21,10,11
 Bosque,3,Railroad Commissioner,,Roman McAllen,DEM,9,2,7
@@ -1050,11 +1050,11 @@ Bosque,4,Railroad Commissioner,,Chris Spellmon,DEM,3,1,2
 Bosque,5,Railroad Commissioner,,Chris Spellmon,DEM,28,17,11
 Bosque,6,Railroad Commissioner,,Chris Spellmon,DEM,22,8,14
 Bosque,7,Railroad Commissioner,,Chris Spellmon,DEM,9,6,3
-Bosque,8,Railroad Commissioner,,Chris Spellmon,DEM,36,22,24
+Bosque,8,Railroad Commissioner,,Chris Spellmon,DEM,36,12,24
 Bosque,9,Railroad Commissioner,,Chris Spellmon,DEM,13,6,7
 Bosque,10,Railroad Commissioner,,Chris Spellmon,DEM,16,3,13
 Bosque,11,Railroad Commissioner,,Chris Spellmon,DEM,11,7,4
-Bosque,Total,Railroad Commissioner,,Chris Spellmon,DEM,171,76,105
+Bosque,Total,Railroad Commissioner,,Chris Spellmon,DEM,171,66,105
 Bosque,1,Railroad Commissioner,,Over Votes,DEM,0,0,0
 Bosque,2,Railroad Commissioner,,Over Votes,DEM,0,0,0
 Bosque,3,Railroad Commissioner,,Over Votes,DEM,0,0,0
@@ -1071,11 +1071,11 @@ Bosque,1,Railroad Commissioner,,Under Votes,DEM,1,1,0
 Bosque,2,Railroad Commissioner,,Under Votes,DEM,5,0,5
 Bosque,3,Railroad Commissioner,,Under Votes,DEM,6,2,4
 Bosque,4,Railroad Commissioner,,Under Votes,DEM,0,0,0
-Bosque,5,Railroad Commissioner,,Under Votes,DEM,1,0,2
+Bosque,5,Railroad Commissioner,,Under Votes,DEM,1,0,1
 Bosque,6,Railroad Commissioner,,Under Votes,DEM,3,0,3
 Bosque,7,Railroad Commissioner,,Under Votes,DEM,5,3,2
 Bosque,8,Railroad Commissioner,,Under Votes,DEM,12,3,9
 Bosque,9,Railroad Commissioner,,Under Votes,DEM,2,0,2
 Bosque,10,Railroad Commissioner,,Under Votes,DEM,7,1,6
 Bosque,11,Railroad Commissioner,,Under Votes,DEM,4,1,3
-Bosque,Total,Railroad Commissioner,,Under Votes,DEM,46,11,36
+Bosque,Total,Railroad Commissioner,,Under Votes,DEM,46,11,35
