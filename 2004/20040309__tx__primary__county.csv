@@ -1038,13 +1038,13 @@ BROOKS,Justice Supreme Court,9,Total,,REP,0,
 BROOKS,Judge Court of Criminal Appeals,2,Guy James Gray,FALSE,REP,0,0
 BROOKS,Judge Court of Criminal Appeals,2,"Lawrence ""Larry"" Meyers",TRUE,REP,0,0
 BROOKS,Judge Court of Criminal Appeals,2,Total,,,0,
-BROOKS,Judge Court of Criminal Appeals,5,Cheryl Johnson(I),,,REP,0
-BROOKS,Judge Court of Criminal Appeals,5,Patricia Noble,,,REP,0
-BROOKS,Judge Court of Criminal Appeals,6,Michael E. Keasler(I),,,REP,0
-BROOKS,Judge Court of Criminal Appeals,6,Steven M. Porter,,,REP,0
-BROOKS,State Representative,43,John T. Hubert,,,REP,0
-BROOKS,Justice 4th Court of Appeals District,6,Sandee Bryan Marion(I),,,REP,0
-BROOKS,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin(I),,,REP,0
+BROOKS,Judge Court of Criminal Appeals,5,Cheryl Johnson,TRUE,REP,0,0
+BROOKS,Judge Court of Criminal Appeals,5,Patricia Noble,FALSE,REP,0,0
+BROOKS,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,0,0
+BROOKS,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,0,0
+BROOKS,State Representative,43,John T. Hubert,FALSE,REP,0,0
+BROOKS,Justice 4th Court of Appeals District,6,Sandee Bryan Marion,TRUE,REP,0,0
+BROOKS,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin,TRUE,REP,0,0
 BROOKS,President Congressional,15,George W. Bush,TRUE,REP,0,0
 BROOKS,President Congressional,15,Uncommitted,FALSE,REP,0,0
 BROOKS,President Congressional,15,Total,,,0,
@@ -1350,10 +1350,10 @@ CAMERON,State Representative,43,John T. Hubert,FALSE,REP,590,100
 CAMERON,State Representative,43,Total,,REP,590,
 CAMERON,Justice 13th Court of Appeals District,3,Alicia Cuellar,FALSE,REP,1984,100
 CAMERON,Justice 13th Court of Appeals District,3,Total,,REP,1984,
-CAMERON,President Congressional,15,George W. Bush(I),,,REP,0
-CAMERON,President Congressional,15,Uncommitted,,,REP,0
-CAMERON,President Congressional,27,George W. Bush(I),,,REP,0
-CAMERON,President Congressional,27,Uncommitted,,,REP,0
+CAMERON,President Congressional,15,George W. Bush,TRUE,REP,0,0
+CAMERON,President Congressional,15,Uncommitted,FALSE,REP,0,0
+CAMERON,President Congressional,27,George W. Bush,TRUE,REP,0,0
+CAMERON,President Congressional,27,Uncommitted,FALSE,REP,0,0
 CAMP,President/VicePresident,,George W. Bush,TRUE,REP,88,96.7
 CAMP,President/VicePresident,,Uncommitted,FALSE,REP,3,3.3
 CAMP,President/VicePresident,,Total,,REP,91,
@@ -1539,14 +1539,14 @@ CHAMBERS,Judge Court of Criminal Appeals,5,Total,,,1303,
 CHAMBERS,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,490,39.11
 CHAMBERS,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,763,60.89
 CHAMBERS,Judge Court of Criminal Appeals,6,Total,,REP,1253,
-CHAMBERS,Member State Board of Education,7,David Bradley(I),,,REP,0
-CHAMBERS,State Senate,4,Tommy Williams(I),,,REP,0
-CHAMBERS,"Chief Justice, 1st Court of Appeals",,Sherry Radack(I),,,REP,0
-CHAMBERS,"Chief Justice, 14th Court of Appeals District Unexpired Term",,Adele Hedges,,,REP,0
-CHAMBERS,Justice 1st Court of Appeals District,2 Unexpired Term,Jane Bland(I),,,REP,0
-CHAMBERS,Justice 1st Court of Appeals District,4,Evelyn Keyes(I),,,REP,0
-CHAMBERS,Justice 1st Court of Appeals District,6 Unexpired Term,"George C. Hanks, Jr.(I)",,,REP,0
-CHAMBERS,Justice 14th Court of Appeals District,2,Leslie Brock Yates(I),,,REP,0
+CHAMBERS,Member State Board of Education,7,David Bradley,TRUE,REP,0,0
+CHAMBERS,State Senate,4,Tommy Williams,TRUE,REP,0,0
+CHAMBERS,"Chief Justice, 1st Court of Appeals",,Sherry Radack,TRUE,REP,0,0
+CHAMBERS,"Chief Justice, 14th Court of Appeals District Unexpired Term",,Adele Hedges,FALSE,REP,0,0
+CHAMBERS,Justice 1st Court of Appeals District,2 Unexpired Term,Jane Bland,TRUE,REP,0,0
+CHAMBERS,Justice 1st Court of Appeals District,4,Evelyn Keyes,TRUE,REP,0,0
+CHAMBERS,Justice 1st Court of Appeals District,6 Unexpired Term,"George C. Hanks, Jr.",TRUE,REP,0,0
+CHAMBERS,Justice 14th Court of Appeals District,2,Leslie Brock Yates,TRUE,REP,0,0
 CHAMBERS,Justice 14th Court of Appeals District,9,Eva Guzman,TRUE,REP,472,36.48
 CHAMBERS,Justice 14th Court of Appeals District,9,Lloyd Wayne Oliver,FALSE,REP,822,63.52
 CHAMBERS,Justice 14th Court of Appeals District,9,Total,,,1294,
@@ -1856,7 +1856,7 @@ COLLIN,President Congressional,4,Total,,,4341,
 COLLINGSWORTH,President/VicePresident,,George W. Bush,TRUE,REP,97,95.1
 COLLINGSWORTH,President/VicePresident,,Uncommitted,FALSE,REP,5,4.9
 COLLINGSWORTH,President/VicePresident,,Total,,REP,102,
-COLLINGSWORTH,U. S. Representative,13,Mac Thornberry(I),,,REP,0
+COLLINGSWORTH,U. S. Representative,13,Mac Thornberry,TRUE,REP,0,0
 COLLINGSWORTH,Railroad Commissioner,,Robert Butler,FALSE,REP,35,45.45
 COLLINGSWORTH,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,19,24.68
 COLLINGSWORTH,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,12,15.58
@@ -1878,10 +1878,10 @@ COLLINGSWORTH,Judge Court of Criminal Appeals,5,Total,,,73,
 COLLINGSWORTH,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,33,45.21
 COLLINGSWORTH,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,40,54.79
 COLLINGSWORTH,Judge Court of Criminal Appeals,6,Total,,REP,73,
-COLLINGSWORTH,State Senate,28,Robert Duncan(I),,,REP,0
-COLLINGSWORTH,State Representative,88,Warren Chisum(I),,,REP,0
-COLLINGSWORTH,Justice 7th Court of Appeals District,4,Jim Campbell(I),,,REP,0
-COLLINGSWORTH,District Attorney,100th Judicial District,Stuart Messer(I),,,REP,0
+COLLINGSWORTH,State Senate,28,Robert Duncan,TRUE,REP,0,0
+COLLINGSWORTH,State Representative,88,Warren Chisum,TRUE,REP,0,0
+COLLINGSWORTH,Justice 7th Court of Appeals District,4,Jim Campbell,TRUE,REP,0,0
+COLLINGSWORTH,District Attorney,100th Judicial District,Stuart Messer,TRUE,REP,0,0
 COLLINGSWORTH,President Congressional,13,George W. Bush,TRUE,REP,97,95.1
 COLLINGSWORTH,President Congressional,13,Uncommitted,FALSE,REP,5,4.9
 COLLINGSWORTH,President Congressional,13,Total,,,102,
@@ -2170,7 +2170,7 @@ CORYELL,President Congressional,31,Total,,,3093,
 COTTLE,President/VicePresident,,George W. Bush,TRUE,REP,0,0
 COTTLE,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 COTTLE,President/VicePresident,,Total,,REP,0,
-COTTLE,U. S. Representative,13,Mac Thornberry(I),,,REP,0
+COTTLE,U. S. Representative,13,Mac Thornberry,TRUE,REP,0,0
 COTTLE,Railroad Commissioner,,Robert Butler,FALSE,REP,0,0
 COTTLE,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,0,0
 COTTLE,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,0,0
@@ -2192,10 +2192,10 @@ COTTLE,Judge Court of Criminal Appeals,5,Total,,,0,
 COTTLE,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,0,0
 COTTLE,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,0,0
 COTTLE,Judge Court of Criminal Appeals,6,Total,,REP,0,
-COTTLE,State Senate,28,Robert Duncan(I),,,REP,0
-COTTLE,State Representative,68,Rick Hardcastle(I),,,REP,0
-COTTLE,Justice 7th Court of Appeals District,4,Jim Campbell(I),,,REP,0
-COTTLE,District Attorney,50th Judicial District,David W. Hajek(I),,,REP,0
+COTTLE,State Senate,28,Robert Duncan,TRUE,REP,0,0
+COTTLE,State Representative,68,Rick Hardcastle,TRUE,REP,0,0
+COTTLE,Justice 7th Court of Appeals District,4,Jim Campbell,TRUE,REP,0,0
+COTTLE,District Attorney,50th Judicial District,David W. Hajek,TRUE,REP,0,0
 COTTLE,President Congressional,13,George W. Bush,TRUE,REP,0,0
 COTTLE,President Congressional,13,Uncommitted,FALSE,REP,0,0
 COTTLE,President Congressional,13,Total,,,0,
@@ -2243,7 +2243,7 @@ CRANE,President Congressional,11,Total,,,114,
 CROCKETT,President/VicePresident,,George W. Bush,TRUE,REP,0,0
 CROCKETT,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 CROCKETT,President/VicePresident,,Total,,REP,0,
-CROCKETT,U. S. Representative,23,Henry Bonilla(I),,,REP,0
+CROCKETT,U. S. Representative,23,Henry Bonilla,TRUE,REP,0,0
 CROCKETT,Railroad Commissioner,,Robert Butler,FALSE,REP,0,0
 CROCKETT,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,0,0
 CROCKETT,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,0,0
@@ -2274,7 +2274,7 @@ CROCKETT,President Congressional,23,Total,,,0,
 CROSBY,President/VicePresident,,George W. Bush,TRUE,REP,0,0
 CROSBY,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 CROSBY,President/VicePresident,,Total,,REP,0,
-CROSBY,U. S. Representative,13,Mac Thornberry(I),,,REP,0
+CROSBY,U. S. Representative,13,Mac Thornberry,TRUE,REP,0,0
 CROSBY,Railroad Commissioner,,Robert Butler,FALSE,REP,0,0
 CROSBY,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,0,0
 CROSBY,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,0,0
@@ -2296,10 +2296,10 @@ CROSBY,Judge Court of Criminal Appeals,5,Total,,,0,
 CROSBY,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,0,0
 CROSBY,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,0,0
 CROSBY,Judge Court of Criminal Appeals,6,Total,,REP,0,
-CROSBY,State Senate,28,Robert Duncan(I),,,REP,0
-CROSBY,State Representative,85,Kent Sharp,,,REP,0
-CROSBY,Justice 7th Court of Appeals District,4,Jim Campbell(I),,,REP,0
-CROSBY,District Judge,72nd Judicial District,Blair Cherry(I),,,REP,0
+CROSBY,State Senate,28,Robert Duncan,TRUE,REP,0,0
+CROSBY,State Representative,85,Kent Sharp,FALSE,REP,0,0
+CROSBY,Justice 7th Court of Appeals District,4,Jim Campbell,TRUE,REP,0,0
+CROSBY,District Judge,72nd Judicial District,Blair Cherry,TRUE,REP,0,0
 CROSBY,President Congressional,13,George W. Bush,TRUE,REP,0,0
 CROSBY,President Congressional,13,Uncommitted,FALSE,REP,0,0
 CROSBY,President Congressional,13,Total,,,0,
@@ -2819,8 +2819,8 @@ DUVAL,Judge Court of Criminal Appeals,5,Total,,,0,
 DUVAL,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,0,0
 DUVAL,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,0,0
 DUVAL,Judge Court of Criminal Appeals,6,Total,,REP,0,
-DUVAL,Justice 4th Court of Appeals District,6,Sandee Bryan Marion(I),,,REP,0
-DUVAL,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin(I),,,REP,0
+DUVAL,Justice 4th Court of Appeals District,6,Sandee Bryan Marion,TRUE,REP,0,0
+DUVAL,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin,TRUE,REP,0,0
 DUVAL,President Congressional,25,George W. Bush,TRUE,REP,0,0
 DUVAL,President Congressional,25,Uncommitted,FALSE,REP,0,0
 DUVAL,President Congressional,25,Total,,,0,
@@ -3259,7 +3259,7 @@ FLOYD,President Congressional,19,Total,,,252,
 FOARD,President/VicePresident,,George W. Bush,TRUE,REP,0,0
 FOARD,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 FOARD,President/VicePresident,,Total,,REP,0,
-FOARD,U. S. Representative,13,Mac Thornberry(I),,,REP,0
+FOARD,U. S. Representative,13,Mac Thornberry,TRUE,REP,0,0
 FOARD,Railroad Commissioner,,Robert Butler,FALSE,REP,0,0
 FOARD,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,0,0
 FOARD,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,0,0
@@ -3281,9 +3281,9 @@ FOARD,Judge Court of Criminal Appeals,5,Total,,,0,
 FOARD,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,0,0
 FOARD,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,0,0
 FOARD,Judge Court of Criminal Appeals,6,Total,,REP,0,
-FOARD,State Senate,28,Robert Duncan(I),,,REP,0
-FOARD,State Representative,68,Rick Hardcastle(I),,,REP,0
-FOARD,Justice 7th Court of Appeals District,4,Jim Campbell(I),,,REP,0
+FOARD,State Senate,28,Robert Duncan,TRUE,REP,0,0
+FOARD,State Representative,68,Rick Hardcastle,TRUE,REP,0,0
+FOARD,Justice 7th Court of Appeals District,4,Jim Campbell,TRUE,REP,0,0
 FOARD,President Congressional,13,George W. Bush,TRUE,REP,0,0
 FOARD,President Congressional,13,Uncommitted,FALSE,REP,0,0
 FOARD,President Congressional,13,Total,,,0,
@@ -3674,7 +3674,7 @@ GLASSCOCK,State Senate,31,Don Sparks,FALSE,REP,24,7.48
 GLASSCOCK,State Senate,31,Total,,,321,
 GLASSCOCK,State Representative,85,Kent Sharp,FALSE,REP,218,100
 GLASSCOCK,State Representative,85,Total,,,218,
-GLASSCOCK,Justice 11th Court of Appeals District,3,Terry McCall(I),,,REP,0
+GLASSCOCK,Justice 11th Court of Appeals District,3,Terry McCall,TRUE,REP,0,0
 GLASSCOCK,District Attorney,118th Judicial District,Hardy L. Wilkerson,TRUE,REP,246,100
 GLASSCOCK,District Attorney,118th Judicial District,Total,,,246,
 GLASSCOCK,President Congressional,11,George W. Bush,TRUE,REP,331,93.24
@@ -4537,9 +4537,9 @@ HASKELL,State Senate,28,Robert Duncan,TRUE,REP,34,100
 HASKELL,State Senate,28,Total,,,34,
 HASKELL,State Representative,68,Rick Hardcastle,TRUE,REP,38,100
 HASKELL,State Representative,68,Total,,,38,
-HASKELL,Justice 11th Court of Appeals District,3,Terry McCall(I),,,REP,0
+HASKELL,Justice 11th Court of Appeals District,3,Terry McCall,TRUE,REP,0,0
 HASKELL,President Congressional,13,George W. Bush,TRUE,REP,41,100
-HASKELL,President Congressional,13,Uncommitted,,,REP,
+HASKELL,President Congressional,13,Uncommitted,FALSE,REP,0,0
 HASKELL,President Congressional,13,Total,,,41,
 HAYS,President/VicePresident,,George W. Bush,TRUE,REP,4109,94.18
 HAYS,President/VicePresident,,Uncommitted,FALSE,REP,254,5.82
@@ -4592,7 +4592,7 @@ HAYS,President Congressional,28,Total,,,1125,
 HEMPHILL,President/VicePresident,,George W. Bush,TRUE,REP,909,89.38
 HEMPHILL,President/VicePresident,,Uncommitted,FALSE,REP,108,10.62
 HEMPHILL,President/VicePresident,,Total,,REP,1017,
-HEMPHILL,U. S. Representative,13,Mac Thornberry(I),,,REP,0
+HEMPHILL,U. S. Representative,13,Mac Thornberry,TRUE,REP,0,0
 HEMPHILL,Railroad Commissioner,,Robert Butler,FALSE,REP,238,35.21
 HEMPHILL,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,285,42.16
 HEMPHILL,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,58,8.58
@@ -4623,7 +4623,7 @@ HEMPHILL,State Senate,31,Don Sparks,FALSE,REP,29,2.78
 HEMPHILL,State Senate,31,Total,,REP,1044,
 HEMPHILL,State Representative,88,Warren Chisum,TRUE,REP,778,100
 HEMPHILL,State Representative,88,Total,,,778,
-HEMPHILL,Justice 7th Court of Appeals District,4,Jim Campbell(I),,,REP,0
+HEMPHILL,Justice 7th Court of Appeals District,4,Jim Campbell,TRUE,REP,0,0
 HEMPHILL,District Attorney,31st Judicial District,Richard J.,TRUE,REP,722,100
 HEMPHILL,District Attorney,31st Judicial District,Total,,,722,
 HEMPHILL,President Congressional,13,George W. Bush,TRUE,REP,909,89.38
@@ -4657,7 +4657,7 @@ HENDERSON,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,1647,54.3
 HENDERSON,Judge Court of Criminal Appeals,6,Total,,REP,3029,
 HENDERSON,State Representative,4,Betty Brown,TRUE,REP,3505,100
 HENDERSON,State Representative,4,Total,,,3505,
-HENDERSON,Justice 12th Court of Appeals District,2,Diane DeVasto(I),,,REP,0
+HENDERSON,Justice 12th Court of Appeals District,2,Diane DeVasto,TRUE,REP,0,0
 HENDERSON,District Judge,392nd Judicial District,Carter W. Tarrance,TRUE,REP,3410,100
 HENDERSON,District Judge,392nd Judicial District,Total,,,3410,
 HENDERSON,District Attorney,173rd Judicial District,Donna Bennett,TRUE,REP,2582,58.63
@@ -4903,7 +4903,7 @@ HOUSTON,President Congressional,6,Total,,,545,
 HOWARD,President/VicePresident,,George W. Bush,TRUE,REP,1364,95.18
 HOWARD,President/VicePresident,,Uncommitted,FALSE,REP,69,4.82
 HOWARD,President/VicePresident,,Total,,REP,1433,
-HOWARD,U. S. Representative,19,Randy Neugebauer(I),,,REP,0
+HOWARD,U. S. Representative,19,Randy Neugebauer,TRUE,REP,0,0
 HOWARD,Railroad Commissioner,,Robert Butler,FALSE,REP,332,28.57
 HOWARD,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,441,37.95
 HOWARD,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,240,20.65
@@ -4932,16 +4932,16 @@ HOWARD,State Senate,31,Jesse Quackenbush,FALSE,REP,5,0.34
 HOWARD,State Senate,31,Kel Seliger,FALSE,REP,757,52.17
 HOWARD,State Senate,31,Don Sparks,FALSE,REP,25,1.72
 HOWARD,State Senate,31,Total,,REP,1451,
-HOWARD,State Representative,85,Kent Sharp,,,REP,0
-HOWARD,Justice 11th Court of Appeals District,3,Terry McCall(I),,,REP,0
-HOWARD,District Attorney,118th Judicial District,Hardy L. Wilkerson(I),,,REP,0
+HOWARD,State Representative,85,Kent Sharp,FALSE,REP,0,0
+HOWARD,Justice 11th Court of Appeals District,3,Terry McCall,TRUE,REP,0,0
+HOWARD,District Attorney,118th Judicial District,Hardy L. Wilkerson,TRUE,REP,0,0
 HOWARD,President Congressional,19,George W. Bush,TRUE,REP,1364,95.18
 HOWARD,President Congressional,19,Uncommitted,FALSE,REP,69,4.82
 HOWARD,President Congressional,19,Total,,,1433,
 HUDSPETH,President/VicePresident,,George W. Bush,TRUE,REP,5,100
 HUDSPETH,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 HUDSPETH,President/VicePresident,,Total,,REP,5,
-HUDSPETH,U. S. Representative,23,Henry Bonilla(I),,,REP,0
+HUDSPETH,U. S. Representative,23,Henry Bonilla,TRUE,REP,0,0
 HUDSPETH,Railroad Commissioner,,Robert Butler,FALSE,REP,1,25
 HUDSPETH,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,2,50
 HUDSPETH,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,0,0
@@ -5408,7 +5408,7 @@ JOHNSON,President Congressional,17,Total,,,7509,
 JONES,President/VicePresident,,George W. Bush,TRUE,REP,202,93.52
 JONES,President/VicePresident,,Uncommitted,FALSE,REP,14,6.48
 JONES,President/VicePresident,,Total,,REP,216,
-JONES,U. S. Representative,13,Mac Thornberry(I),,,REP,0
+JONES,U. S. Representative,13,Mac Thornberry,TRUE,REP,0,0
 JONES,Railroad Commissioner,,Robert Butler,FALSE,REP,32,16.08
 JONES,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,140,70.35
 JONES,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,9,4.52
@@ -5430,10 +5430,10 @@ JONES,Judge Court of Criminal Appeals,5,Total,,,173,
 JONES,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,91,51.7
 JONES,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,85,48.3
 JONES,Judge Court of Criminal Appeals,6,Total,,REP,176,
-JONES,State Senate,28,Robert Duncan(I),,,REP,0
-JONES,State Representative,85,Kent Sharp,,,REP,0
-JONES,Justice 11th Court of Appeals District,3,Terry McCall(I),,,REP,0
-JONES,District Attorney,259th Judicial District,Billy John Edwards,,,REP,0
+JONES,State Senate,28,Robert Duncan,TRUE,REP,0,0
+JONES,State Representative,85,Kent Sharp,FALSE,REP,0,0
+JONES,Justice 11th Court of Appeals District,3,Terry McCall,TRUE,REP,0,0
+JONES,District Attorney,259th Judicial District,Billy John Edwards,FALSE,REP,0,0
 JONES,President Congressional,13,George W. Bush,TRUE,REP,202,93.52
 JONES,President Congressional,13,Uncommitted,FALSE,REP,14,6.48
 JONES,President Congressional,13,Total,,,216,
@@ -5754,7 +5754,7 @@ KING,President Congressional,13,Total,,,42,
 KINNEY,President/VicePresident,,George W. Bush,TRUE,REP,0,0
 KINNEY,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 KINNEY,President/VicePresident,,Total,,REP,0,
-KINNEY,U. S. Representative,23,Henry Bonilla(I),,,REP,0
+KINNEY,U. S. Representative,23,Henry Bonilla,TRUE,REP,0,0
 KINNEY,Railroad Commissioner,,Robert Butler,FALSE,REP,0,0
 KINNEY,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,0,0
 KINNEY,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,0,0
@@ -5776,8 +5776,8 @@ KINNEY,Judge Court of Criminal Appeals,5,Total,,,0,
 KINNEY,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,0,0
 KINNEY,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,0,0
 KINNEY,Judge Court of Criminal Appeals,6,Total,,REP,0,
-KINNEY,Justice 4th Court of Appeals District,6,Sandee Bryan Marion(I),,,REP,0
-KINNEY,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin(I),,,REP,0
+KINNEY,Justice 4th Court of Appeals District,6,Sandee Bryan Marion,TRUE,REP,0,0
+KINNEY,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin,TRUE,REP,0,0
 KINNEY,President Congressional,23,George W. Bush,TRUE,REP,0,0
 KINNEY,President Congressional,23,Uncommitted,FALSE,REP,0,0
 KINNEY,President Congressional,23,Total,,,0,
@@ -5971,32 +5971,32 @@ LAMPASAS,President Congressional,11,George W. Bush,TRUE,REP,930,92.35
 LAMPASAS,President Congressional,11,Uncommitted,FALSE,REP,77,7.65
 LAMPASAS,President Congressional,11,Total,,,1007,
 LASALLE,President/VicePresident,,George W. Bush,TRUE,REP,1,100
-LASALLE,President/VicePresident,,Uncommitted,,,REP,
+LASALLE,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 LASALLE,President/VicePresident,,Total,,REP,1,
-LASALLE,U. S. Representative,28,Chris Bellamy,,,REP,
+LASALLE,U. S. Representative,28,Chris Bellamy,FALSE,REP,0,0
 LASALLE,U. S. Representative,28,"Francisco ""Quico"" Canseco",FALSE,REP,1,100
-LASALLE,U. S. Representative,28,James (Jim) F. Hopson,,,REP,
-LASALLE,U. S. Representative,28,"Gabriel (Gabe) Perales, Jr.",,,REP,
+LASALLE,U. S. Representative,28,James (Jim) F. Hopson,FALSE,REP,0,0
+LASALLE,U. S. Representative,28,"Gabriel (Gabe) Perales, Jr.",FALSE,REP,0,0
 LASALLE,U. S. Representative,28,Total,,REP,1,
 LASALLE,Railroad Commissioner,,Robert Butler,FALSE,REP,1,100
-LASALLE,Railroad Commissioner,,Victor G. Carrillo(I),,,REP,
-LASALLE,Railroad Commissioner,,Douglas G. Deffenbaugh,,,REP,
-LASALLE,Railroad Commissioner,,K. Dale Henry,,,REP,
+LASALLE,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,0,0
+LASALLE,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,0,0
+LASALLE,Railroad Commissioner,,K. Dale Henry,FALSE,REP,0,0
 LASALLE,Railroad Commissioner,,Total,,REP,1,
 LASALLE,Justice Supreme Court,3,Harriet O'Neill,TRUE,REP,1,100
 LASALLE,Justice Supreme Court,3,Total,,,1,
-LASALLE,Justice Supreme Court,5,Paul Green,,,REP,
+LASALLE,Justice Supreme Court,5,Paul Green,FALSE,REP,0,0
 LASALLE,Justice Supreme Court,5,Steven Wayne Smith,TRUE,REP,1,100
 LASALLE,Justice Supreme Court,5,Total,,,1,
 LASALLE,Justice Supreme Court,9,Scott Brister,TRUE,REP,1,100
 LASALLE,Justice Supreme Court,9,Total,,REP,1,
 LASALLE,Judge Court of Criminal Appeals,2,Guy James Gray,FALSE,REP,1,100
-LASALLE,Judge Court of Criminal Appeals,2,"Lawrence ""Larry"" Meyers(I)",,,REP,
+LASALLE,Judge Court of Criminal Appeals,2,"Lawrence ""Larry"" Meyers",TRUE,REP,0,0
 LASALLE,Judge Court of Criminal Appeals,2,Total,,,1,
-LASALLE,Judge Court of Criminal Appeals,5,Cheryl Johnson(I),,,REP,
+LASALLE,Judge Court of Criminal Appeals,5,Cheryl Johnson,TRUE,REP,0,0
 LASALLE,Judge Court of Criminal Appeals,5,Patricia Noble,FALSE,REP,1,100
 LASALLE,Judge Court of Criminal Appeals,5,Total,,,1,
-LASALLE,Judge Court of Criminal Appeals,6,Michael E. Keasler(I),,,REP,
+LASALLE,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,0,0
 LASALLE,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,1,100
 LASALLE,Judge Court of Criminal Appeals,6,Total,,REP,1,
 LASALLE,Justice 4th Court of Appeals District,6,Sandee Bryan Marion,TRUE,REP,1,100
@@ -6004,7 +6004,7 @@ LASALLE,Justice 4th Court of Appeals District,6,Total,,,1,
 LASALLE,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin,TRUE,REP,1,100
 LASALLE,Justice 4th Court of Appeals District,7 Unexpired Term,Total,,,1,
 LASALLE,President Congressional,28,George W. Bush,TRUE,REP,1,100
-LASALLE,President Congressional,28,Uncommitted,,,REP,
+LASALLE,President Congressional,28,Uncommitted,FALSE,REP,0,0
 LASALLE,President Congressional,28,Total,,,1,
 LAVACA,President/VicePresident,,George W. Bush,TRUE,REP,375,95.18
 LAVACA,President/VicePresident,,Uncommitted,FALSE,REP,19,4.82
@@ -6428,7 +6428,7 @@ LUBBOCK,President Congressional,19,Total,,,10772,
 LYNN,President/VicePresident,,George W. Bush,TRUE,REP,17,100
 LYNN,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 LYNN,President/VicePresident,,Total,,REP,17,
-LYNN,U. S. Representative,19,Randy Neugebauer(I),,,REP,0
+LYNN,U. S. Representative,19,Randy Neugebauer,TRUE,REP,0,0
 LYNN,Railroad Commissioner,,Robert Butler,FALSE,REP,4,28.57
 LYNN,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,9,64.29
 LYNN,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,1,7.14
@@ -6450,10 +6450,10 @@ LYNN,Judge Court of Criminal Appeals,5,Total,,,15,
 LYNN,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,6,42.86
 LYNN,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,8,57.14
 LYNN,Judge Court of Criminal Appeals,6,Total,,REP,14,
-LYNN,State Senate,28,Robert Duncan(I),,,REP,0
-LYNN,State Representative,85,Kent Sharp,,,REP,0
-LYNN,Justice 7th Court of Appeals District,4,Jim Campbell(I),,,REP,0
-LYNN,District Attorney,106th Judicial District,Brian L. Kingston,,,REP,0
+LYNN,State Senate,28,Robert Duncan,TRUE,REP,0,0
+LYNN,State Representative,85,Kent Sharp,FALSE,REP,0,0
+LYNN,Justice 7th Court of Appeals District,4,Jim Campbell,TRUE,REP,0,0
+LYNN,District Attorney,106th Judicial District,Brian L. Kingston,FALSE,REP,0,0
 LYNN,President Congressional,19,George W. Bush,TRUE,REP,17,100
 LYNN,President Congressional,19,Uncommitted,FALSE,REP,0,0
 LYNN,President Congressional,19,Total,,,17,
@@ -6662,7 +6662,7 @@ MATAGORDA,President Congressional,14,Total,,,760,
 MAVERICK,President/VicePresident,,George W. Bush,TRUE,REP,10,100
 MAVERICK,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 MAVERICK,President/VicePresident,,Total,,REP,10,
-MAVERICK,U. S. Representative,23,Henry Bonilla(I),,,REP,0
+MAVERICK,U. S. Representative,23,Henry Bonilla,TRUE,REP,0,0
 MAVERICK,Railroad Commissioner,,Robert Butler,FALSE,REP,2,25
 MAVERICK,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,4,50
 MAVERICK,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,1,12.5
@@ -6684,8 +6684,8 @@ MAVERICK,Judge Court of Criminal Appeals,5,Total,,,6,
 MAVERICK,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,4,57.14
 MAVERICK,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,3,42.86
 MAVERICK,Judge Court of Criminal Appeals,6,Total,,REP,7,
-MAVERICK,Justice 4th Court of Appeals District,6,Sandee Bryan Marion(I),,,REP,0
-MAVERICK,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin(I),,,REP,0
+MAVERICK,Justice 4th Court of Appeals District,6,Sandee Bryan Marion,TRUE,REP,0,0
+MAVERICK,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin,TRUE,REP,0,0
 MAVERICK,President Congressional,23,George W. Bush,TRUE,REP,10,100
 MAVERICK,President Congressional,23,Uncommitted,FALSE,REP,0,0
 MAVERICK,President Congressional,23,Total,,,10,
@@ -7060,7 +7060,7 @@ MITCHELL,State Senate,28,Robert Duncan,TRUE,REP,184,100
 MITCHELL,State Senate,28,Total,,,184,
 MITCHELL,State Representative,72,Scott Campbell,TRUE,REP,189,100
 MITCHELL,State Representative,72,Total,,REP,189,
-MITCHELL,Justice 11th Court of Appeals District,3,Terry McCall(I),,,REP,0
+MITCHELL,Justice 11th Court of Appeals District,3,Terry McCall,TRUE,REP,0,0
 MITCHELL,President Congressional,11,George W. Bush,TRUE,REP,215,93.48
 MITCHELL,President Congressional,11,Uncommitted,FALSE,REP,15,6.52
 MITCHELL,President Congressional,11,Total,,,230,
@@ -7558,7 +7558,7 @@ OLDHAM,President Congressional,13,Total,,,83,
 ORANGE,President/VicePresident,,George W. Bush,TRUE,REP,1070,96.48
 ORANGE,President/VicePresident,,Uncommitted,FALSE,REP,39,3.52
 ORANGE,President/VicePresident,,Total,,REP,1109,
-ORANGE,U. S. Representative,8,Kevin Brady(I),,,REP,0
+ORANGE,U. S. Representative,8,Kevin Brady,TRUE,REP,0,0
 ORANGE,Railroad Commissioner,,Robert Butler,FALSE,REP,220,22.75
 ORANGE,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,435,44.98
 ORANGE,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,93,9.62
@@ -7583,8 +7583,8 @@ ORANGE,Judge Court of Criminal Appeals,6,Total,,REP,925,
 ORANGE,Member State Board of Education,8,Linda Bauer,FALSE,REP,385,40.15
 ORANGE,Member State Board of Education,8,Barbara Cargill,FALSE,REP,574,59.85
 ORANGE,Member State Board of Education,8,Total,,,959,
-ORANGE,State Senate,4,Tommy Williams(I),,,REP,0
-ORANGE,State Representative,19,"Mike ""Tuffy"" Hamilton(I)",,,REP,0
+ORANGE,State Senate,4,Tommy Williams,TRUE,REP,0,0
+ORANGE,State Representative,19,"Mike ""Tuffy"" Hamilton",TRUE,REP,0,0
 ORANGE,Justice 9th Court of Appeals District,2,Ralph K. Harrison,FALSE,REP,496,52.82
 ORANGE,Justice 9th Court of Appeals District,2,Charles Kreger,FALSE,REP,443,47.18
 ORANGE,Justice 9th Court of Appeals District,2,Total,,,939,
@@ -7925,8 +7925,8 @@ RAINS,Judge Court of Criminal Appeals,5,Total,,,164,
 RAINS,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,100,62.89
 RAINS,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,59,37.11
 RAINS,Judge Court of Criminal Appeals,6,Total,,REP,159,
-RAINS,State Representative,2,Dan Flynn(I),,,REP,0
-RAINS,Justice 12th Court of Appeals District,2,Diane DeVasto(I),,,REP,0
+RAINS,State Representative,2,Dan Flynn,TRUE,REP,0,0
+RAINS,Justice 12th Court of Appeals District,2,Diane DeVasto,TRUE,REP,0,0
 RAINS,President Congressional,4,George W. Bush,TRUE,REP,200,95.69
 RAINS,President Congressional,4,Uncommitted,FALSE,REP,9,4.31
 RAINS,President Congressional,4,Total,,,209,
@@ -8081,7 +8081,7 @@ RED RIVER,President Congressional,4,Total,,,77,
 REEVES,President/VicePresident,,George W. Bush,TRUE,REP,0,0
 REEVES,President/VicePresident,,Uncommitted,FALSE,REP,0,0
 REEVES,President/VicePresident,,Total,,REP,0,
-REEVES,U. S. Representative,23,Henry Bonilla(I),,,REP,0
+REEVES,U. S. Representative,23,Henry Bonilla,TRUE,REP,0,0
 REEVES,Railroad Commissioner,,Robert Butler,FALSE,REP,0,0
 REEVES,Railroad Commissioner,,Victor G. Carrillo,TRUE,REP,0,0
 REEVES,Railroad Commissioner,,Douglas G. Deffenbaugh,FALSE,REP,0,0
@@ -8904,8 +8904,8 @@ STARR,Judge Court of Criminal Appeals,5,Total,,,15,
 STARR,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,8,57.14
 STARR,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,6,42.86
 STARR,Judge Court of Criminal Appeals,6,Total,,REP,14,
-STARR,Justice 4th Court of Appeals District,6,Sandee Bryan Marion(I),,,REP,0
-STARR,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin(I),,,REP,0
+STARR,Justice 4th Court of Appeals District,6,Sandee Bryan Marion,TRUE,REP,0,0
+STARR,Justice 4th Court of Appeals District,7 Unexpired Term,Phylis J. Speedlin,TRUE,REP,0,0
 STARR,President Congressional,25,George W. Bush,TRUE,REP,18,100
 STARR,President Congressional,25,Uncommitted,FALSE,REP,0,0
 STARR,President Congressional,25,Total,,,18,
@@ -9670,8 +9670,8 @@ UPTON,Judge Court of Criminal Appeals,5,Total,,,0,
 UPTON,Judge Court of Criminal Appeals,6,Michael E. Keasler,TRUE,REP,0,0
 UPTON,Judge Court of Criminal Appeals,6,Steven M. Porter,FALSE,REP,0,0
 UPTON,Judge Court of Criminal Appeals,6,Total,,REP,0,
-UPTON,State Senate,28,Robert Duncan(I),,,REP,0
-UPTON,State Representative,82,Tom Craddick(I),,,REP,0
+UPTON,State Senate,28,Robert Duncan,TRUE,REP,0,0
+UPTON,State Representative,82,Tom Craddick,TRUE,REP,0,0
 UPTON,President Congressional,11,George W. Bush,TRUE,REP,0,0
 UPTON,President Congressional,11,Uncommitted,FALSE,REP,0,0
 UPTON,President Congressional,11,Total,,,0,
@@ -11332,14 +11332,14 @@ BORDEN,President/VicePresident,,"Lyndon H. LaRouche, Jr.",FALSE,DEM,1,0.6
 BORDEN,President/VicePresident,,Joe Lieberman,FALSE,DEM,22,13.17
 BORDEN,President/VicePresident,,Al Sharpton,FALSE,DEM,4,2.4
 BORDEN,President/VicePresident,,Total,,DEM,167,
-BORDEN,U. S. Representative,19,Charles W. Stenholm(I),,,DEM,0
+BORDEN,U. S. Representative,19,Charles W. Stenholm,TRUE,DEM,0,0
 BORDEN,Railroad Commissioner,,Bob Scarborough,FALSE,DEM,150,100
 BORDEN,Railroad Commissioner,,Total,,DEM,150,
 BORDEN,Justice Supreme Court,9,David Van Os,FALSE,DEM,142,100
 BORDEN,Justice Supreme Court,9,Total,,DEM,142,
 BORDEN,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,139,100
 BORDEN,Judge Court of Criminal Appeals,6,Total,,DEM,139,
-BORDEN,State Representative,85,"James E. ""Pete"" Laney(I)",,,DEM,0
+BORDEN,State Representative,85,"James E. ""Pete"" Laney",TRUE,DEM,0,0
 BORDEN,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,47,20.61
 BORDEN,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,181,79.39
 BORDEN,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,228,
@@ -12027,7 +12027,7 @@ CARSON,Justice Supreme Court,9,David Van Os,FALSE,DEM,164,100
 CARSON,Justice Supreme Court,9,Total,,DEM,164,
 CARSON,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,179,100
 CARSON,Judge Court of Criminal Appeals,6,Total,,DEM,179,
-CARSON,District Judge,100th Judicial District,David M. McCoy(I),,,DEM,0
+CARSON,District Judge,100th Judicial District,David M. McCoy,TRUE,DEM,0,0
 CARSON,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,28,12.5
 CARSON,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,196,87.5
 CARSON,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,224,
@@ -13940,15 +13940,15 @@ FLOYD,President/VicePresident,,"Lyndon H. LaRouche, Jr.",FALSE,DEM,1,0.54
 FLOYD,President/VicePresident,,Joe Lieberman,FALSE,DEM,6,3.24
 FLOYD,President/VicePresident,,Al Sharpton,FALSE,DEM,5,2.7
 FLOYD,President/VicePresident,,Total,,DEM,185,
-FLOYD,U. S. Representative,19,Charles W. Stenholm(I),,,DEM,0
+FLOYD,U. S. Representative,19,Charles W. Stenholm,TRUE,DEM,0,0
 FLOYD,Railroad Commissioner,,Bob Scarborough,FALSE,DEM,158,100
 FLOYD,Railroad Commissioner,,Total,,DEM,158,
 FLOYD,Justice Supreme Court,9,David Van Os,FALSE,DEM,136,100
 FLOYD,Justice Supreme Court,9,Total,,DEM,136,
 FLOYD,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,137,100
 FLOYD,Judge Court of Criminal Appeals,6,Total,,DEM,137,
-FLOYD,State Representative,85,"James E. ""Pete"" Laney(I)",,,DEM,0
-FLOYD,District Attorney,110th Judicial District,Becky Bybee McPherson(I),,,DEM,0
+FLOYD,State Representative,85,"James E. ""Pete"" Laney",TRUE,DEM,0,0
+FLOYD,District Attorney,110th Judicial District,Becky Bybee McPherson,TRUE,DEM,0,0
 FLOYD,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,29,14.22
 FLOYD,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,175,85.78
 FLOYD,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,204,
@@ -14217,16 +14217,16 @@ GAINES,President/VicePresident,,"Lyndon H. LaRouche, Jr.",FALSE,DEM,14,1.56
 GAINES,President/VicePresident,,Joe Lieberman,FALSE,DEM,57,6.33
 GAINES,President/VicePresident,,Al Sharpton,FALSE,DEM,30,3.33
 GAINES,President/VicePresident,,Total,,DEM,900,
-GAINES,U. S. Representative,19,Charles W. Stenholm(I),,,DEM,0
+GAINES,U. S. Representative,19,Charles W. Stenholm,TRUE,DEM,0,0
 GAINES,Railroad Commissioner,,Bob Scarborough,FALSE,DEM,744,100
 GAINES,Railroad Commissioner,,Total,,DEM,744,
 GAINES,Justice Supreme Court,9,David Van Os,FALSE,DEM,696,100
 GAINES,Justice Supreme Court,9,Total,,DEM,696,
 GAINES,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,721,100
 GAINES,Judge Court of Criminal Appeals,6,Total,,DEM,721,
-GAINES,State Senate,31,Elaine King Miller,,,DEM,0
-GAINES,State Representative,83,John E. Miller,,,DEM,0
-GAINES,District Attorney,106th Judicial District,Ricky B. Smith(I),,,DEM,0
+GAINES,State Senate,31,Elaine King Miller,FALSE,DEM,0,0
+GAINES,State Representative,83,John E. Miller,FALSE,DEM,0,0
+GAINES,District Attorney,106th Judicial District,Ricky B. Smith,TRUE,DEM,0,0
 GAINES,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,199,18.12
 GAINES,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,899,81.88
 GAINES,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,1098,
@@ -14389,15 +14389,15 @@ GLASSCOCK,President/VicePresident,,"Lyndon H. LaRouche, Jr.",FALSE,DEM,0,0
 GLASSCOCK,President/VicePresident,,Joe Lieberman,FALSE,DEM,0,0
 GLASSCOCK,President/VicePresident,,Al Sharpton,FALSE,DEM,0,0
 GLASSCOCK,President/VicePresident,,Total,,DEM,0,
-GLASSCOCK,U. S. Representative,11,Wayne Raasch,,,DEM,0
+GLASSCOCK,U. S. Representative,11,Wayne Raasch,FALSE,DEM,0,0
 GLASSCOCK,Railroad Commissioner,,Bob Scarborough,FALSE,DEM,0,0
 GLASSCOCK,Railroad Commissioner,,Total,,DEM,0,
 GLASSCOCK,Justice Supreme Court,9,David Van Os,FALSE,DEM,0,0
 GLASSCOCK,Justice Supreme Court,9,Total,,DEM,0,
 GLASSCOCK,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,0,0
 GLASSCOCK,Judge Court of Criminal Appeals,6,Total,,DEM,0,
-GLASSCOCK,State Senate,31,Elaine King Miller,,,DEM,0
-GLASSCOCK,State Representative,85,"James E. ""Pete"" Laney(I)",,,DEM,0
+GLASSCOCK,State Senate,31,Elaine King Miller,FALSE,DEM,0,0
+GLASSCOCK,State Representative,85,"James E. ""Pete"" Laney",TRUE,DEM,0,0
 GLASSCOCK,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,0,0
 GLASSCOCK,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,0,0
 GLASSCOCK,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,0,
@@ -14775,16 +14775,16 @@ HAMILTON,President/VicePresident,,"Lyndon H. LaRouche, Jr.",FALSE,DEM,4,1.23
 HAMILTON,President/VicePresident,,Joe Lieberman,FALSE,DEM,7,2.16
 HAMILTON,President/VicePresident,,Al Sharpton,FALSE,DEM,1,0.31
 HAMILTON,President/VicePresident,,Total,,DEM,324,
-HAMILTON,U. S. Representative,31,Jon Porter,,,DEM,0
+HAMILTON,U. S. Representative,31,Jon Porter,FALSE,DEM,0,0
 HAMILTON,Railroad Commissioner,,Bob Scarborough,FALSE,DEM,267,100
 HAMILTON,Railroad Commissioner,,Total,,DEM,267,
 HAMILTON,Justice Supreme Court,9,David Van Os,FALSE,DEM,250,100
 HAMILTON,Justice Supreme Court,9,Total,,DEM,250,
 HAMILTON,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,248,100
 HAMILTON,Judge Court of Criminal Appeals,6,Total,,DEM,248,
-HAMILTON,State Representative,59,Rodney G. Nauert,,,DEM,0
-HAMILTON,Justice 10th Court of Appeals District,3,Boyd Mangrum,,,DEM,0
-HAMILTON,District Attorney,220th Judicial District,B.J. Shepherd(I),,,DEM,0
+HAMILTON,State Representative,59,Rodney G. Nauert,FALSE,DEM,0,0
+HAMILTON,Justice 10th Court of Appeals District,3,Boyd Mangrum,FALSE,DEM,0,0
+HAMILTON,District Attorney,220th Judicial District,B.J. Shepherd,TRUE,DEM,0,0
 HAMILTON,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,50,14.41
 HAMILTON,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,297,85.59
 HAMILTON,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,347,
@@ -14819,7 +14819,7 @@ HANSFORD,Justice Supreme Court,9,David Van Os,FALSE,DEM,0,0
 HANSFORD,Justice Supreme Court,9,Total,,DEM,0,
 HANSFORD,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,0,0
 HANSFORD,Judge Court of Criminal Appeals,6,Total,,DEM,0,
-HANSFORD,State Senate,31,Elaine King Miller,,,DEM,0
+HANSFORD,State Senate,31,Elaine King Miller,FALSE,DEM,0,0
 HANSFORD,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,0,0
 HANSFORD,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,0,0
 HANSFORD,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,0,
@@ -18337,7 +18337,7 @@ OCHILTREE,Justice Supreme Court,9,David Van Os,FALSE,DEM,0,0
 OCHILTREE,Justice Supreme Court,9,Total,,DEM,0,
 OCHILTREE,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,0,0
 OCHILTREE,Judge Court of Criminal Appeals,6,Total,,DEM,0,
-OCHILTREE,State Senate,31,Elaine King Miller,,,DEM,0
+OCHILTREE,State Senate,31,Elaine King Miller,FALSE,DEM,0,0
 OCHILTREE,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,0,0
 OCHILTREE,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,0,0
 OCHILTREE,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,0,
@@ -18615,7 +18615,7 @@ PECOS,Justice Supreme Court,9,David Van Os,FALSE,DEM,1523,100
 PECOS,Justice Supreme Court,9,Total,,DEM,1523,
 PECOS,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,1618,100
 PECOS,Judge Court of Criminal Appeals,6,Total,,DEM,1618,
-PECOS,State Representative,74,Pete P. Gallego(I),,,DEM,0
+PECOS,State Representative,74,Pete P. Gallego,TRUE,DEM,0,0
 PECOS,District Attorney,83rd Judicial District,Frank D. Brown,TRUE,DEM,1271,47.48
 PECOS,District Attorney,83rd Judicial District,Steve Spurgin,FALSE,DEM,1406,52.52
 PECOS,District Attorney,83rd Judicial District,Total,,,2677,
@@ -19069,7 +19069,7 @@ ROBERTS,Justice Supreme Court,9,David Van Os,FALSE,DEM,0,0
 ROBERTS,Justice Supreme Court,9,Total,,DEM,0,
 ROBERTS,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,0,0
 ROBERTS,Judge Court of Criminal Appeals,6,Total,,DEM,0,
-ROBERTS,State Senate,31,Elaine King Miller,,,DEM,0
+ROBERTS,State Senate,31,Elaine King Miller,FALSE,DEM,0,0
 ROBERTS,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,0,0
 ROBERTS,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,0,0
 ROBERTS,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,0,
@@ -19911,8 +19911,8 @@ STONEWALL,Justice Supreme Court,9,David Van Os,FALSE,DEM,182,100
 STONEWALL,Justice Supreme Court,9,Total,,DEM,182,
 STONEWALL,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,187,100
 STONEWALL,Judge Court of Criminal Appeals,6,Total,,DEM,187,
-STONEWALL,State Representative,85,"James E. ""Pete"" Laney(I)",,,DEM,0
-STONEWALL,District Attorney,39th Judicial District,Mike Fouts(I),,,DEM,0
+STONEWALL,State Representative,85,"James E. ""Pete"" Laney",TRUE,DEM,0,0
+STONEWALL,District Attorney,39th Judicial District,Mike Fouts,TRUE,DEM,0,0
 STONEWALL,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,41,16.53
 STONEWALL,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,207,83.47
 STONEWALL,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,248,
@@ -20301,17 +20301,17 @@ TOM GREEN,President/VicePresident,,"Lyndon H. LaRouche, Jr.",FALSE,DEM,6,0.29
 TOM GREEN,President/VicePresident,,Joe Lieberman,FALSE,DEM,31,1.48
 TOM GREEN,President/VicePresident,,Al Sharpton,FALSE,DEM,23,1.1
 TOM GREEN,President/VicePresident,,Total,,DEM,2096,
-TOM GREEN,U. S. Representative,11,Wayne Raasch,,,DEM,0
+TOM GREEN,U. S. Representative,11,Wayne Raasch,FALSE,DEM,0,0
 TOM GREEN,Railroad Commissioner,,Bob Scarborough,FALSE,DEM,1801,100
 TOM GREEN,Railroad Commissioner,,Total,,DEM,1801,
 TOM GREEN,Justice Supreme Court,9,David Van Os,FALSE,DEM,1725,100
 TOM GREEN,Justice Supreme Court,9,Total,,DEM,1725,
 TOM GREEN,Judge Court of Criminal Appeals,6,J.R. Molina,FALSE,DEM,1784,100
 TOM GREEN,Judge Court of Criminal Appeals,6,Total,,DEM,1784,
-TOM GREEN,State Representative,72,Jeri Slone,,,DEM,0
-TOM GREEN,Justice 3rd Court of Appeals District,4,Jan Patterson(I),,,DEM,0
-TOM GREEN,Justice 3rd Court of Appeals District,6 Unexpired Term,Diane Henson,,,DEM,0
-TOM GREEN,District Attorney,119th Judicial District,Stephen H. Smith(I),,,DEM,0
+TOM GREEN,State Representative,72,Jeri Slone,FALSE,DEM,0,0
+TOM GREEN,Justice 3rd Court of Appeals District,4,Jan Patterson,TRUE,DEM,0,0
+TOM GREEN,Justice 3rd Court of Appeals District,6 Unexpired Term,Diane Henson,FALSE,DEM,0,0
+TOM GREEN,District Attorney,119th Judicial District,Stephen H. Smith,TRUE,DEM,0,0
 TOM GREEN,Prop 1 Privatize Social Security and Medicare Programs,,In Favor,FALSE,DEM,261,12.9
 TOM GREEN,Prop 1 Privatize Social Security and Medicare Programs,,Against,FALSE,DEM,1763,87.1
 TOM GREEN,Prop 1 Privatize Social Security and Medicare Programs,,Total,,,2024,
